@@ -1,6 +1,6 @@
 // The page's words in the reader's language.
 //
-// The same conventions as the Choosatron's own web page (choosatron-esp32,
+// The same conventions as the Choosatron's own web page (choosatron-esp32-s3,
 // data/source/www/js/i18n.js), so one translation tool serves both:
 //
 //   data-i18n="key"         the element's text is the English; a pack replaces it

@@ -9,7 +9,7 @@
 en.json is generated, never edited: the English lives where it is used. It is
 the catalog the Choosatron's translation tool reads -
 
-    choosatron-esp32/choosatron/tools/15_translate_locales.py --all \\
+    choosatron-esp32-s3/choosatron/tools/15_translate_locales.py --all \\
         --catalog <this repo>/locales/en.json --locales <this repo>/locales
 
 - which writes locales/<tag>.json in the same format the device's own page

@@ -4,7 +4,7 @@ A static page that reinstalls or recovers a Choosatron over USB from Chrome or E
 with nothing to install. Served by GitHub Pages at `choosatron.github.io/flasher/`.
 
 It holds no firmware. It reads the release list and recovery images that the release
-workflow in `choosatron-esp32` publishes to `choosatron.github.io/firmware/`
+workflow in `choosatron-esp32-s3` publishes to `choosatron.github.io/firmware/`
 (`releases.json`, falling back to `manifest.json`). That site is on the same origin, so no
 CORS setup is needed.
 
@@ -24,7 +24,7 @@ firmware, which board it was built for, and the release's SHA-256), then writes 
 All three were run from this page against a XIAO on 2026-11-06 (cdam-fniz.2), with each
 flash region compared before and after. On Windows, Chrome and Edge both flashed a XIAO with no driver or setup
 (2026-11-07). The flash layout is `partitions.csv` in
-`choosatron-esp32`; see `docs/firmware-runbook.md` §6 there.
+`choosatron-esp32-s3`; see `docs/firmware-runbook.md` §6 there.
 
 It only lists Espressif USB devices, refuses anything that is not an ESP32-S3 with 16 MB
 of flash, and reads every part back to compare it after writing.
@@ -40,7 +40,7 @@ in `index.html` and in `t('key', 'English')` calls, and a sentence with markup k
 elements as `$1$`, `$2$`. To change or add text:
 
     python3 tools/extract_strings.py                 # locales/en.json from the source
-    cd ../choosatron-esp32/choosatron
+    cd ../choosatron-esp32-s3/choosatron
     python3 tools/15_translate_locales.py --all --retranslate-stale \
         --catalog ../../cdam-flasher/locales/en.json --locales ../../cdam-flasher/locales
     cd ../../cdam-flasher

@@ -8,7 +8,7 @@ translation of a single word also goes wrong without context ("Board" came back
 as a wooden plank). So for these keys the device's packs are the authority:
 this overwrites them in locales/<tag>.json after each translation run.
 
-    python3 tools/shared_strings.py [path to choosatron-esp32/choosatron]
+    python3 tools/shared_strings.py [path to choosatron-esp32-s3/choosatron]
 """
 
 import json
@@ -16,7 +16,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEVICE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "..", "choosatron-esp32", "choosatron")
+DEVICE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "..", "choosatron-esp32-s3", "choosatron")
 DEVICE_LOCALES = os.path.join(DEVICE, "data", "source", "locales")
 
 # flasher key -> device key with the same English and the same meaning

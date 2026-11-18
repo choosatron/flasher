@@ -1,7 +1,7 @@
 // Choosatron flasher: install a recovery image over USB with Web Serial.
 //
 // The firmware comes from the artifact site next door (choosatron.github.io/
-// firmware/, written by the release workflow in choosatron-esp32), on the same
+// firmware/, written by the release workflow in choosatron-esp32-s3), on the same
 // origin, so there is no CORS to arrange and no binary is duplicated here.
 //
 // Every release publishes one recovery image per board, choosatron-factory.bin:
@@ -13,7 +13,7 @@
 //   settings    the whole image from 0x0. Its padding blanks NVS, so settings
 //               go back to new; stories stay, because the image ends long
 //               before the filesystem and the firmware's first start no longer
-//               formats a filesystem that mounts (choosatron-esp32 c4c3868).
+//               formats a filesystem that mounts (choosatron-esp32-s3 c4c3868).
 //   wipe        erase the whole chip, then the whole image. Stories go too.
 //
 // Measured from this page on hardware in cdam-fniz.2; the README has the table.
@@ -38,7 +38,7 @@ const KNOWN_BOARDS = [ 'wroom-v0.1', 'xiao-v0.1' ];
 const ESPRESSIF_VID = 0x303a; // the S3's built-in USB-Serial-JTAG
 const LANG_KEY = 'choosatron-flasher-lang';
 
-// The flash layout (choosatron-esp32 partitions.csv). Frozen once devices ship.
+// The flash layout (choosatron-esp32-s3 partitions.csv). Frozen once devices ship.
 const PART_TABLE = 0x8000;
 const NVS_START = 0x9000;
 const NVS_END = 0xe000;
