@@ -13,7 +13,7 @@
 //   settings    the whole image from 0x0. Its padding blanks NVS, so settings
 //               go back to new; stories stay, because the image ends long
 //               before the filesystem and the firmware's first start no longer
-//               formats a filesystem that mounts (choosatron-esp32-s3 c4c3868).
+//               formats a filesystem that mounts (choosatron-esp32-s3 648d414).
 //   wipe        erase the whole chip, then the whole image. Stories go too.
 //
 // Measured from this page on hardware in cdam-fniz.2; the README has the table.
