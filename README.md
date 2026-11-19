@@ -29,6 +29,15 @@ flash region compared before and after. On Windows, Chrome and Edge both flashed
 It only lists Espressif USB devices, refuses anything that is not an ESP32-S3 with 16 MB
 of flash, and reads every part back to compare it after writing.
 
+## Stories over USB
+
+`stories.html` installs stories from the story catalog (`../story-catalog/`, same
+origin) on a Choosatron that cannot get on Wi-Fi. It talks to the running firmware
+over Web Serial with the story commands in `choosatron-esp32-s3`'s
+`main/serial_commands.h` (protocol 1; the API reference's *USB serial* section), so it
+needs firmware that has them, and it never restarts the Choosatron. For testing,
+`?catalog=<url>` points it at another catalog tree.
+
 ## Languages
 
 The page speaks the 15 languages the Choosatron's own web page does. It follows the
