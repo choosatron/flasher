@@ -98,3 +98,35 @@ footer { text-align: center; color: var(--dim); font-size: 0.85em; margin-top: 3
 .lang-row { margin-top: 0.9em; display: flex; justify-content: center; }
 .lang-row select { width: auto; font-family: inherit; font-size: 0.9em; padding: 0.35em 0.6em; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* The story page (stories.html). */
+input[type=search] {
+    width: 100%; padding: 0.55em 0.7em; border-radius: 8px; border: 1px solid var(--line);
+    background: rgba(15, 23, 42, 0.8); color: var(--text); font-size: 1em; font-family: inherit;
+}
+.filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 0 0.8em; margin-bottom: 0.6em; }
+@media (max-width: 480px) { .filters { grid-template-columns: 1fr; } }
+.filters label { margin-top: 0; }
+.pick-list { list-style: none; margin: 0.6em 0 0; padding: 0; max-height: 28em; overflow-y: auto; }
+.pick-list li { border-top: 1px solid var(--line); }
+.pick {
+    display: flex; gap: 0.7em; align-items: flex-start; color: var(--text); font-size: 1em;
+    margin: 0; padding: 0.6em 0.2em; cursor: pointer;
+}
+.pick input { margin-top: 0.4em; flex: none; }
+.pick input:disabled + span { opacity: 0.75; }
+.pick .t { font-weight: 600; }
+.pick .meta { color: var(--dim); font-size: 0.88em; }
+.have { color: var(--ok); font-size: 0.88em; font-weight: 600; }
+.upd { color: #fcd34d; font-size: 0.88em; }
+.rate {
+    display: inline-block; font-size: 0.75em; padding: 0 0.5em; border-radius: 999px; margin-left: 0.3em;
+    background: rgba(148, 163, 184, 0.2); color: #cbd5e1; vertical-align: 1px;
+}
+/* The same colours as the device's Catalog tab, mildest to strongest. */
+.rate.r0 { background: rgba(34, 197, 94, 0.2); color: #86efac; }
+.rate.r1 { background: rgba(56, 189, 248, 0.2); color: #7dd3fc; }
+.rate.r2 { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+.rate.r3 { background: rgba(239, 68, 68, 0.22); color: #f87171; }
+.rate.r4 { background: #000; color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45); font-weight: 700; }
+#selection { margin-bottom: 0.9em; }

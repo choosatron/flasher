@@ -159,6 +159,14 @@
     "message": "Na počítači potřebujete Chrome nebo Edge",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Chcete-li přidat příběhy do Choosatron, který se nemůže připojit k Wi-Fi, použijte $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Instalace příběhů přes USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Tuto stránku použijte, pokud se Choosatron nespustí nebo jej nelze aktualizovat z jeho vlastní webové stránky. Pokud jeho webová stránka stále funguje, aktualizujte raději z karty $1$: je to rychlejší a nevyžaduje to žádný kabel.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "Sériové zařízení USB",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Hotovo: Nainstalováno $OK$ z $TOTAL$. Stisknutím libovolného tlačítka na Choosatron je zobrazíte v jeho nabídce.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Všechny jazyky",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Tento firmware to neumí otevřít.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Katalog příběhů se nepodařilo načíst. Tento počítač vyžaduje připojení k internetu; zkuste to znovu za chvíli.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalog",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Připojit",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Spojovací…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ z maximálně $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Odpojit",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Zařízení Choosatron bylo odpojeno.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Stahování se nezdařilo (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "stahování",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Firmware",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Choosatron, který zde nereaguje, může potřebovat novější firmware: nejprve $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "blikač",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Příběhy od $1$ · firmware od $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Volné místo",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Instalovat",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Nainstalujte si příběhy $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Tento počítač stáhne každý příběh z katalogu příběhů, zkontroluje ho a odešle ho po kabelu. Choosatron nepotřebuje žádnou síť.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Pro Choosatron, který se nemůže připojit k Wi-Fi. Pokud ano, záložka $1$ na jeho vlastní webové stránce udělá totéž bez kabelu.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Načítání katalogu příběhů…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ z $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Potřebuje asi $NEED$ z $FREE$ zdarma.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron přestal odpovídat.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Tento Choosatron neodpověděl. Jeho firmware je pro tuto stránku možná příliš starý: znovu jej nainstalujte přes USB s flashovacím programem a pak se vraťte.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Po připojení vyberte výše uvedené příběhy.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Stažený soubor není kompilovaný příběh Choosatron.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron soubor přijal, ale instalaci nepotvrdil.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Na tomto Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Otevřete blikač",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Příběhy Choosatron přes USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Stiskněte $1$ a vyberte zařízení s názvem $2$ (ve Windows $3$ s číslem COM). Choosatron běží dál; nerestartuje se.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "znovu nainstalujte přes USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Nahrazuje verzi $VERSION$ na tomto Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Vyhledávání",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Stažený soubor neodpovídá kontrolnímu součtu katalogu, takže může být poškozen.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Zobrazeno $N$ z $TOTAL$ vydání.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ kB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Stažení má velikost $GOT$ bajtů a v katalogu je uvedeno $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "Nainstalováno $OK$ z $TOTAL$.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Připojte Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Vyberte příběhy",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Instalovat",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Příběhy",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Zaškrtněte příběhy, které chcete nainstalovat.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Instalace příběhů přes USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Potřebuje přibližně $NEED$ a $FREE$ je zdarma. Instalace se zastaví, když dojde místo.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Tento Choosatron pojme maximálně $MAX$ příběhů a má $HAVE$, takže se tam nevejdou všechny.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Aktualizuje text na tomto Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Přeinstalujte nebo obnovte přes USB",

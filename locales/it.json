@@ -159,6 +159,14 @@
     "message": "È necessario utilizzare Chrome o Edge sul computer.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Per aggiungere storie a un Choosatron che non può connettersi al Wi-Fi, utilizzare $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Installa storie tramite USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Utilizzare questa pagina quando un dispositivo Choosatron non si avvia o non può essere aggiornato tramite la sua pagina web. Se la pagina web funziona ancora, eseguire l'aggiornamento dalla scheda $1$ presente sulla stessa pagina: è più veloce e non richiede alcun cavo.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "Dispositivo seriale USB",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Fatto: $OK$ di $TOTAL$ installati. Premi un pulsante qualsiasi su Choosatron per visualizzarli nel relativo menu.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Tutte le lingue",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Questo firmware non è in grado di aprirlo.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Impossibile caricare il catalogo delle storie. Questo computer necessita di una connessione a Internet; riprova tra un attimo.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Catalogare",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Collegare",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Connessione…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ di al massimo $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Disconnetti",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "La linea Choosatron è stata disconnessa.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Download non riuscito (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "download",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Firmware",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Un Choosatron che non risponde qui potrebbe necessitare di un firmware più recente: prima $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "l'esibizionista",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Storie da $1$ · firmware da $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Spazio libero",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Installare",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Installa storie $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Questo computer scarica ogni storia dal catalogo, la controlla e la invia tramite cavo. L'Choosatron non necessita di alcuna rete.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Per un Choosatron che non riesce a connettersi al Wi-Fi. Se invece è possibile, la scheda $1$ sulla sua pagina web dedicata svolge la stessa funzione senza cavo.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Caricamento del catalogo delle storie…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ di $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Necessita di circa $NEED$ dei $FREE$ liberi.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Il numero Choosatron ha smesso di rispondere.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Questo Choosatron non ha risposto. Il suo firmware potrebbe essere troppo vecchio per questa pagina: reinstallalo tramite USB con il programma di flashing, poi torna a chiedere.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Seleziona le storie qui sopra, dopo aver effettuato l'accesso.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Il download non è una raccolta di storie XChoosatron.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Il programma Choosatron ha prelevato il file ma non ha confermato l'installazione.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Su questo Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Apri l'indicatore di direzione",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron Storie su USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Premere $1$ e selezionare il dispositivo denominato $2$ (su Windows, un $3$ con un numero COM). Il dispositivo Choosatron continua a funzionare; non si riavvia.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "reinstallalo tramite USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Sostituisce la versione $VERSION$ su questo Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Ricerca",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Il file scaricato non corrisponde al checksum del catalogo, pertanto potrebbe essere danneggiato.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Vengono mostrate le edizioni $N$ di $TOTAL$.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Il download è di $GOT$ byte e il catalogo indica $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ di $TOTAL$ installati.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Collega il Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Scegli le storie",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Installare",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Abiti",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Seleziona le storie da installare.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Installa storie tramite USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Richiede circa $NEED$, mentre $FREE$ è libero. L'installazione si interrompe quando lo spazio si esaurisce.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Questo Choosatron contiene al massimo $MAX$ storie e ha $HAVE$, quindi non tutte queste ci staranno.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Aggiorna la copia su questo Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Reinstallare o ripristinare tramite USB",

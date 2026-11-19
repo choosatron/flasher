@@ -25,6 +25,8 @@ SHARED = {
     "channel.stable": "fw.stable",
     "info.size": "image.size",
     "language": "catalog.language",
+    # The story page sends people to the device's own Catalog tab by name.
+    "stories.catalog_tab": "nav.catalog",
 }
 
 

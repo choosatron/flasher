@@ -159,6 +159,14 @@
     "message": "V računalniku potrebujete Chrome ali Edge",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Če želite dodati zgodbe v Choosatron, ki se ne more povezati z omrežjem Wi-Fi, uporabite $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Namestitev zgodb prek USB-ja",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "To stran uporabite, če se Choosatron ne zažene ali ga ni mogoče posodobiti z njegove spletne strani. Če spletna stran še vedno deluje, posodobite z zavihka $1$ tam: to je hitreje in ne potrebuje kabla.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "Serijska naprava USB",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Končano: Nameščenih je $OK$ od $TOTAL$. Pritisnite kateri koli gumb na Choosatron, da jih vidite v njegovem meniju.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Vsi jeziki",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Ta vdelana programska oprema ga ne more odpreti.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Kataloga zgodb ni bilo mogoče naložiti. Ta računalnik potrebuje internetno povezavo; poskusite znova čez trenutek.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalog",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Poveži se",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Povezovanje …",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ od največ $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Prekini povezavo",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Povezava z napravo Choosatron je bila prekinjena.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Prenos ni uspel (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "prenos",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Vdelana programska oprema",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Choosatron, ki tukaj ne odgovori, morda potrebuje novejšo vdelano programsko opremo: najprej $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "utripalec",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Zgodbe od $1$ · vdelana programska oprema od $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Prosti prostor",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Namestitev",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Namestite zgodbe $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Ta računalnik prenese vsako zgodbo iz kataloga zgodb, jo preveri in pošlje po kablu. Choosatron sploh ne potrebuje omrežja.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Za Choosatron, ki se ne more povezati z omrežjem Wi-Fi. Če se lahko, zavihek $1$ na njegovi spletni strani naredi enako brez kabla.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Nalaganje kataloga zgodb …",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ od $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Potrebuje približno $NEED$ od $FREE$ brezplačnega.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron se je nehal odzivati.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Ta Choosatron ni odgovoril. Njegova vdelana programska oprema je morda prestara za to stran: znova jo namestite prek USB-ja s programsko opremo za programiranje in se nato vrnite.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Po povezovanju izberite zgodbe zgoraj.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Prenos ni sestavljena zgodba Choosatron.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron je prevzel datoteko, vendar namestitve ni potrdil.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Na tem Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Odprite utripalnik",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Zgodbe Choosatron prek USB-ja",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Pritisnite $1$ in izberite napravo z imenom $2$ (v sistemu Windows $3$ s številko COM). Choosatron deluje še naprej; se ne zažene znova.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "ponovno namesti prek USB-ja",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Nadomešča različico $VERSION$ na tem Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Iskanje",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Prenesena datoteka se ne ujema s kontrolno vsoto kataloga, zato je morda poškodovana.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Prikazanih je $N$ od skupno $TOTAL$ izdaj.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Prenos je velik $GOT$ bajtov, katalog pa pravi $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "Nameščenih je $OK$ od $TOTAL$.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Povežite Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Izberite zgodbe",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Namestitev",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Zgodbe",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Označite zgodbe za namestitev.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Namestitev zgodb prek USB-ja",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Potrebuje približno $NEED$, $FREE$ pa je brezplačno. Namestitev se ustavi, ko zmanjka prostora.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Ta Choosatron vsebuje največ $MAX$ zgodb in ima $HAVE$, zato ne bodo vse ustrezale.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Posodobi kopijo na tem Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Ponovna namestitev ali obnovitev prek USB-ja",

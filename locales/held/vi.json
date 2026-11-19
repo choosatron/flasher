@@ -159,6 +159,14 @@
     "message": "Bạn cần trình duyệt Chrome hoặc Edge trên máy tính.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Để thêm bài viết vào Choosatron không thể kết nối Wi-Fi, hãy sử dụng $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Cài đặt truyện qua USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Hãy sử dụng trang này khi thiết bị Choosatron không khởi động được hoặc không thể cập nhật từ trang web của chính nó. Nếu trang web vẫn hoạt động, hãy cập nhật từ tab $1$ trên trang web đó: cách này nhanh hơn và không cần cáp.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "Thiết bị nối tiếp USB",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Hoàn tất: $OK$ của $TOTAL$ đã được cài đặt. Nhấn bất kỳ nút nào trên Choosatron để xem chúng trong menu của thiết bị.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Tất cả các ngôn ngữ",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Phần mềm này không thể mở được.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Không thể tải danh mục truyện. Máy tính này cần kết nối internet; vui lòng thử lại sau.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Danh mục",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Kết nối",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Đang kết nối…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ trong số tối đa $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Ngắt kết nối",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Thiết bị Choosatron đã bị ngắt kết nối.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Quá trình tải xuống thất bại (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "đang tải xuống",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Phần mềm cơ sở",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Một thiết bị Choosatron không phản hồi ở đây có thể cần firmware mới hơn: trước tiên là $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "đèn nháy",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Những câu chuyện từ $1$ · phần mềm từ $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Không gian trống",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Cài đặt",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Cài đặt câu chuyện $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Máy tính này tải từng câu chuyện từ thư mục truyện, kiểm tra và gửi qua cáp. Thiết bị Choosatron hoàn toàn không cần mạng.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Đối với thiết bị Choosatron không thể kết nối Wi-Fi. Nếu có thể, tab $1$ trên trang web của chính nó cũng thực hiện chức năng tương tự mà không cần cáp.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Đang tải danh mục truyện…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ của $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Cần khoảng $NEED$ trong số $FREE$ sản phẩm miễn phí.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron ngừng trả lời.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Máy Choosatron này không trả lời. Có thể phần mềm của nó quá cũ so với trang này: hãy cài đặt lại qua USB bằng phần mềm flasher, rồi quay lại.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Hãy chọn những câu chuyện ở trên sau khi kết nối.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Tệp tải xuống không phải là một câu chuyện Choosatron đã được biên soạn.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "XChoosatron đã nhận được tập tin nhưng chưa xác nhận việc cài đặt.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Trên Choosatron này",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Mở đèn báo rẽ",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron Stories over USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Nhấn $1$ và chọn thiết bị có tên $2$ (trên Windows, là $3$ với số COM). Choosatron tiếp tục chạy; nó không khởi động lại.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "cài đặt lại thông qua USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Thay thế phiên bản $VERSION$ trên Choosatron này.",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Tìm kiếm",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Tệp tải xuống không khớp với mã kiểm tra của danh mục, vì vậy nó có thể bị hỏng.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Hiển thị $N$ trong số $TOTAL$ phiên bản.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Tệp tải xuống có dung lượng $GOT$ byte và thông tin trong danh mục là $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ trong số $TOTAL$ đã được cài đặt.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Kết nối Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Chọn câu chuyện",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Cài đặt",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Những câu chuyện",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Chọn các câu chuyện để cài đặt.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Cài đặt truyện qua USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Cần khoảng $NEED$, và $FREE$ là dung lượng trống. Quá trình cài đặt sẽ dừng lại khi hết dung lượng.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Choosatron này chứa tối đa $MAX$ câu chuyện và có $HAVE$, vì vậy không phải tất cả đều sẽ vừa.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Cập nhật nội dung trên Choosatron này",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Cài đặt lại hoặc khôi phục qua USB",

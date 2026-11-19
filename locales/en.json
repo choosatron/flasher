@@ -134,6 +134,13 @@
   "intro.need_browser": {
     "message": "You need Chrome or Edge on a computer"
   },
+  "intro.stories": {
+    "message": "To add stories to a Choosatron that cannot get on Wi-Fi, use $1$.",
+    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
+  },
+  "intro.stories_link": {
+    "message": "Install stories over USB"
+  },
   "intro.when": {
     "message": "Use this page when a Choosatron will not start, or cannot be updated from its own web page. If its web page still works, update from the $1$ tab there instead: it is quicker and needs no cable.",
     "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
@@ -258,6 +265,173 @@
   },
   "step3.windows_device": {
     "message": "USB Serial Device"
+  },
+  "stories.all_done": {
+    "message": "Done: $OK$ of $TOTAL$ installed. Press any button on the Choosatron to see them in its menu.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.all_languages": {
+    "message": "All languages"
+  },
+  "stories.cannot_open": {
+    "message": "This firmware cannot open it."
+  },
+  "stories.catalog_down": {
+    "message": "The story catalog could not be loaded. This computer needs an internet connection; try again in a moment."
+  },
+  "stories.catalog_tab": {
+    "message": "Catalog"
+  },
+  "stories.connect": {
+    "message": "Connect"
+  },
+  "stories.connecting": {
+    "message": "Connecting…"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ of at most $MAX$",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.disconnect": {
+    "message": "Disconnect"
+  },
+  "stories.disconnected": {
+    "message": "The Choosatron was disconnected."
+  },
+  "stories.download_failed": {
+    "message": "The download failed (HTTP $STATUS$).",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.downloading": {
+    "message": "downloading"
+  },
+  "stories.firmware": {
+    "message": "Firmware"
+  },
+  "stories.firmware_link": {
+    "message": "A Choosatron that does not answer here may need newer firmware: $1$ first.",
+    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
+  },
+  "stories.flasher": {
+    "message": "the flasher"
+  },
+  "stories.footer": {
+    "message": "Stories from $1$ · firmware from $2$",
+    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
+  },
+  "stories.free": {
+    "message": "Free space"
+  },
+  "stories.install": {
+    "message": "Install"
+  },
+  "stories.install_n": {
+    "message": "Install $N$ stories",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.intro_how": {
+    "message": "This computer downloads each story from the story catalog, checks it, and sends it down the cable. The Choosatron needs no network at all."
+  },
+  "stories.intro_when": {
+    "message": "For a Choosatron that cannot get on Wi-Fi. If it can, the $1$ tab on its own web page does the same with no cable.",
+    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
+  },
+  "stories.loading": {
+    "message": "Loading the story catalog…"
+  },
+  "stories.n_of": {
+    "message": "$N$ of $TOTAL$: $STORY$",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.need": {
+    "message": "Needs about $NEED$ of the $FREE$ free.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.no_answer": {
+    "message": "The Choosatron stopped answering."
+  },
+  "stories.no_story_support": {
+    "message": "This Choosatron did not answer. Its firmware may be too old for this page: reinstall it over USB with the flasher, then come back."
+  },
+  "stories.none_chosen": {
+    "message": "Choose stories above, after connecting."
+  },
+  "stories.not_compiled": {
+    "message": "The download is not a compiled Choosatron story."
+  },
+  "stories.not_confirmed": {
+    "message": "The Choosatron took the file but has not confirmed the install."
+  },
+  "stories.on_device": {
+    "message": "✓ On this Choosatron"
+  },
+  "stories.open_flasher": {
+    "message": "Open the flasher"
+  },
+  "stories.page_title": {
+    "message": "Choosatron Stories over USB"
+  },
+  "stories.pick": {
+    "message": "Press $1$ and pick the device named $2$ (on Windows, a $3$ with a COM number). The Choosatron keeps running; it does not restart.",
+    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
+  },
+  "stories.reinstall_link": {
+    "message": "reinstall it over USB"
+  },
+  "stories.replaces_version": {
+    "message": "Replaces version $VERSION$ on this Choosatron",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.search": {
+    "message": "Search"
+  },
+  "stories.sha_mismatch": {
+    "message": "The download does not match the catalog's checksum, so it may be damaged."
+  },
+  "stories.showing": {
+    "message": "Showing $N$ of $TOTAL$ editions.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.size_mismatch": {
+    "message": "The download is $GOT$ bytes and the catalog says $WANT$.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.some_failed": {
+    "message": "$OK$ of $TOTAL$ installed.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.step1": {
+    "message": "Connect the Choosatron"
+  },
+  "stories.step2": {
+    "message": "Choose stories"
+  },
+  "stories.step3": {
+    "message": "Install"
+  },
+  "stories.stories": {
+    "message": "Stories"
+  },
+  "stories.tick": {
+    "message": "Tick the stories to install."
+  },
+  "stories.title": {
+    "message": "Install stories over USB"
+  },
+  "stories.too_big": {
+    "message": "Needs about $NEED$, and $FREE$ is free. The install stops when space runs out.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.too_many": {
+    "message": "This Choosatron holds at most $MAX$ stories and has $HAVE$, so not all of these will fit.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "stories.updates_copy": {
+    "message": "Updates the copy on this Choosatron"
   },
   "title": {
     "message": "Reinstall or recover over USB"

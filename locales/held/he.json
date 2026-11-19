@@ -159,6 +159,14 @@
     "message": "אתה צריך Chrome או Edge במחשב",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "כדי להוסיף סיפורים ל-Choosatron שאינו יכול להתחבר ל-Wi-Fi, השתמש ב-$1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "התקנת סיפורים דרך USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "השתמש בדף זה כאשר Choosatron לא מופעל, או שלא ניתן לעדכן אותו מדף האינטרנט שלו. אם דף האינטרנט שלו עדיין עובד, עדכן במקום זאת מהכרטיסייה $1$ שם: זה מהיר יותר ואינו דורש כבל.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "התקן טורי USB",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "סיום: $OK$ מתוך $TOTAL$ הותקנו. לחץ על כל כפתור ב-Choosatron כדי לראות אותם בתפריט שלו.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "כל השפות",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "הקושחה הזו לא יכולה לפתוח אותה.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "לא ניתן היה לטעון את קטלוג הסיפורים. מחשב זה זקוק לחיבור לאינטרנט; נסה שוב בעוד רגע.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "קָטָלוֹג",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "לְחַבֵּר",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "מְקַשֵׁר…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ מתוך לכל היותר $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "לְנַתֵק",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "ה-Choosatron נותק.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "ההורדה נכשלה (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "הורדה",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "קושחה",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "ייתכן ש-Choosatron שלא עונה כאן זקוק לקושחה חדשה יותר: תחילה $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "הנצנץ",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "סיפורים מ-$1$ · קושחה מ-$2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "מקום פנוי",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "לְהַתְקִין",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "התקנת סיפורי $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "מחשב זה מוריד כל סיפור מקטלוג הסיפורים, בודק אותו ושולח אותו בכבל. ה-Choosatron אינו זקוק לרשת כלל.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "עבור Choosatron שאינו יכול להתחבר ל-Wi-Fi. אם כן, לשונית $1$ בדף האינטרנט שלו עושה את אותו הדבר ללא כבל.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "טוען את קטלוג הסיפורים…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ מתוך $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "צריך בערך $NEED$ מתוך $FREE$ פנויים.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "ה-Choosatron הפסיק לענות.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Choosatron זה לא ענה. ייתכן שהקושחה שלו ישנה מדי עבור דף זה: התקן אותו מחדש דרך USB עם הפלאש, ואז חזור.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "בחרו סיפורים למעלה, לאחר התחברות.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "ההורדה אינה סיפור Choosatron קומפילציה.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "ה-Choosatron לקח את הקובץ אך לא אישר את ההתקנה.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ ב-Choosatron הזה",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "פתח את המהבהב",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "סיפורי Choosatron דרך USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "לחצו על $1$ ובחרו את ההתקן בשם $2$ (ב-Windows, $3$ עם מספר COM). ה- Choosatron ממשיך לפעול; הוא לא מופעל מחדש.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "להתקין מחדש דרך USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "מחליף את גרסה $VERSION$ בגרסה זו של Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "לְחַפֵּשׂ",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "ההורדה אינה תואמת לסכום הבדיקה של הקטלוג, לכן ייתכן שהיא פגומה.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "מציג $N$ מתוך מהדורות $TOTAL$.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "ההורדה היא $GOT$ בתים והקטלוג אומר $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ מתוך $TOTAL$ מותקנים.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "חבר את ה-Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "בחר סיפורים",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "לְהַתְקִין",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "סיפורים",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "סמנו את הסיפורים להתקנה.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "התקנת סיפורים דרך USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "צריך בערך $NEED$, ו-$FREE$ פנוי. ההתקנה נעצרת כאשר המקום אוזל.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Choosatron זה מכיל לכל היותר $MAX$ סיפורים ויש בו $HAVE$, כך שלא כולם יתאימו.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "מעדכן את העותק ב-Choosatron הזה",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "התקנה מחדש או שחזור דרך USB",

@@ -159,6 +159,14 @@
     "message": "คุณต้องติดตั้ง Chrome หรือ Edge บนคอมพิวเตอร์ของคุณ",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "หากต้องการเพิ่มเรื่องราวลงใน Choosatron ที่ไม่สามารถเชื่อมต่อ Wi-Fi ได้ ให้ใช้ $1$ แทน",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "ติดตั้งเรื่องราวผ่าน USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "ใช้หน้านี้เมื่อ Choosatron ไม่เริ่มทำงาน หรือไม่สามารถอัปเดตจากหน้าเว็บของตัวเองได้ หากหน้าเว็บยังคงใช้งานได้ ให้ทำการอัปเดตจากแท็บ $1$ ในหน้าเว็บนั้นแทน เพราะจะเร็วกว่าและไม่จำเป็นต้องใช้สายเคเบิล",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "อุปกรณ์อนุกรม USB",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "เสร็จสิ้น: ติดตั้ง $OK$ จาก $TOTAL$ เรียบร้อยแล้ว กดปุ่มใดก็ได้บน Choosatron เพื่อดูรายการเหล่านั้นในเมนู",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "ทุกภาษา",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "เฟิร์มแวร์นี้ไม่สามารถเปิดได้",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "ไม่สามารถโหลดแคตตาล็อกเรื่องราวได้ คอมพิวเตอร์เครื่องนี้ต้องการการเชื่อมต่ออินเทอร์เน็ต โปรดลองอีกครั้งในภายหลัง",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "แคตตาล็อก",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "เชื่อมต่อ",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "กำลังเชื่อมต่อ…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ ของค่าสูงสุด $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "ตัดการเชื่อมต่อ",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron ถูกตัดการเชื่อมต่อแล้ว",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "การดาวน์โหลดล้มเหลว (HTTP $STATUS$)",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "กำลังดาวน์โหลด",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "เฟิร์มแวร์",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "หากอุปกรณ์ Choosatron ไม่ได้รับการตอบสนองที่นี่ อาจจำเป็นต้องใช้เฟิร์มแวร์เวอร์ชันใหม่กว่า โดยเริ่มจาก $1$ ก่อน",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "ไฟกระพริบ",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "เรื่องราวจาก $1$ · เฟิร์มแวร์จาก $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "พื้นที่ว่าง",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "ติดตั้ง",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "ติดตั้งเรื่องราว $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "คอมพิวเตอร์เครื่องนี้จะดาวน์โหลดเรื่องราวแต่ละเรื่องจากแคตตาล็อกเรื่องราว ตรวจสอบ และส่งผ่านสายเคเบิล Choosatron ไม่จำเป็นต้องใช้เครือข่ายเลย",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "สำหรับ Choosatron ที่ไม่สามารถเชื่อมต่อ Wi-Fi ได้ หากเชื่อมต่อได้ แท็บ $1$ ในหน้าเว็บของมันเองจะทำเช่นเดียวกันโดยไม่ต้องใช้สายเคเบิล",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "กำลังโหลดแคตตาล็อกเรื่องราว…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ ของ $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "ต้องการพื้นที่ว่างประมาณ $NEED$ จาก $FREE$",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "โทรศัพท์ Choosatron หยุดรับสายแล้ว",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "อุปกรณ์ Choosatron นี้ไม่ตอบสนอง เฟิร์มแวร์อาจเก่าเกินไปสำหรับหน้านี้ โปรดติดตั้งใหม่ผ่าน USB โดยใช้โปรแกรมแฟลช แล้วกลับมาใหม่",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "เลือกเรื่องราวข้างต้นหลังจากเชื่อมต่อแล้ว",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "ไฟล์ดาวน์โหลดนี้ไม่ใช่เรื่องราว Choosatron ที่รวบรวมไว้",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "โปรแกรม Choosatron รับไฟล์ไปแล้ว แต่ยังไม่ได้ยืนยันการติดตั้ง",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ ใน Choosatron นี้",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "เปิดไฟกระพริบ",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "เรื่องราว Choosatron ผ่านทาง USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "กดปุ่ม $1$ แล้วเลือกอุปกรณ์ชื่อ $2$ (ใน Windows จะเป็น $3$ ที่มีหมายเลข COM) อุปกรณ์ Choosatron จะยังคงทำงานต่อไปโดยไม่รีสตาร์ท",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "ติดตั้งใหม่ผ่านทาง USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "แทนที่เวอร์ชัน $VERSION$ บน Choosatron นี้",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "ค้นหา",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "ไฟล์ดาวน์โหลดไม่ตรงกับค่าตรวจสอบความถูกต้องของแคตตาล็อก ดังนั้นไฟล์อาจเสียหายได้",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "แสดงฉบับที่ $N$ จากทั้งหมด $TOTAL$ ฉบับ",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "ไฟล์ดาวน์โหลดมีขนาด $GOT$ ไบต์ แต่ในแคตตาล็อกระบุว่า $WANT$ ไบต์",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "ติดตั้ง $OK$ จาก $TOTAL$ แล้ว",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "เชื่อมต่อ Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "เลือกเรื่องราว",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "ติดตั้ง",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "เรื่องราว",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "ติ๊กช่องที่ต้องการติดตั้ง",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "ติดตั้งเรื่องราวผ่าน USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "ต้องการพื้นที่ประมาณ $NEED$ ส่วน $FREE$ ว่างอยู่ การติดตั้งจะหยุดลงเมื่อพื้นที่หมด",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "พื้นที่จัดเก็บ Choosatron นี้สามารถบรรจุเรื่องราวได้มากที่สุด $MAX$ เรื่อง และมี $HAVE$ เรื่อง ดังนั้นเรื่องราวทั้งหมดจึงไม่สามารถบรรจุลงไปได้",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "อัปเดตสำเนาใน Choosatron นี้",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "ติดตั้งใหม่หรือกู้คืนผ่าน USB",

@@ -159,6 +159,14 @@
     "message": "Вам патрэбен Chrome або Edge на камп'ютары",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Каб дадаць гісторыі ў Choosatron, які не можа падключыцца да Wi-Fi, выкарыстоўвайце $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Усталёўваць гісторыі праз USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Выкарыстоўвайце гэтую старонку, калі Choosatron не запускаецца або не можа быць абноўлены з яго ўласнай вэб-старонкі. Калі яго вэб-старонка ўсё яшчэ працуе, абнавіце яе з укладкі $1$: гэта хутчэй і не патрабуе кабеля.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "Паслядоўны USB-прылада",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Гатова: усталявана $OK$ з $TOTAL$. Націсніце любую кнопку на Choosatron, каб убачыць іх у яго меню.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Усе мовы",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Гэтая прашыўка не можа яго адкрыць.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Не ўдалося загрузіць каталог гісторый. Камп'ютар патрабуе падключэння да Інтэрнэту; паспрабуйце яшчэ раз праз хвіліну.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Каталог",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Падключыцца",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Падключэнне…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ максімум $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Адключыцца",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron быў адключаны.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Памылка загрузкі (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "спампоўванне",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Прашыўка",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Choosatron, які тут не адказвае, можа патрабаваць больш новую прашыўку: спачатку $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "мігалка",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Гісторыі ад $1$ · прашыўка ад $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Вольная прастора",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Усталяваць",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Усталяваць гісторыі $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Гэты камп'ютар спампоўвае кожную гісторыю з каталога гісторый, правярае яе і адпраўляе па кабелі. Choosatron зусім не патрэбна сетка.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Для Choosatron, які не можа падключыцца да Wi-Fi, укладка $1$ на яго ўласнай вэб-старонцы робіць тое ж самае без кабеля.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Загрузка каталога гісторый…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ з $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Патрэбна каля $NEED$ з $FREE$ бясплатна.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron перастаў адказваць.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Гэты Choosatron не адказаў. Яго прашыўка, магчыма, занадта старая для гэтай старонкі: пераўсталюйце яе праз USB з дапамогай прашыўкі, а потым вярніцеся.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Выберыце гісторыі вышэй, пасля падключэння.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Спампаваны файл не з'яўляецца сабранай гісторыяй Choosatron.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron атрымаў файл, але не пацвердзіў усталёўку.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ На гэтым Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Адкрыйце мігалку",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron Гісторыі праз USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Націсніце $1$ і выберыце прыладу з назвай $2$ (у Windows — $3$ з нумарам COM). Choosatron працягвае працаваць; яна не перазапускаецца.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "пераўсталюйце праз USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Замяняе версію $VERSION$ на гэтым Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Пошук",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Загружаны файл не адпавядае кантрольнай суме каталога, таму ён можа быць пашкоджаны.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Паказана $N$ з $TOTAL$ выданняў.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ КБ",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Памер загрузкі складае $GOT$ байтаў, а ў каталогу пазначана $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "Усталявана $OK$ з $TOTAL$.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Падключыце Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Выберыце гісторыі",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Усталяваць",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Гісторыі",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Адзначце гісторыі для ўстаноўкі.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Усталёўваць гісторыі праз USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Патрабуецца каля $NEED$, а $FREE$ — бясплатна. Усталёўка спыняецца, калі месца скончыцца.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Гэты Choosatron змяшчае максімум $MAX$ гісторый і мае $HAVE$, таму не ўсе з іх змесцяцца.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Абнаўляе копію на гэтым Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Пераўсталяваць або аднавіць праз USB",

@@ -159,6 +159,14 @@
     "message": "Datorā ir nepieciešams Chrome vai Edge.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Lai pievienotu stāstus failam Choosatron, kas nevar piekļūt Wi-Fi tīklā, izmantojiet $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Instalēt stāstus, izmantojot USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Izmantojiet šo lapu, ja Choosatron nevar startēt vai to nevar atjaunināt no savas tīmekļa lapas. Ja tīmekļa lapa joprojām darbojas, atjauniniet no turienes cilnes $1$: tas ir ātrāk un nav nepieciešams kabelis.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB seriālā ierīce",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Gatavs: $OK$ no $TOTAL$ ir instalēts. Nospiediet jebkuru pogu uz Choosatron, lai tos redzētu tā izvēlnē.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Visas valodas",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Šī programmaparatūra to nevar atvērt.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Stāstu katalogu nevarēja ielādēt. Šim datoram ir nepieciešams interneta savienojums; mēģiniet vēlreiz pēc brīža.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalogs",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Savienojuma izveide",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Notiek savienojuma izveide…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ no ne vairāk kā $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Atvienot",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron tika atvienots.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Lejupielāde neizdevās (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "lejupielāde",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Programmaparatūra",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Choosatron, kas šeit neatbild, iespējams, būs nepieciešama jaunāka programmaparatūra: vispirms $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "mirgotājs",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Stāsti no $1$ · programmaparatūra no $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Brīva vieta",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Instalēt",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Instalēt $N$ stāstus",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Šis dators lejupielādē katru stāstu no stāstu kataloga, pārbauda to un nosūta pa kabeli. Choosatron vispār nav nepieciešams tīkls.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Choosatron ierīcei, kas nevar izveidot savienojumu ar Wi-Fi. Ja var, $1$ cilne atsevišķā tīmekļa lapā dara to pašu bez kabeļa.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Notiek stāstu kataloga ielāde…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ no $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Nepieciešams aptuveni $NEED$ no $FREE$ bez maksas.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron pārstāja atbildēt.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Šis Choosatron neatbildēja. Tā programmaparatūra, iespējams, ir pārāk novecojusi šai lapai: pārinstalējiet to, izmantojot USB, ar flasheru, un pēc tam atgriezieties.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Pēc savienojuma izveides izvēlieties iepriekš minētos stāstus.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Lejupielāde nav apkopots Choosatron stāsts.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron paņēma failu, bet nav apstiprinājis instalēšanu.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Šajā Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Atveriet mirgojošo slēdzi",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron stāsti USB zibatmiņā",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Nospiediet $1$ un izvēlieties ierīci ar nosaukumu $2$ (sistēmā Windows — $3$ ar COM numuru). Choosatron turpina darboties; tā nerestartējas.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "pārinstalēt, izmantojot USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Aizstāj versiju $VERSION$ šajā Choosatron ierīcē",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Meklēt",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Lejupielādes rezultāts neatbilst kataloga kontrolsummai, tāpēc tas var būt bojāts.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Rāda $N$ no $TOTAL$ izdevumiem.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Lejupielādes lielums ir $GOT$ baiti, un katalogā norādīts $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ no $TOTAL$ instalēts.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Pievienojiet Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Izvēlieties stāstus",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Instalēt",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Stāsti",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Atzīmējiet stāstus, lai tos instalētu.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Instalēt stāstus, izmantojot USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Nepieciešams aptuveni $NEED$, un $FREE$ ir bez maksas. Instalēšana tiek pārtraukta, kad pietrūkst vietas.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Šajā Choosatron ir ne vairāk kā $MAX$ stāsti un $HAVE$, tāpēc ne visi no tiem iederēsies.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Atjaunina šī Choosatron kopiju",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Pārinstalēt vai atjaunot, izmantojot USB",

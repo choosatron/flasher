@@ -159,6 +159,14 @@
     "message": "パソコンにはChromeまたはEdgeが必要です",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Wi-Fiに接続できないChoosatronにストーリーを追加するには、$1$を使用します。",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "USB経由でストーリーをインストールする",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Choosatronが起動しない場合、または専用のウェブページからアップデートできない場合は、このページを使用してください。ウェブページが正常に動作している場合は、そちらの$1$タブからアップデートしてください。その方が速く、ケーブルも不要です。",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USBシリアルデバイス",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "完了：$TOTAL$のうち$OK$がインストールされました。Choosatronのいずれかのボタンを押すと、メニューに表示されます。",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "すべての言語",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "このファームウェアでは開けません。",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "ストーリーカタログを読み込めませんでした。このコンピューターはインターネット接続が必要です。しばらくしてからもう一度お試しください。",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "カタログ",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "接続する",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "接続中…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$のうち最大$MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "切断",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatronの接続が切断されました。",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "ダウンロードに失敗しました（HTTP $STATUS$）。",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "ダウンロード中",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "ファームウェア",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "ここで応答しない Choosatron は、新しいファームウェアが必要な場合があります。まず $1$ を確認してください。",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "フラッシャー",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "$1$からの物語 · $2$からのファームウェア",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "空きスペース",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "インストール",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "$N$ストーリーをインストール",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "このコンピュータは、ストーリーカタログから各ストーリーをダウンロードし、内容を確認してからケーブル経由で送信します。Choosatronはネットワーク接続を一切必要としません。",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Wi-Fiに接続できないChoosatronの場合。接続できる場合は、専用ウェブページの$1$タブでケーブル不要で同様の操作が可能です。",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "ストーリーカタログを読み込んでいます…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ of $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "$FREE$のうち約$NEED$が空いている必要があります。",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatronは応答しなくなった。",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "このChoosatronは応答しませんでした。ファームウェアがこのページには古すぎる可能性があります。USB経由でフラッシャーを使用してファームウェアを再インストールしてから、再度アクセスしてください。",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "接続後、上の記事を選択してください。",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "ダウンロードファイルは、Choosatronというタイトルの物語をまとめたものではありません。",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatronはファイルを受け取ったが、インストールを確認していない。",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ このChoosatronでは",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "フラッシャーを開く",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "USB経由のChoosatronストーリー",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "$1$を押して、$2$という名前のデバイスを選択します（Windowsの場合は、COM番号付きの$3$）。Choosatronは実行を継続し、再起動しません。",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "USB経由で再インストール",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "このChoosatron上のバージョン$VERSION$を置き換えます",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "検索",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "ダウンロードしたファイルがカタログのチェックサムと一致しないため、破損している可能性があります。",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "全$TOTAL$版のうち$N$版を表示しています。",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "ダウンロードサイズは$GOT$バイトで、カタログには$WANT$と記載されています。",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$TOTAL$の$OK$がインストールされました。",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Choosatronを接続する",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "ストーリーを選ぶ",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "インストール",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "物語",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "インストールしたいストーリーにチェックを入れてください。",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "USB経由でストーリーをインストールする",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "必要な容量は約$NEED$で、$FREE$は無料です。容量が不足するとインストールは停止します。",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "このChoosatronには最大$MAX$の物語が収まり、$HAVE$が含まれているため、これらすべてが収まるわけではありません。",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "このChoosatronのコピーを更新します",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "USB経由で再インストールまたは復元する",

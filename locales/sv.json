@@ -159,6 +159,14 @@
     "message": "Du behöver Chrome eller Edge på en dator",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "För att lägga till berättelser till en Choosatron som inte har Wi-Fi, använd $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Installera berättelser via USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Använd den här sidan när en Choosatron inte startar, eller inte kan uppdateras från sin egen webbsida. Om webbsidan fortfarande fungerar, uppdatera istället från fliken $1$ där: det är snabbare och kräver ingen kabel.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB-seriell enhet",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Klart: $OK$ av $TOTAL$ installerade. Tryck på valfri knapp på Choosatron för att se dem i menyn.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Alla språk",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Den här firmwaren kan inte öppna den.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Det gick inte att läsa in berättelsekatalogen. Den här datorn behöver en internetanslutning. Försök igen om en stund.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalog",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Ansluta",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Ansluter…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ av högst $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Koppla från",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron kopplades bort.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Nedladdningen misslyckades (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "nedladdning",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Inbyggd programvara",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "En Choosatron som inte svarar här kan behöva nyare firmware: $1$ först.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "blinkaren",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Berättelser från $1$ · firmware från $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Ledigt utrymme",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Installera",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Installera $N$-berättelser",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Den här datorn laddar ner varje berättelse från berättelsekatalogen, kontrollerar den och skickar den via kabeln. Choosatron behöver inget nätverk alls.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "För en Choosatron som inte kan ansluta till Wi-Fi. Om den kan det, gör $1$-fliken på sin egen webbsida detsamma utan kabel.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Laddar berättelsekatalogen…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ av $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Behöver ungefär $NEED$ av $FREE$ ledigt.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron slutade svara.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Denna Choosatron svarade inte. Dess firmware kan vara för gammal för den här sidan: installera om den via USB med flashkortet och kom sedan tillbaka.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Välj berättelser ovan, efter att du har anslutit.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Nedladdningen är inte en sammanställd Choosatron-berättelse.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron tog filen men har inte bekräftat installationen.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ På denna Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Öppna blinkern",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron-berättelser via USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Tryck $1$ och välj enheten som heter $2$ (i Windows, en $3$ med ett COM-nummer). Choosatron fortsätter att köras; den startar inte om.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "installera om den via USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Ersätter version $VERSION$ på denna Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Söka",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Nedladdningen matchar inte katalogens kontrollsumma, så den kan vara skadad.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Visar $N$ av $TOTAL$-utgåvor.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Nedladdningen är $GOT$ byte och katalogen säger $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ av $TOTAL$ installerat.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Anslut Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Välj berättelser",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Installera",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Berättelser",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Markera berättelserna för att installera.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Installera berättelser via USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Behöver ungefär $NEED$, och $FREE$ är ledig. Installationen avbryts när utrymmet tar slut.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Denna Choosatron rymmer högst $MAX$ berättelser och har $HAVE$, så alla dessa får inte plats.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Uppdaterar kopian på denna Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Ominstallera eller återställ via USB",

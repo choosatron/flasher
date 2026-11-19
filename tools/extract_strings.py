@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write locales/en.json: every translatable string on the page, from its source.
 
-    index.html   data-i18n="key"        the element's text
+    *.html       data-i18n="key"        the element's text
                  data-i18n-parts="key"  a sentence with markup; child elements
                                         become $1$, $2$... (see i18n.js)
     *.js         t('key', 'English' + 'more', {...})
@@ -28,7 +28,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EN = os.path.join(ROOT, "locales", "en.json")
-JS_FILES = ["flasher.js"]
+HTML_FILES = ["index.html", "stories.html"]
+JS_FILES = ["flasher.js", "stories.js"]
 
 T_CALL = re.compile(r"""\bt\(\s*'([a-z0-9_.]+)'\s*,\s*((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)""")
 JS_STR = re.compile(r"'((?:[^'\\]|\\.)*)'")
@@ -96,10 +97,15 @@ class Marks(html.parser.HTMLParser):
 
 
 def extract():
-    marks = Marks()
-    with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
-        marks.feed(f.read())
-    catalog = dict(marks.found)
+    catalog = {}
+    for name in HTML_FILES:
+        marks = Marks()
+        with open(os.path.join(ROOT, name), encoding="utf-8") as f:
+            marks.feed(f.read())
+        for key, entry in marks.found.items():
+            if key in catalog and catalog[key]["message"] != entry["message"]:
+                sys.exit("%s: two different English texts" % key)
+            catalog[key] = entry
     for name in JS_FILES:
         with open(os.path.join(ROOT, name), encoding="utf-8") as f:
             source = f.read()

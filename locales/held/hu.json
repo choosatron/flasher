@@ -159,6 +159,14 @@
     "message": "Chrome vagy Edge böngészőre van szükséged a számítógépeden",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Ha olyan Choosatron-hez szeretnél történeteket hozzáadni, amelyek nem érhetők el Wi-Fi-n, használd az $1$ szolgáltatást.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Történetek telepítése USB-n keresztül",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Használd ezt az oldalt, ha egy Choosatron nem indul el, vagy nem frissíthető a saját weboldaláról. Ha a weboldala továbbra is működik, akkor frissíts az ott található $1$ fülről: ez gyorsabb és nem igényel kábelt.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB soros eszköz",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Kész: $OK$ / $TOTAL$ telepítve. Nyomj meg bármelyik gombot a Choosatron-en, hogy lásd őket a menüjében.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Minden nyelv",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Ez a firmware nem tudja megnyitni.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "A történetkatalógus betöltése sikertelen. Ehhez a számítógéphez internetkapcsolat szükséges; próbáld újra később.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalógus",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Csatlakozás",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Kapcsolódás…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "Legfeljebb $MAX$ $HAVE$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Leválasztás",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "A Choosatron lecsatlakozott.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "A letöltés sikertelen (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "letöltés",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Firmware",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Egy itt nem válaszoló Choosatron-nek újabb firmware-re lehet szüksége: Először $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "a villogó",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Történetek az $1$-től · firmware az $2$-től",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Szabad hely",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Telepítés",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Telepítsd az $N$ történeteket",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Ez a számítógép letölti az egyes történeteket a történetkatalógusból, ellenőrzi őket, és elküldi a kábelen. Az Choosatron-nek egyáltalán nincs szüksége hálózatra.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Egy olyan Choosatron készülék esetében, ami nem tud Wi-Fi-re kapcsolódni. Ha igen, akkor a saját weboldalán található $1$ fül ugyanezt teszi kábel nélkül.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "A történetkatalógus betöltése…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ / $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Körülbelül $NEED$-re van szüksége az $FREE$ ingyenes tartalmából.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Az Choosatron elhallgatott.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Ez a Choosatron nem válaszolt. Lehet, hogy a firmware-je túl régi ehhez az oldalhoz: telepítsd újra USB-n keresztül a flasherrel, majd gyere vissza.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "A csatlakozás után válassza ki a fenti történeteket.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "A letöltött anyag nem egy összeállított Choosatron történet.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Az Choosatron átvette a fájlt, de nem erősítette meg a telepítést.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Ezen a Choosatron-en",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Nyissa ki a villogót",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron történetek USB-n keresztül",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Nyomd meg az $1$ gombot, és válaszd ki az $2$ nevű eszközt (Windows rendszeren egy $3$-et COM számmal). Az Choosatron továbbra is fut; nem indul újra.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "telepítsd újra USB-n keresztül",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Lecseréli a $VERSION$ verziót ezen a Choosatron-en",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Keresés",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "A letöltés nem egyezik a katalógus ellenőrzőösszegével, ezért sérült lehet.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "$N$/$TOTAL$ kiadás megjelenítése.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "A letöltés mérete $GOT$ bájt, a katalógusban pedig $WANT$ szerepel.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$/$TOTAL$ telepítve.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Csatlakoztassa a Choosatron-et",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Válassz történeteket",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Telepítés",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Történetek",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Jelöld be a telepíteni kívánt történeteket.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Történetek telepítése USB-n keresztül",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Körülbelül $NEED$-re van szüksége, és az $FREE$ ingyenes. A telepítés leáll, ha elfogy a hely.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Ez a Choosatron legfeljebb $MAX$ történeteket tartalmaz, és $HAVE$ is van benne, így nem mindegyik fér bele.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Frissíti a másolatot ezen a Choosatron-en",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Újratelepítés vagy helyreállítás USB-n keresztül",

@@ -159,6 +159,14 @@
     "message": "Bilgisayarınızda Chrome veya Edge tarayıcısı yüklü olmalı.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Wi-Fi bağlantısı olmayan bir Choosatron'e hikaye eklemek için $1$ kullanın.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Hikayeleri USB üzerinden yükleyin",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Choosatron başlatılamıyorsa veya kendi web sayfasından güncellenemiyorsa bu sayfayı kullanın. Web sayfası hala çalışıyorsa, bunun yerine oradaki $1$ sekmesinden güncelleyin: daha hızlıdır ve kablo gerektirmez.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB Seri Aygıtı",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Tamamlandı: $TOTAL$'ten $OK$ kuruldu. Menüsünde görmek için Choosatron üzerindeki herhangi bir düğmeye basın.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Tüm diller",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Bu yazılım dosyayı açamıyor.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Hikaye kataloğu yüklenemedi. Bu bilgisayarın internet bağlantısına ihtiyacı var; lütfen bir süre sonra tekrar deneyin.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalog",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Bağlamak",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Bağlantı kuruluyor…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ en fazla $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Bağlantıyı kes",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron bağlantısı kesildi.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "İndirme başarısız oldu (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "indiriliyor",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Ürün yazılımı",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Burada yanıt vermeyen bir Choosatron cihazının daha yeni bir bellenime ihtiyacı olabilir: önce $1$ cihazını yükleyin.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "flaşör",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "$1$'ten Hikayeler · $2$'ten Firmware",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Boş alan",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Düzenlemek",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "$N$ hikayelerini yükleyin",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Bu bilgisayar, öykü kataloğundaki her öyküyü indirir, kontrol eder ve kablo üzerinden gönderir. Choosatron'ın hiçbir ağa ihtiyacı yoktur.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Wi-Fi'ye bağlanamayan bir Choosatron için. Eğer bağlanabiliyorsa, kendi web sayfasındaki $1$ sekmesi aynı işlevi kabloya gerek kalmadan yerine getirir.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Hikaye kataloğu yükleniyor…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ / $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "$FREE$'in $NEED$'i hakkında ihtiyaçlar ücretsizdir.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron cevap vermeyi kesti.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Bu Choosatron cevap vermedi. Firmware'i bu sayfa için çok eski olabilir: flasher ile USB üzerinden yeniden yükleyin, sonra geri gelin.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Bağlantı kurduktan sonra yukarıdaki hikayelerden birini seçin.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "İndirilen dosya, derlenmiş bir Choosatron öyküsü değildir.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron dosyayı aldı ancak kurulumu onaylamadı.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Bu Choosatron'te",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Flaşörü açın",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron Hikayeleri USB Üzerinden",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "$1$ tuşuna basın ve $2$ adlı aygıtı seçin (Windows'ta, COM numarasına sahip bir $3$). Choosatron çalışmaya devam eder; yeniden başlatılmaz.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "USB üzerinden yeniden yükleyin",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Bu Choosatron üzerindeki $VERSION$ sürümünü değiştirir.",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Aramak",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "İndirilen dosya, kataloğun sağlama toplamıyla eşleşmiyor, bu nedenle hasar görmüş olabilir.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "$TOTAL$ baskıdan $N$ tanesi gösteriliyor.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "İndirilen dosya $GOT$ bayt, katalogda ise $WANT$ yazıyor.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ of $TOTAL$ installed.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Choosatron'ı bağlayın",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Hikayeleri seçin",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Düzenlemek",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Hikayeler",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Yüklemek istediğiniz hikayeleri işaretleyin.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Hikayeleri USB üzerinden yükleyin",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Yaklaşık $NEED$ ve $FREE$ boyutundaki alanlar ücretsizdir. Alan dolduğunda kurulum durur.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Bu Choosatron en fazla $MAX$ hikaye barındırıyor ve $HAVE$ içeriyor, bu yüzden bunların hepsi sığmayabilir.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Bu Choosatron'teki metni günceller.",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "USB üzerinden yeniden yükleyin veya kurtarın.",

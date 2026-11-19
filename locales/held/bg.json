@@ -159,6 +159,14 @@
     "message": "Нуждаете се от Chrome или Edge на компютър",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "За да добавите истории към Choosatron, който не може да се свърже с Wi-Fi, използвайте $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Инсталиране на истории през USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Използвайте тази страница, когато Choosatron не стартира или не може да бъде актуализиран от собствената си уеб страница. Ако уеб страницата му все още работи, актуализирайте от раздела $1$ там: това е по-бързо и не изисква кабел.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB серийно устройство",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Готово: Инсталирани са $OK$ от $TOTAL$. Натиснете произволен бутон на Choosatron, за да ги видите в менюто му.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Всички езици",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Този фърмуер не може да го отвори.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Каталогът с истории не можа да бъде зареден. Този компютър се нуждае от интернет връзка; опитайте отново след малко.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Каталог",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Свържете се",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Свързване…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ от най-много $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Изключване",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron беше прекъснат.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Изтеглянето не бе успешно (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "изтегляне",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Фърмуер",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Choosatron, който не отговаря тук, може да се нуждае от по-нов фърмуер: първо $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "мигачът",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Истории от $1$ · фърмуер от $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Свободно пространство",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Инсталиране",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Инсталиране на $N$ истории",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Този компютър изтегля всяка история от каталога с истории, проверява я и я изпраща по кабела. Choosatron изобщо не се нуждае от мрежа.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "За Choosatron, който не може да се свърже с Wi-Fi. Ако може, разделът $1$ на собствената му уеб страница прави същото без кабел.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Зареждане на каталога с истории…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ от $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Нужни са около $NEED$ от $FREE$ безплатните.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron спря да отговаря.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Този Choosatron не отговори. Фърмуерът му може да е твърде стар за тази страница: преинсталирайте го през USB с флашъра, след което се върнете.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Изберете историите по-горе, след като се свържете.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Изтеглянето не е компилирана история от Choosatron.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron взе файла, но не е потвърдил инсталирането.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ На това Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Отворете мигача",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron Истории през USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Натиснете $1$ и изберете устройството с име $2$ (в Windows, $3$ с COM номер). Choosatron продължава да работи; не се рестартира.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "преинсталирайте през USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Заменя версия $VERSION$ на този Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Търсене",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Изтегленият файл не съответства на контролната сума на каталога, така че може да е повреден.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Показват се $N$ от $TOTAL$ издания.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ КБ",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Изтеглянето е $GOT$ байта, а каталогът показва $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "Инсталирани са $OK$ от $TOTAL$.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Свържете Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Изберете истории",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Инсталиране",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Истории",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Отбележете историите, които да инсталирате.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Инсталиране на истории през USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Необходими са около $NEED$, а $FREE$ е безплатно. Инсталацията спира, когато мястото свърши.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Този Choosatron побира най-много $MAX$ етажа и има $HAVE$, така че не всички от тях ще се поберат.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Актуализира копието на това Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Преинсталирайте или възстановете през USB",

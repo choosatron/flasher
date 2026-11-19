@@ -159,6 +159,14 @@
     "message": "컴퓨터에 Chrome 또는 Edge 브라우저가 설치되어 있어야 합니다.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Wi-Fi에 연결할 수 없는 Choosatron에 스토리를 추가하려면 $1$를 사용하세요.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "USB를 통해 스토리를 설치하세요",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Choosatron 제품이 시작되지 않거나 자체 웹 페이지에서 업데이트할 수 없는 경우 이 페이지를 사용하십시오. 웹 페이지가 여전히 작동하는 경우, 해당 웹 페이지의 $1$ 탭에서 업데이트하십시오. 더 빠르고 케이블이 필요하지 않습니다.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB 직렬 장치",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "완료: $TOTAL$의 $OK$가 설치되었습니다. Choosatron의 아무 버튼이나 눌러 메뉴에서 확인하세요.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "모든 언어",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "이 펌웨어로는 열 수 없습니다.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "스토리 목록을 불러올 수 없습니다. 이 컴퓨터는 인터넷 연결이 필요합니다. 잠시 후 다시 시도해 주세요.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "목록",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "연결하다",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "연결 중…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ 최대 $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "연결을 끊으세요",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron 연결이 끊어졌습니다.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "다운로드에 실패했습니다(HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "다운로드 중",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "펌웨어",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "여기에 응답하지 않는 Choosatron 모델은 최신 펌웨어($1$부터)가 필요할 수 있습니다.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "깜빡이는 사람",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "$1$의 이야기 · $2$의 펌웨어",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "여유 공간",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "설치하다",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "$N$ 스토리를 설치하세요",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "이 컴퓨터는 스토리 카탈로그에서 각 스토리를 다운로드하고, 검토한 후 케이블을 통해 전송합니다. Choosatron는 네트워크가 전혀 필요하지 않습니다.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Wi-Fi에 연결할 수 없는 Choosatron 모델의 경우입니다. Wi-Fi에 연결할 수 있다면, $1$ 웹페이지의 해당 제품 탭에서 케이블 없이도 동일한 기능을 사용할 수 있습니다.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "스토리 카탈로그를 불러오는 중…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$TOTAL$의 $N$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "$FREE$ 중 약 $NEED$개가 필요합니다.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron는 더 이상 응답하지 않았습니다.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "이 Choosatron는 응답하지 않았습니다. 펌웨어 버전이 너무 오래되어 이 페이지에 적합하지 않을 수 있습니다. 플래셔를 사용하여 USB를 통해 펌웨어를 다시 설치한 후 다시 시도해 주세요.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "연결 후 위의 스토리를 선택하세요.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "다운로드 파일은 Choosatron 스토리를 컴파일한 파일이 아닙니다.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron는 파일을 가져갔지만 설치를 확인하지 않았습니다.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ 이 Choosatron에",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "깜빡이 스위치를 켜세요",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "USB를 통한 Choosatron 스토리",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "$1$ 키를 누르고 $2$라는 장치를 선택하십시오(Windows에서는 COM 번호가 포함된 $3$). Choosatron는 계속 실행되며 재시작되지 않습니다.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "USB를 통해 다시 설치하세요.",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "이 Choosatron 버전에서 $VERSION$ 버전을 대체합니다.",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "찾다",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "다운로드한 파일의 체크섬이 카탈로그의 체크섬과 일치하지 않으므로 파일이 손상되었을 수 있습니다.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "$TOTAL$ 에디션 중 $N$ 에디션을 표시합니다.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "다운로드 크기는 $GOT$바이트이고 카탈로그에는 $WANT$로 표시되어 있습니다.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$TOTAL$ 중 $OK$가 설치되었습니다.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Choosatron를 연결하세요",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "이야기를 선택하세요",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "설치하다",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "이야기들",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "설치할 스토리를 선택하세요.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "USB를 통해 스토리를 설치하세요",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "약 $NEED$개의 공간이 필요하고, $FREE$개의 공간은 여유가 있습니다. 공간이 부족해지면 설치가 중단됩니다.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "이 Choosatron 폴더에는 최대 $MAX$개의 스토리가 들어갈 수 있고 $HAVE$개의 스토리도 포함되어 있으므로 모든 스토리가 다 들어가지는 않습니다.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "이 Choosatron의 내용을 업데이트합니다.",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "USB를 통해 재설치 또는 복구",

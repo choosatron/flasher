@@ -159,6 +159,14 @@
     "message": "Для работы вам потребуется браузер Chrome или Edge на компьютере.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Чтобы добавить материалы в Choosatron, который не может подключиться к Wi-Fi, используйте $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Установка историй через USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Используйте эту страницу, если Choosatron не запускается или не может быть обновлен через собственный веб-сайт. Если веб-страница по-прежнему работает, обновите систему через вкладку $1$ на этой странице: это быстрее и не требует кабеля.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB-последовательное устройство",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Готово: $OK$ из $TOTAL$ установлены. Нажмите любую кнопку на Choosatron, чтобы увидеть их в меню.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Все языки",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Данная прошивка не может его открыть.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Не удалось загрузить каталог рассказов. Для работы этого компьютера требуется подключение к интернету; попробуйте еще раз через некоторое время.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Каталог",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Соединять",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Подключение…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$, максимум $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Отключить",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron был отключен.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Загрузка не удалась (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "загрузка",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Прошивка",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Для устройства Choosatron, которое не отвечает здесь, возможно, требуется более новая прошивка: сначала $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "мигалка",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Истории с $1$ · прошивка с $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Свободное пространство",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Установить",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Установите истории $N$",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Этот компьютер загружает каждый рассказ из каталога, проверяет его и отправляет по кабелю. Компьютеру Choosatron сеть вообще не нужна.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Для устройства Choosatron, которое не может подключиться к Wi-Fi. Если же может, то вкладка $1$ на его собственной веб-странице делает то же самое без подключения к кабелю.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Загрузка каталога рассказов…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ из $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Требуется около $NEED$ из $FREE$ бесплатно.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron перестал отвечать.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Этот Choosatron не ответил. Возможно, его прошивка слишком старая для этой страницы: переустановите её через USB с помощью программы для прошивки, а затем вернитесь.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "После подключения выберите нужные истории выше.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Загруженный файл не является скомпилированным рассказом Choosatron.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Программа Choosatron приняла файл, но не подтвердила его установку.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ На этом Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Включите мигалку",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Истории Choosatron через USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Нажмите $1$ и выберите устройство с именем $2$ (в Windows это $3$ с номером COM-порта). Устройство Choosatron продолжает работать и не перезапускается.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "переустановите его через USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Заменяет версию $VERSION$ на этом Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Поиск",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Загруженный файл не соответствует контрольной сумме каталога, поэтому он может быть поврежден.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Показаны издания $N$ из $TOTAL$.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Размер загружаемого файла составляет $GOT$ байт, а в каталоге указано $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "Установлен $OK$ из $TOTAL$.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Подключите Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Выбирайте истории",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Установить",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Истории",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Отметьте истории, которые хотите установить.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Установка историй через USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Требуется около $NEED$, а $FREE$ бесплатен. Установка останавливается, когда заканчивается место.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "В этот Choosatron помещается максимум $MAX$ рассказов, а также $HAVE$, поэтому не все из них поместятся.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Обновляет текст по этому адресу Choosatron",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Переустановите или восстановите систему с USB-накопителя.",

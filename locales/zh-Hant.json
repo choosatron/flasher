@@ -159,6 +159,14 @@
     "message": "你需要電腦上的 Chrome 或 Edge 瀏覽器。",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "若要為無法連線 Wi-Fi 的 Choosatron 新增故事，請使用 $1$。",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "透過 USB 安裝故事",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "當 Choosatron 無法啟動或無法透過其自身網頁更新時，請使用此頁面。如果其網頁仍然可以正常訪問，請改用網頁上的 $1$ 選項卡進行更新：這樣速度更快，而且無需連接線。",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB 串口裝置",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "完成：$TOTAL$ 中的 $OK$ 已安裝。按下 Choosatron 上的任何按鈕即可在其選單中查看它們。",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "所有語言",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "此韌體無法打開它。",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "故事目錄無法載入。您的電腦需要連接網路；請稍後再試。",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "目錄",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "連接",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "正在連線…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ 至多 $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "斷開",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron 已斷開連線。",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "下載失敗（HTTP $STATUS$）。",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "下載",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "韌體",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "如果 Choosatron 在此處沒有回應，則可能需要更新韌體：首先是 $1$。",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "閃光器",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "來自 $1$ 的故事 · 來自 $2$ 的韌體",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "空閒空間",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "安裝",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "安裝 $N$ 故事",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "這台電腦從故事目錄中下載每個故事，進行檢查，然後透過電纜發送出去。 Choosatron 完全不需要網路。",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "對於無法連接 Wi-Fi 的 Choosatron，如果可以連接，則在其專屬網頁上的 $1$ 標籤頁也能實現相同的功能，無需網線連接。",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "正在載入故事目錄…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$TOTAL$ 的 $N$：$STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "需要大約 $NEED$ 的 $FREE$ 免費。",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron 停止應答。",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "這台 Choosatron 沒有回應。它的韌體可能太舊，不適用於此頁面：請使用刷機工具透過 USB 重新安裝韌體，然後再回來查看。",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "連接後，請選擇上方的故事。",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "下載內容並非 Choosatron 故事集。",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron 已接收文件，但尚未確認安裝。",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ 在這 Choosatron 上",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "開啟閃光燈",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "透過 USB 講述 Choosatron 故事",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "按下 $1$ 鍵，然後選擇名為 $2$ 的裝置（在 Windows 系統中，裝置名稱為 $3$，並附有 COM 連接埠號碼）。 Choosatron 設備會繼續運行，不會重新啟動。",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "透過 USB 重新安裝",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "取代此 Choosatron 上的 $VERSION$ 版本",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "搜尋",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "下載的檔案與目錄的校驗和不匹配，因此可能已損壞。",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "顯示 $TOTAL$ 個版本中的 $N$ 個版本。",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "下載檔案大小為 $GOT$ 位元組，目錄顯示為 $WANT$。",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "已安裝 $TOTAL$ 中的 $OK$。",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "連接 Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "選擇故事",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "安裝",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "故事",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "勾選要安裝的故事。",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "透過 USB 安裝故事",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "需要大約 $NEED$ 的空間，其中 $FREE$ 是免費的。當空間不足時，安裝將停止。",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "這個 Choosatron 最多可以容納 $MAX$ 個故事，並且有 $HAVE$ 個故事，所以並非所有故事都能容納。",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "更新此 Choosatron 上的副本",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "透過 USB 重新安裝或恢復",

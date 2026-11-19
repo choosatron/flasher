@@ -159,6 +159,14 @@
     "message": "Je hebt Chrome of Edge op een computer nodig.",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Om verhalen toe te voegen aan een Choosatron die geen wifi-verbinding heeft, gebruik je $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Verhalen installeren via USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Gebruik deze pagina als een Choosatron niet opstart of niet kan worden bijgewerkt via de eigen webpagina. Als de webpagina nog wel werkt, kunt u de update uitvoeren via het $1$-tabblad op die pagina: dat is sneller en vereist geen kabel.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB-serieel apparaat",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Klaar: $OK$ van $TOTAL$ geïnstalleerd. Druk op een willekeurige knop op de Choosatron om ze in het menu te bekijken.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Alle talen",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Deze firmware kan het niet openen.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "De verhalencatalogus kon niet worden geladen. Deze computer heeft een internetverbinding nodig; probeer het over een moment opnieuw.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Catalogus",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Verbinden",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Verbinden…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ of maximaal $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Verbinding verbreken",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "De Choosatron is losgekoppeld.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "De download is mislukt (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "downloaden",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Firmware",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Een Choosatron die hier niet reageert, heeft mogelijk nieuwere firmware nodig: eerst $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "de knipperlicht",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "Verhalen van $1$ · firmware van $2$",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Vrije ruimte",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Installeren",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Installeer $N$-verhalen",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Deze computer downloadt elk verhaal uit de verhalencatalogus, controleert het en verstuurt het via de kabel. De Choosatron heeft helemaal geen netwerk nodig.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Voor een Choosatron die geen verbinding met wifi kan maken. Als dat wel kan, doet het $1$-tabblad op de eigen webpagina hetzelfde, maar dan zonder kabel.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "De verhalencatalogus wordt geladen…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ van $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Heeft ongeveer $NEED$ van de $FREE$ vrije ruimte nodig.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "De Choosatron reageerde niet meer.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Deze Choosatron reageerde niet. De firmware is mogelijk te oud voor deze pagina: installeer deze opnieuw via USB met de flasher en kom dan terug.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Kies na het inloggen de bovenstaande verhalen.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "De download bevat geen samengesteld Choosatron-verhaal.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "De Choosatron heeft het bestand ontvangen, maar de installatie nog niet bevestigd.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Op deze Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Open de knipperlichtschakelaar",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron-verhalen via USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Druk op $1$ en selecteer het apparaat met de naam $2$ (in Windows een $3$ met een COM-nummer). De Choosatron blijft actief; deze start niet opnieuw op.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "Installeer het opnieuw via USB.",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Vervangt versie $VERSION$ op deze Choosatron",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Zoekopdracht",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "De download komt niet overeen met de checksum van de catalogus, dus het bestand is mogelijk beschadigd.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "$N$ van de $TOTAL$ edities worden weergegeven.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "De download is $GOT$ bytes groot en de catalogus vermeldt $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "$OK$ van $TOTAL$ geïnstalleerd.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Sluit de Choosatron aan",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Kies verhalen",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Installeren",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Verhalen",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Vink de verhalen aan die je wilt installeren.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Verhalen installeren via USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Vereist ongeveer $NEED$, en $FREE$ is vrij. De installatie stopt wanneer de schijfruimte op is.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Deze Choosatron bevat maximaal $MAX$ verhalen en heeft $HAVE$, dus niet al deze verhalen passen erin.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "De tekst op deze Choosatron wordt bijgewerkt.",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Opnieuw installeren of herstellen via USB",

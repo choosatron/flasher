@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choosatron Stories over USB</title>
+<meta name="description" content="Install stories from the Choosatron story catalog over USB, from Chrome or Edge.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="flasher.css">
+</head>
+<body>
+<main>
+
+<header>
+   <h1 translate="no">Choosatron</h1>
+   <div class="sub" data-i18n="stories.title">Install stories over USB</div>
+   <div class="lang-row">
+      <label for="lang" class="sr-only" data-i18n="language">Language</label>
+      <select id="lang" translate="no"></select>
+   </div>
+</header>
+
+<!-- Shown instead of everything below when the browser has no Web Serial. -->
+<div class="card bad" id="no-serial" hidden>
+   <h2 data-i18n="no_serial.title">This browser cannot reach a Choosatron</h2>
+   <p data-i18n-parts="no_serial.need">Installing over USB needs <strong>Chrome</strong> or <strong>Edge</strong> on a computer (Windows, macOS, Linux or a Chromebook). Safari, Firefox, and browsers on phones and tablets cannot talk to USB devices.</p>
+   <p class="dim" data-i18n="no_serial.again">Open this page in Chrome or Edge and start again.</p>
+</div>
+
+<div id="app">
+
+<p class="intro" data-i18n-parts="stories.intro_when">For a Choosatron that cannot get on Wi-Fi. If it can, the <strong data-i18n="stories.catalog_tab">Catalog</strong> tab on its own web page does the same with no cable.</p>
+
+<p class="intro" data-i18n="stories.intro_how">This computer downloads each story from the story catalog, checks it, and sends it down the cable. The Choosatron needs no network at all.</p>
+
+<div class="card">
+   <h2><span class="step">1</span> <span data-i18n="stories.step1">Connect the Choosatron</span></h2>
+   <ol class="steps">
+      <li data-i18n="step3.cable">Connect the Choosatron to this computer with a USB-C cable. Some cables only charge; if nothing is found, try another.</li>
+      <li data-i18n-parts="stories.pick">Press <strong data-i18n="stories.connect">Connect</strong> and pick the device named <em translate="no">USB JTAG/serial debug unit</em> (on Windows, a <em data-i18n="step3.windows_device">USB Serial Device</em> with a COM number). The Choosatron keeps running; it does not restart.</li>
+   </ol>
+   <button type="button" id="connect">Connect</button>
+   <div id="device" class="info" hidden></div>
+</div>
+
+<div class="card">
+   <h2><span class="step">2</span> <span data-i18n="stories.step2">Choose stories</span></h2>
+   <div id="cat-state" class="dim" data-i18n="stories.loading">Loading the story catalog…</div>
+   <div id="cat-body" hidden>
+      <div class="filters">
+         <div>
+            <label for="cat-lang" data-i18n="language">Language</label>
+            <select id="cat-lang"></select>
+         </div>
+         <div>
+            <label for="cat-q" data-i18n="stories.search">Search</label>
+            <input type="search" id="cat-q" autocomplete="off">
+         </div>
+      </div>
+      <div id="cat-count" class="dim small"></div>
+      <ul id="cat-list" class="pick-list"></ul>
+   </div>
+</div>
+
+<div class="card">
+   <h2><span class="step">3</span> <span data-i18n="stories.step3">Install</span></h2>
+   <div id="selection" class="dim" data-i18n="stories.none_chosen">Choose stories above, after connecting.</div>
+   <button type="button" id="install" disabled>Install</button>
+   <div id="progress" class="progress" hidden>
+      <div class="bar"><div class="fill" id="progress-fill"></div></div>
+      <div class="progress-text" id="progress-text"></div>
+   </div>
+   <div id="status" class="status" hidden></div>
+   <details id="log-box">
+      <summary data-i18n="details">Details</summary>
+      <pre id="log" translate="no"></pre>
+   </details>
+</div>
+
+<p class="dim small" data-i18n-parts="stories.firmware_link">A Choosatron that does not answer here may need newer firmware: <a href="./" data-i18n="stories.reinstall_link">reinstall it over USB</a> first.</p>
+
+</div>
+
+<footer data-i18n-parts="stories.footer">Stories from <a href="../story-catalog/" translate="no">choosatron.github.io/story-catalog</a> &middot; firmware from <a href="./" data-i18n="stories.flasher">the flasher</a></footer>
+
+</main>
+<script type="module" src="stories.js"></script>
+</body>
+</html>

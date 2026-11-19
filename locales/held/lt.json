@@ -159,6 +159,14 @@
     "message": "Jums reikia „Chrome“ arba „Edge“ kompiuteryje",
     "source": "331ca486fc74"
   },
+  "intro.stories": {
+    "message": "Norėdami pridėti istorijų prie Choosatron, kurios negalima pasiekti per „Wi-Fi“, naudokite $1$.",
+    "source": "22f5a754b6b7"
+  },
+  "intro.stories_link": {
+    "message": "Įdiegti istorijas per USB",
+    "source": "3889c43b4526"
+  },
   "intro.when": {
     "message": "Šį puslapį naudokite, kai Choosatron nepavyksta paleisti arba negalima atnaujinti iš jo paties tinklalapio. Jei tinklalapis vis dar veikia, atnaujinkite iš ten esančio skirtuko $1$: tai greičiau ir nereikia laido.",
     "source": "afd0646e13c0"
@@ -310,6 +318,206 @@
   "step3.windows_device": {
     "message": "USB serijinis įrenginys",
     "source": "a2d9c0a67a10"
+  },
+  "stories.all_done": {
+    "message": "Atlikta: $OK$ iš $TOTAL$ įdiegta. Paspauskite bet kurį Choosatron mygtuką, kad pamatytumėte juos meniu.",
+    "source": "bba19fffe572"
+  },
+  "stories.all_languages": {
+    "message": "Visos kalbos",
+    "source": "acce3d0e30f9"
+  },
+  "stories.cannot_open": {
+    "message": "Ši programinė įranga negali jo atidaryti.",
+    "source": "bdbc064575b8"
+  },
+  "stories.catalog_down": {
+    "message": "Nepavyko įkelti istorijų katalogo. Šiam kompiuteriui reikalingas interneto ryšys; bandykite dar kartą po akimirkos.",
+    "source": "09cefd84e046"
+  },
+  "stories.catalog_tab": {
+    "message": "Katalogas",
+    "source": "3877d14889a9"
+  },
+  "stories.connect": {
+    "message": "Prisijungti",
+    "source": "1a2303ede074"
+  },
+  "stories.connecting": {
+    "message": "Jungiamasi…",
+    "source": "72021eb70e91"
+  },
+  "stories.count_of": {
+    "message": "$HAVE$ iš daugiausia $MAX$",
+    "source": "e7e506e94673"
+  },
+  "stories.disconnect": {
+    "message": "Atjungti",
+    "source": "acfc5be785a9"
+  },
+  "stories.disconnected": {
+    "message": "Choosatron buvo atjungtas.",
+    "source": "f159032a4a9e"
+  },
+  "stories.download_failed": {
+    "message": "Atsisiuntimas nepavyko (HTTP $STATUS$).",
+    "source": "667ce76c3a5b"
+  },
+  "stories.downloading": {
+    "message": "atsisiuntimas",
+    "source": "740223b61ab6"
+  },
+  "stories.firmware": {
+    "message": "Programinė įranga",
+    "source": "c2a314c3b32b"
+  },
+  "stories.firmware_link": {
+    "message": "Choosatron, kuris čia neatsako, gali reikėti naujesnės programinės įrangos: pirmiausia $1$.",
+    "source": "ceb53ea31fc8"
+  },
+  "stories.flasher": {
+    "message": "mirksintis asmuo",
+    "source": "8f1e3a5652c7"
+  },
+  "stories.footer": {
+    "message": "$1$ istorijos · $2$ programinė įranga",
+    "source": "32b1ed7d17d9"
+  },
+  "stories.free": {
+    "message": "Laisva vieta",
+    "source": "64cd989efc14"
+  },
+  "stories.install": {
+    "message": "Įdiegti",
+    "source": "569ca49f4aaf"
+  },
+  "stories.install_n": {
+    "message": "Įdiekite $N$ istorijas",
+    "source": "08098ba022ea"
+  },
+  "stories.intro_how": {
+    "message": "Šis kompiuteris atsisiunčia kiekvieną istoriją iš istorijų katalogo, ją patikrina ir siunčia kabeliu. Choosatron visai nereikia tinklo.",
+    "source": "b1126cc39eb3"
+  },
+  "stories.intro_when": {
+    "message": "Jei Choosatron negali prisijungti prie „Wi-Fi“. Jei gali, tą patį be laido atlieka atskirame $1$ skirtuke esantis tinklalapis.",
+    "source": "4f83c4f4ad22"
+  },
+  "stories.loading": {
+    "message": "Kraunamas istorijų katalogas…",
+    "source": "2071f36f5a2e"
+  },
+  "stories.n_of": {
+    "message": "$N$ iš $TOTAL$: $STORY$",
+    "source": "b74df7ba9061"
+  },
+  "stories.need": {
+    "message": "Reikia apie $NEED$ iš $FREE$ nemokamų.",
+    "source": "f5a995718855"
+  },
+  "stories.no_answer": {
+    "message": "Choosatron nustojo atsiliepti.",
+    "source": "5934d85e2ffd"
+  },
+  "stories.no_story_support": {
+    "message": "Šis Choosatron neatsakė. Jo programinė įranga gali būti per sena šiam puslapiui: įdiekite ją iš naujo per USB su mirksinčiuoju įrenginiu ir grįžkite.",
+    "source": "aa21ab3f1ae9"
+  },
+  "stories.none_chosen": {
+    "message": "Pasirinkite istorijas viršuje, prieš tai prisijungę.",
+    "source": "b8f8a98cdc31"
+  },
+  "stories.not_compiled": {
+    "message": "Atsisiuntimas nėra sudaryta Choosatron istorija.",
+    "source": "31e4dc600633"
+  },
+  "stories.not_confirmed": {
+    "message": "Choosatron paėmė failą, bet nepatvirtino įdiegimo.",
+    "source": "1411f66cc093"
+  },
+  "stories.on_device": {
+    "message": "✓ Šiame Choosatron",
+    "source": "7ecb9c27d6a9"
+  },
+  "stories.open_flasher": {
+    "message": "Atidarykite mirksinčią lemputę",
+    "source": "b955e9ae7645"
+  },
+  "stories.page_title": {
+    "message": "Choosatron istorijos per USB",
+    "source": "2360c844b63a"
+  },
+  "stories.pick": {
+    "message": "Paspauskite $1$ ir pasirinkite įrenginį pavadinimu $2$ (sistemoje „Windows“ – $3$ su COM numeriu). Choosatron veikia toliau; jis nepasileidžia iš naujo.",
+    "source": "9cd507a7a8ee"
+  },
+  "stories.reinstall_link": {
+    "message": "iš naujo įdiegti per USB",
+    "source": "784ee546189a"
+  },
+  "stories.replaces_version": {
+    "message": "Pakeičia $VERSION$ versiją šiame Choosatron įrenginyje",
+    "source": "5a3ef4292fd1"
+  },
+  "stories.search": {
+    "message": "Paieška",
+    "source": "49c266baaaa7"
+  },
+  "stories.sha_mismatch": {
+    "message": "Atsisiuntimas neatitinka katalogo kontrolinės sumos, todėl jis gali būti sugadintas.",
+    "source": "3cc2b6929001"
+  },
+  "stories.showing": {
+    "message": "Rodomi $N$ iš $TOTAL$ leidimų.",
+    "source": "514c0741926a"
+  },
+  "stories.size_kb": {
+    "message": "$SIZE$ KB",
+    "source": "3f586d4c7922"
+  },
+  "stories.size_mismatch": {
+    "message": "Atsisiuntimo dydis yra $GOT$ baitų, o kataloge nurodyta $WANT$.",
+    "source": "181d3b8c7af5"
+  },
+  "stories.some_failed": {
+    "message": "Įdiegta $OK$ iš $TOTAL$.",
+    "source": "081bcefd71c8"
+  },
+  "stories.step1": {
+    "message": "Prijunkite Choosatron",
+    "source": "7b3149f0dfcd"
+  },
+  "stories.step2": {
+    "message": "Pasirinkite istorijas",
+    "source": "32fd43230e13"
+  },
+  "stories.step3": {
+    "message": "Įdiegti",
+    "source": "569ca49f4aaf"
+  },
+  "stories.stories": {
+    "message": "Istorijos",
+    "source": "6d09cf574882"
+  },
+  "stories.tick": {
+    "message": "Pažymėkite norimas įdiegti istorijas.",
+    "source": "796d5559a818"
+  },
+  "stories.title": {
+    "message": "Įdiegti istorijas per USB",
+    "source": "3889c43b4526"
+  },
+  "stories.too_big": {
+    "message": "Reikia maždaug $NEED$, o $FREE$ yra nemokamas. Diegimas sustabdomas, kai pritrūksta vietos.",
+    "source": "ff89048a1c5f"
+  },
+  "stories.too_many": {
+    "message": "Šiame Choosatron yra daugiausia $MAX$ istorijų ir $HAVE$, todėl ne visos jos tiks.",
+    "source": "6f5684a10754"
+  },
+  "stories.updates_copy": {
+    "message": "Atnaujina šio Choosatron kopiją",
+    "source": "e477ca632bb6"
   },
   "title": {
     "message": "Įdiekite iš naujo arba atkurkite per USB",
