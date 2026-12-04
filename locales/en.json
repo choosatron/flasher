@@ -30,7 +30,7 @@
     "message": "Disconnected. To install again, press Connect again."
   },
   "connect.disconnect": {
-    "message": "Disconnect and restart it"
+    "message": "Disconnect and restart the Choosatron"
   },
   "connect.failed": {
     "message": "Could not connect."

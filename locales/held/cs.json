@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Firmware tohoto Choosatron uvádí, že má jinou desku. Instalaci pro jinou desku provádějte pouze v případě, že byla její deska vyměněna.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Který Choosatron je tohle?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "S firmwarem pro druhou desku nefungují tlačítka a tiskárna, dokud není nainstalován správný firmware.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Nová deska Choosatron (2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Starší Choosatron s adaptérovou deskou nebo deska XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabilní",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Znovu se připojte",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Připojit",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Odpojeno. Pro opětovnou instalaci stiskněte znovu tlačítko Připojit.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Odpojte a restartujte Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Nepodařilo se připojit.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Připojeno. Toto je nový Choosatron s deskou z roku 2026.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Připojeno. Jedná se o starší Choosatron s adaptérovou deskou nebo s deskou XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Zařízení Choosatron bylo odpojeno. Pro instalaci jej znovu připojte.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Stiskněte $1$. Prohlížeč se zeptá, které zařízení má použít: vyberte zařízení s názvem $2$ (ve Windows $3$ s číslem COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Čtu, jakou desku má tento Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Odpojeno. Choosatron se restartuje.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Hledám desku se starším firmwarem: $DONE$ z $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Připojte Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Připojeno. Tato Choosatron nemá žádný firmware, který by stránka dokázala přečíst, takže nedokáže zjistit, jakou desku má.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Podrobnosti",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ je nainstalována na smazaném zařízení Choosatron, které se restartuje jako nové. Vytiskne si instalační list a zobrazí se jako vlastní otevřená Wi-Fi síť s názvem Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Dalším pokusem o instalaci nic neztratíte: znovu připojte kabel, stiskněte tlačítko Připojit a poté tlačítko Nainstalovat.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Instalace nebyla dokončena.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Tento soubor není obrazem pro obnovení Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Tento obraz je pro druhou desku. Na této Choosatron by tlačítka a tiskárna nefungovaly, dokud by nebyl nainstalován správný obraz.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Tento obraz je „ $NAME$ “, nikoli firmware Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Instalace a resetování nastavení",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Instalovat",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ napsáno a ověřeno",
@@ -215,6 +325,11 @@
     "message": "Choosatron Blikající",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Nejprve připojte Choosatron: stránka stáhne firmware pro nalezenou desku.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Stažený soubor je poškozený: neodpovídá verzi. Znovu načtěte stránku a zkuste to znovu.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Pro tuto desku zatím nebyl publikován žádný firmware. Z tohoto počítače si stále můžete nainstalovat obraz pro obnovení.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Zatím nebyl publikován žádný firmware. Z tohoto počítače si stále můžete nainstalovat bitovou kopii pro obnovení.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

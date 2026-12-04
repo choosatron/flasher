@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Уласная прашыўка гэтага Choosatron паказвае, што ў яго іншая плата. Усталёўвайце для іншай платы толькі ў тым выпадку, калі яе плата была зменена.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Які гэта Choosatron?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "З прашыўкай для іншай платы кнопкі і прынтар не будуць працаваць, пакуль не будзе ўсталявана патрэбная прашыўка.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Новая дошка Choosatron (2026 г.)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Старая мадэль Choosatron з адаптарнай платай або плата XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Бэта-версія",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Стабільны",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Зноў падключыцеся",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Падключыцца",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Адключана. Каб усталяваць зноў, зноў націсніце «Падключыцца».",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Адключыце і перазапусціце Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Не атрымалася падключыцца.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Падключана. Гэта новы Choosatron з платай 2026 года.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Падключана. Гэта старая мадэль Choosatron з платай адаптара або з платай XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Прылада Choosatron была адключана. Падключыце яе зноў для ўсталёўкі.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Націсніце $1$. Браўзер запытае, якую прыладу выкарыстоўваць: выберыце прыладу з назвай $2$ (у Windows — $3$ з нумарам COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Чытаю, якая дошка ў гэтага Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Адключана. Choosatron перазапускаецца.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Шукаю плату са старой прашыўкай: $DONE$ з $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Падключыце Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Падключана. У гэтага Choosatron няма прашыўкі, якую старонка можа прачытаць, таму яна не можа вызначыць, якая ў яго плата.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Падрабязнасці",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ усталявана на сцёртым Choosatron, які перазапускаецца як новы. Ён друкуе сваю ўстаноўку і адлюстроўваецца як уласная адкрытая сетка Wi-Fi пад назвай Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Нічога не страціце, калі паспрабуеце яшчэ раз: зноў падключыце кабель, зноў націсніце «Падключыцца», а затым «Усталяваць».",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Усталёўка не скончылася.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Гэты файл не з'яўляецца вобразам аднаўлення Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Гэты вобраз прызначаны для іншай платы. На гэтай Choosatron кнопкі і прынтар не будуць працаваць, пакуль не будзе ўсталяваны патрэбны вобраз.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Гэты вобраз — «$NAME$», а не прашыўка Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Усталяваць і скінуць налады",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Усталяваць",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ напісана і праверана",
@@ -215,6 +325,11 @@
     "message": "Choosatron Мігалка",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Спачатку падключыце Choosatron: старонка загружае прашыўку для знойдзенай платы.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Спампаваны файл пашкоджаны: ён не адпавядае рэлізу. Перазагрузіце старонку і паспрабуйце яшчэ раз.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Для гэтай платы пакуль не апублікавана прашыўка. Вы ўсё яшчэ можаце ўсталяваць вобраз аднаўлення з гэтага кампутара.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Прашыўка пакуль не апублікавана. Вы ўсё яшчэ можаце ўсталяваць вобраз аднаўлення з гэтага кампутара.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

@@ -380,7 +380,7 @@ function updateInstall() {
    $( 'fw-pick' ).disabled = busy || !$( 'fw-pick' ).options.length;
    const conn = $( 'connect' );
    conn.disabled = busy;
-   conn.textContent = session ? t( 'connect.disconnect', 'Disconnect and restart it' )
+   conn.textContent = session ? t( 'connect.disconnect', 'Disconnect and restart the Choosatron' )
                               : connected ? t( 'connect.again', 'Connect again' )
                               : t( 'connect.button', 'Connect' );
 }

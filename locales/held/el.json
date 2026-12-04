@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Το ίδιο το υλικολογισμικό αυτού του Choosatron λέει ότι έχει την άλλη πλακέτα. Εγκαταστήστε για διαφορετική πλακέτα μόνο εάν η πλακέτα της έχει αλλάξει.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Ποιο Choosatron είναι αυτό;",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Με το υλικολογισμικό για την άλλη πλακέτα, τα κουμπιά και ο εκτυπωτής δεν λειτουργούν μέχρι να εγκατασταθεί το σωστό υλικολογισμικό.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Μια νέα Choosatron (πλαίσιο 2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Ένα παλαιότερο Choosatron με την πλακέτα προσαρμογέα ή μια πλακέτα XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Βήτα",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Σταθερός",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Συνδεθείτε ξανά",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Συνδέω",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Αποσυνδέθηκε. Για να εγκαταστήσετε ξανά, πατήστε ξανά Σύνδεση.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Αποσυνδέστε και επανεκκινήστε το Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Δεν ήταν δυνατή η σύνδεση.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Συνδεδεμένο. Αυτό είναι ένα νέο Choosatron, με την πλακέτα 2026.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Συνδεδεμένο. Αυτό είναι ένα παλαιότερο Choosatron με την πλακέτα προσαρμογέα ή ένα με πλακέτα XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Το Choosatron αποσυνδέθηκε. Συνδέστε το ξανά για εγκατάσταση.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Πατήστε $1$. Το πρόγραμμα περιήγησης ρωτά ποια συσκευή θα χρησιμοποιήσει: επιλέξτε αυτήν με το όνομα $2$ (στα Windows, μια $3$ με αριθμό COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Διαβάζοντας ποια πλακέτα έχει αυτό το Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Αποσυνδέθηκε. Το Choosatron επανεκκινείται.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Ψάχνω για την πλακέτα σε παλαιότερο firmware: $DONE$ από $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Συνδέστε το Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Συνδεδεμένο. Αυτό το Choosatron δεν διαθέτει υλικολογισμικό που να μπορεί να διαβάσει η σελίδα, επομένως δεν μπορεί να καταλάβει ποια πλακέτα έχει.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Καθέκαστα",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "Το $VERSION$ είναι εγκατεστημένο σε ένα διαγραμμένο Choosatron, το οποίο επανεκκινείται ως νέο. Εκτυπώνει το δελτίο εγκατάστασής του και εμφανίζεται ως το δικό του ανοιχτό δίκτυο Wi-Fi, με το όνομα Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Δεν χάνετε τίποτα αν προσπαθήσετε ξανά: επανασυνδέστε το καλώδιο, πατήστε ξανά Σύνδεση και, στη συνέχεια, Εγκατάσταση.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Η εγκατάσταση δεν ολοκληρώθηκε.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Αυτό το αρχείο δεν είναι εικόνα ανάκτησης Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Αυτή η εικόνα είναι για την άλλη πλακέτα. Σε αυτήν την Choosatron τα κουμπιά και ο εκτυπωτής δεν θα λειτουργήσουν μέχρι να εγκατασταθεί η σωστή εικόνα.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Αυτή η εικόνα είναι \"$NAME$\", όχι υλικολογισμικό Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Εγκατάσταση και επαναφορά ρυθμίσεων",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Εγκαθιστώ",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ γραμμένο και επαληθευμένο",
@@ -215,6 +325,11 @@
     "message": "Choosatron Flasher",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Συνδέστε πρώτα το Choosatron: η σελίδα κατεβάζει το υλικολογισμικό για την πλακέτα που βρίσκει.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Η λήψη είναι κατεστραμμένη: δεν ταιριάζει με την έκδοση. Επαναφορτώστε τη σελίδα και δοκιμάστε ξανά.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Δεν έχει δημοσιευτεί ακόμη υλικολογισμικό για αυτήν την πλακέτα. Μπορείτε ακόμα να εγκαταστήσετε ένα είδωλο αποκατάστασης από αυτόν τον υπολογιστή.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Δεν έχει δημοσιευτεί ακόμη υλικολογισμικό. Μπορείτε ακόμα να εγκαταστήσετε ένα είδωλο ανάκτησης από αυτόν τον υπολογιστή.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

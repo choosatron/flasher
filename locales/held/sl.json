@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Vdelana programska oprema tega Choosatron-a pravi, da ima drugo ploščo. Namestite jo za drugo ploščo le, če je bila njena plošča zamenjana.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Kateri Choosatron je to?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Z vdelano programsko opremo za drugo ploščo gumbi in tiskalnik ne delujejo, dokler ni nameščena pravilna vdelana programska oprema.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Nova Choosatron (plošča 2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Starejši Choosatron z adaptersko ploščo ali plošča XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Hlev",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Ponovno se poveži",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Poveži se",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Prekinjena povezava. Za ponovno namestitev ponovno pritisnite Poveži.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Odklopite in znova zaženite Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Povezave ni bilo mogoče vzpostaviti.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Povezan. To je nov Choosatron, z letnico 2026.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Povezano. To je starejši Choosatron z adaptersko ploščo ali tak s ploščo XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron je bil odklopljen. Ponovno ga priklopite za namestitev.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Pritisnite $1$. Brskalnik vpraša, katero napravo naj uporabi: izberite tisto z imenom $2$ (v sistemu Windows $3$ s številko COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Berem, katero ploščo ima ta Choosatron ...",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Prekinjena povezava. Choosatron se znova zažene.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Iščem ploščo s starejšo vdelano programsko opremo: $DONE$ od $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Povežite Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Povezano. Ta Choosatron nima vdelane programske opreme, ki bi jo stran lahko prebrala, zato ne more ugotoviti, katero ploščo ima.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Podrobnosti",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ je nameščena na izbrisanem Choosatron, ki se znova zažene kot nov. Natisne namestitveni listek in se prikaže kot lastno odprto omrežje Wi-Fi z imenom Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Z vnovičnim poskusom ne izgubite ničesar: ponovno priključite kabel, znova pritisnite Poveži in nato Namesti.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Namestitev se ni končala.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Ta datoteka ni obnovitvena slika Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Ta slika je za drugo ploščo. Na tej Choosatron gumbi in tiskalnik ne bi delovali, dokler ni nameščena pravilna slika.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Ta slika je »$NAME$«, ne vdelana programska oprema Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Namestitev in ponastavitev nastavitev",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Namestitev",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ napisano in preverjeno",
@@ -215,6 +325,11 @@
     "message": "Choosatron Utripalec",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Najprej priključite Choosatron: stran prenese vdelano programsko opremo za najdeno ploščo.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Prenos je poškodovan: ne ustreza izdaji. Ponovno naložite stran in poskusite znova.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Za to ploščo še ni bila objavljena nobena vdelana programska oprema. Obnovitveno sliko lahko še vedno namestite s tega računalnika.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Vdelana programska oprema še ni bila objavljena. Obnovitveno sliko lahko še vedno namestite iz tega računalnika.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

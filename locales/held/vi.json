@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Phần mềm của Choosatron này cho biết nó có bo mạch khác. Chỉ cài đặt cho bo mạch khác nếu bo mạch của nó đã bị thay đổi.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Đây là Choosatron nào?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Với phần mềm dành cho bo mạch khác, các nút bấm và máy in không hoạt động cho đến khi cài đặt đúng phần mềm.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Một bo mạch Choosatron mới (2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Một chiếc Choosatron đời cũ hơn có bo mạch chuyển đổi, hoặc một bo mạch XIAO.",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Phiên bản Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Ổn định",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Kết nối lại",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Kết nối",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Đã ngắt kết nối. Để cài đặt lại, hãy nhấn Kết nối một lần nữa.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Ngắt kết nối và khởi động lại Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Không thể kết nối.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Đã kết nối. Đây là một chiếc Choosatron mới, với bo mạch 2026.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Đã kết nối. Đây là một thiết bị Choosatron đời cũ hơn có bo mạch chuyển đổi, hoặc một thiết bị có bo mạch XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Thiết Choosatron đã bị ngắt kết nối. Hãy kết nối lại để cài đặt.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Nhấn $1$. Trình duyệt sẽ hỏi bạn muốn sử dụng thiết bị nào: hãy chọn thiết bị có tên $2$ (trên Windows, đó là $3$ kèm số COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Đọc xem bảng Choosatron này có những gì…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Đã ngắt kết nối. Thiết bị Choosatron đang khởi động lại.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Tìm kiếm bo mạch trong firmware cũ hơn: $DONE$ của $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Kết nối Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Đã kết nối. Thiết bị Choosatron này không có phần mềm mà trang có thể đọc được, vì vậy nó không thể cho biết đây là bo mạch nào.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Chi tiết",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ được cài đặt trên một hệ điều hành Choosatron đã bị xóa, hệ điều hành này đang khởi động lại như mới. Nó in phiếu cài đặt và tự động tạo thành mạng Wi-Fi mở riêng, có tên là Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Thử lại cũng không mất gì: kết nối lại cáp, nhấn Kết nối một lần nữa, sau đó nhấn Cài đặt.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Quá trình cài đặt chưa hoàn tất.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Tệp này không phải là ảnh phục hồi Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Hình ảnh này dành cho bo mạch khác. Trên bo mạch Choosatron này, các nút bấm và máy in sẽ không hoạt động cho đến khi cài đặt đúng hình ảnh.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Hình ảnh này là \"$NAME$\", không phải phần mềm Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Cài đặt và đặt lại cài đặt",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Cài đặt",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ đã được ghi chép và xác minh.",
@@ -215,6 +325,11 @@
     "message": "Choosatron Đèn nháy",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Kết nối Choosatron trước: trang web sẽ tải xuống phần mềm cho bo mạch mà nó tìm thấy.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Tệp tải xuống bị lỗi: nó không khớp với phiên bản. Vui lòng tải lại trang và thử lại.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Hiện chưa có firmware nào được phát hành cho bo mạch này. Bạn vẫn có thể cài đặt ảnh phục hồi từ máy tính này.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Chưa có firmware nào được phát hành. Bạn vẫn có thể cài đặt ảnh phục hồi từ máy tính này.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

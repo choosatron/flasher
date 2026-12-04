@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "เฟิร์มแวร์ของ Choosatron ตัวนี้ระบุว่าใช้บอร์ดอื่น ควรติดตั้งเฟิร์มแวร์สำหรับบอร์ดอื่นเฉพาะในกรณีที่บอร์ดถูกเปลี่ยนเท่านั้น",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "นี่คือ Choosatron รุ่นไหน?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "หากใช้เฟิร์มแวร์สำหรับบอร์ดอื่น ปุ่มและเครื่องพิมพ์จะไม่ทำงานจนกว่าจะติดตั้งเฟิร์มแวร์ที่ถูกต้อง",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Choosatron รุ่นใหม่ (บอร์ดปี 2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Choosatron รุ่นเก่าที่มีแผงอะแดปเตอร์ หรือแผง XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "เบต้า",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "มั่นคง",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "เชื่อมต่ออีกครั้ง",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "เชื่อมต่อ",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "การเชื่อมต่อถูกตัด หากต้องการติดตั้งใหม่ ให้กด เชื่อมต่อ อีกครั้ง",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "ถอดปลั๊กและรีสตาร์ท Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "ไม่สามารถเชื่อมต่อได้",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "เชื่อมต่อแล้ว นี่คือ Choosatron รุ่นใหม่ พร้อมเมนบอร์ด 2026",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "เชื่อมต่อแล้ว นี่คือเครื่อง Choosatron รุ่นเก่าที่มีแผงอะแดปเตอร์ หรืออาจจะเป็นเครื่องที่มีแผงวงจรของ XIAO",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron ถูกตัดการเชื่อมต่อ โปรดเชื่อมต่ออีกครั้งเพื่อทำการติดตั้ง",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "กด $1$ เบราว์เซอร์จะถามว่าต้องการใช้อุปกรณ์ใด ให้เลือกอุปกรณ์ที่มีชื่อว่า $2$ (บน Windows จะเป็น $3$ ตามด้วยหมายเลข COM)",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "อ่านดูว่าบอร์ด Choosatron นี้ใช้บอร์ดอะไร...",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "การเชื่อมต่อถูกตัด ระบบ Choosatron กำลังรีสตาร์ท",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "กำลังมองหาบอร์ดในเฟิร์มแวร์รุ่นเก่า: $DONE$ หรือ $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "เชื่อมต่อ Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "เชื่อมต่อแล้ว Choosatron ตัวนี้ไม่มีเฟิร์มแวร์ที่หน้าเว็บสามารถอ่านได้ ดังนั้นจึงไม่สามารถระบุได้ว่าเป็นบอร์ดรุ่นใด",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "รายละเอียด",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ ถูกติดตั้งลงบน Choosatron ที่ถูกลบข้อมูลไปแล้ว และกำลังเริ่มต้นใหม่เสมือนเป็นเครื่องใหม่ มันพิมพ์ใบติดตั้งออกมาและปรากฏขึ้นเป็นเครือข่าย Wi-Fi แบบเปิดของตัวเอง โดยตั้งชื่อว่า Choosatron-",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "ลองใหม่อีกครั้งก็ไม่เสียหายอะไร: เสียบสายเคเบิลอีกครั้ง กดปุ่มเชื่อมต่อ จากนั้นกดปุ่มติดตั้ง",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "การติดตั้งไม่เสร็จสมบูรณ์",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "ไฟล์นี้ไม่ใช่ไฟล์ภาพกู้คืน Choosatron",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "ภาพนี้ใช้สำหรับบอร์ดอีกแบบหนึ่ง สำหรับบอร์ด Choosatron นี้ ปุ่มและเครื่องพิมพ์จะไม่ทำงานจนกว่าจะติดตั้งอิมเมจที่ถูกต้อง",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "รูปภาพนี้คือเฟิร์มแวร์ \"$NAME$\" ไม่ใช่ Choosatron",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "ติดตั้งและรีเซ็ตการตั้งค่า",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "ติดตั้ง",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ เขียนและตรวจสอบแล้ว",
@@ -215,6 +325,11 @@
     "message": "ไฟกระพริบ Choosatron",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "เชื่อมต่อ Choosatron ก่อน: หน้าเว็บจะดาวน์โหลดเฟิร์มแวร์สำหรับบอร์ดที่ตรวจพบ",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "ไฟล์ดาวน์โหลดเสียหาย: ไม่ตรงกับเวอร์ชันที่กำหนด โปรดรีเฟรชหน้าเว็บแล้วลองใหม่อีกครั้ง",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "ยังไม่มีการเผยแพร่เฟิร์มแวร์สำหรับเมนบอร์ดนี้ คุณยังสามารถติดตั้งอิมเมจกู้คืนจากคอมพิวเตอร์เครื่องนี้ได้",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "ยังไม่มีการเผยแพร่เฟิร์มแวร์ใดๆ คุณยังสามารถติดตั้งอิมเมจกู้คืนจากคอมพิวเตอร์เครื่องนี้ได้",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

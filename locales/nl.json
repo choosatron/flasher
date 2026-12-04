@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "De eigen firmware van deze Choosatron geeft aan dat er een ander moederbord in zit. Installeer de firmware alleen voor een ander moederbord als het moederbord is vervangen.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Welke Choosatron is dit?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Met de firmware voor het andere moederbord werken de knoppen en de printer niet totdat de juiste firmware is geïnstalleerd.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Een nieuwe Choosatron (moederbord uit 2026)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Een oudere Choosatron met de adapterkaart, of een XIAO-kaart",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabiel",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Opnieuw verbinden",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Verbinden",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Verbinding verbroken. Om opnieuw te installeren, drukt u nogmaals op Verbinden.",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Loskoppelen en de Choosatron herstarten",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Verbinding mislukt.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Verbonden. Dit is een nieuwe Choosatron, met het moederbord uit 2026.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Verbonden. Dit is een oudere Choosatron met de adapterkaart, of een met een XIAO-kaart.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "De Choosatron is losgekoppeld. Sluit hem opnieuw aan om te installeren.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Druk op $1$. De browser vraagt welk apparaat u wilt gebruiken: kies het apparaat met de naam $2$ (op Windows is dit een $3$ met een COM-nummer).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Uitlezen welk moederbord deze Choosatron heeft…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Verbinding verbroken. De Choosatron wordt opnieuw opgestart.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Zoeken naar het moederbord in oudere firmware: $DONE$ van $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Sluit de Choosatron aan",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Verbonden. Deze Choosatron heeft geen firmware die de pagina kan uitlezen, dus kan niet worden vastgesteld welk moederbord erin zit.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Details",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ wordt geïnstalleerd op een gewiste Choosatron, die opnieuw opstart als een nieuw apparaat. Het print zijn installatiebon en verschijnt als een eigen open Wi-Fi-netwerk, genaamd Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Je verliest niets door het opnieuw te proberen: sluit de kabel opnieuw aan, druk nogmaals op Verbinden en vervolgens op Installeren.",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "De installatie is niet voltooid.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Dit bestand is geen Choosatron-herstelimage.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Deze image is voor het andere moederbord. Op deze Choosatron werken de knoppen en de printer pas als de juiste image is geïnstalleerd.",
+    "review": "checked",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Deze afbeelding is \"$NAME$\", niet Choosatron-firmware.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Installatie- en resetinstellingen",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Installeren",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ geschreven en geverifieerd",
@@ -215,6 +325,11 @@
     "message": "Choosatron Knipperlicht",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Sluit eerst de Choosatron aan: de pagina downloadt de firmware voor het gevonden bord.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "De download is beschadigd: deze komt niet overeen met de release. Vernieuw de pagina en probeer het opnieuw.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Er is nog geen firmware voor dit moederbord uitgebracht. Je kunt echter wel een herstelimage vanaf deze computer installeren.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Er is nog geen firmware uitgebracht. U kunt echter wel een herstelimage van deze computer installeren.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

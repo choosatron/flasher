@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Ovaj Choosatron-ov firmver kaže da ima drugu ploču. Instalirajte za drugu ploču samo ako je njena ploča promijenjena.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Koji je ovo Choosatron?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Sa firmverom za drugu ploču, dugmad i štampač ne rade dok se ne instalira odgovarajući firmver.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Nova Choosatron (ploča iz 2026.)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Stariji Choosatron sa adapterskom pločom ili XIAO pločom",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta verzija",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stajalište",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Ponovo se poveži",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Poveži se",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Prekinuta veza. Za ponovnu instalaciju, ponovo pritisnite Poveži se.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Isključite i ponovo pokrenite Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Povezivanje nije uspjelo.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Povezano. Ovo je novi Choosatron, sa pločom iz 2026.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Povezano. Ovo je stariji Choosatron sa adapterskom pločom ili onaj sa XIAO pločom.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron je isključen. Ponovo ga povežite da biste instalirali.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Pritisnite $1$. Preglednik pita koji uređaj da koristi: odaberite onaj pod nazivom $2$ (na Windowsu, $3$ sa COM brojem).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Čitam koju ploču ovaj Choosatron ima…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Prekinuto. Choosatron se ponovo pokreće.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Tražim ploču sa starijim firmverom: $DONE$ od $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Povežite Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Povezano. Ovaj Choosatron nema firmver koji stranica može pročitati, tako da ne može utvrditi koju ploču ima.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Detalji",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ je instalirana na izbrisanom Choosatron, koji se ponovo pokreće kao novi. Ispisuje svoju postavku i pojavljuje se kao vlastita otvorena Wi-Fi mreža, pod nazivom Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Ništa se ne gubi ponovnim pokušajem: ponovo povežite kabl, ponovo pritisnite Poveži, a zatim Instaliraj.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Instalacija nije završena.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Ova datoteka nije slika za oporavak Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Ova slika je za drugu ploču. Na ovoj Choosatron dugmad i štampač ne bi radili dok se ne instalira ispravna slika.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Ova slika je \"$NAME$\", a ne Choosatron firmver.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Instaliraj i resetuj postavke",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Instaliraj",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ napisano i potvrđeno",
@@ -215,6 +325,11 @@
     "message": "Choosatron Bljeskalica",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Prvo povežite Choosatron: stranica preuzima firmver za ploču koju pronađe.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Preuzimanje je oštećeno: ne odgovara izdanju. Ponovo učitajte stranicu i pokušajte ponovo.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Za ovu ploču još nije objavljen firmver. I dalje možete instalirati sliku za oporavak s ovog računara.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Još nije objavljen firmver. I dalje možete instalirati sliku za oporavak s ovog računara.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

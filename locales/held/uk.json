@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "У власній прошивці цього Choosatron зазначено, що плата встановлена на іншу. Встановлюйте для іншої плати, лише якщо її плату було змінено.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Який це Choosatron?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "З прошивкою для іншої плати кнопки та принтер не працюватимуть, доки не буде встановлено правильну прошивку.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Нова дошка Choosatron (2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Старіший Choosatron з платою адаптера або плата XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Бета-версія",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Стабільний",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Знову підключіться",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Підключитися",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Відключено. Щоб повторно встановити, знову натисніть «Підключитися».",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Від’єднайте та перезавантажте Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Не вдалося підключитися.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Підключено. Це новий Choosatron з платою 2026 року.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Підключено. Це старіший Choosatron з платою адаптера або з платою XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron було відключено. Підключіть його знову для встановлення.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Натисніть $1$. Браузер запитає, який пристрій використовувати: виберіть той, що має назву $2$ (у Windows, $3$ з номером COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Читаю, яка дошка у цього Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Відключено. Choosatron перезавантажується.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Шукаю плату зі старою прошивкою: $DONE$ з $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Підключіть Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Підключено. Цей Choosatron не має прошивки, яку сторінка може прочитати, тому вона не може визначити, яка в нього плата.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Деталі",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ встановлена на стертий Choosatron, який перезавантажується як новий. Він друкує свою бланк налаштування та відображається як власна відкрита мережа Wi-Fi під назвою Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Повторна спроба нічого не втрачає: знову підключіть кабель, знову натисніть «Підключити», а потім «Встановити».",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Встановлення не завершилося.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Цей файл не є образом відновлення Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Це зображення для іншої плати. На цій Choosatron кнопки та принтер не працюватимуть, доки не буде встановлено правильне зображення.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Це образ прошивки \"$NAME$\", а не Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Встановлення та скидання налаштувань",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Встановити",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ написано та перевірено",
@@ -215,6 +325,11 @@
     "message": "Choosatron Мигалка",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Спочатку підключіть Choosatron: сторінка завантажує прошивку для знайденої плати.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Завантаження пошкоджено: воно не відповідає випуску. Перезавантажте сторінку та спробуйте ще раз.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Для цієї плати ще не опубліковано жодної прошивки. Ви все ще можете встановити образ відновлення з цього комп'ютера.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Прошивку ще не опубліковано. Ви все ще можете встановити образ відновлення з цього комп’ютера.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

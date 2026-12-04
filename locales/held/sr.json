@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Овај Choosatron-ов фирмвер каже да има другу плочу. Инсталирајте за другу плочу само ако је њена плоча промењена.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Који је ово Choosatron?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Са фирмвером за другу плочу, дугмад и штампач не раде док се не инсталира исправни фирмвер.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Нова Choosatron (плоча из 2026. године)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Старији Choosatron са адаптерском плочом или XIAO плочом",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Бета",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Штала",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Поново се повежи",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Повежи се",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Искључено. Да бисте поново инсталирали, поново притисните Повежи се.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Искључите и поново покрените Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Није могуће повезати се.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Повезано. Ово је нови Choosatron, са плочом из 2026. године.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Повезано. Ово је старији Choosatron са адаптерском плочом или један са XIAO плочом.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron је био искључен. Поново га повежите да бисте га инсталирали.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Притисните $1$. Прегледач пита који уређај да користи: изаберите онај под називом $2$ (на Windows-у, $3$ са COM бројем).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Читам коју плочу овај Choosatron има…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Искључено. Choosatron се поново покреће.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Тражим плочу са старијим фирмвером: $DONE$ од $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Повежите Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Повезано. Овај Choosatron нема фирмвер који страница може да прочита, тако да не може да утврди коју плочу има.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Детаљи",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ је инсталирана на обрисаном Choosatron, који се поново покреће као нов. Штампа своју инсталациону листу и појављује се као сопствена отворена Wi-Fi мрежа, под називом Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Ништа се не губи поновним покушајем: поново повежите кабл, поново притисните Повежи, а затим Инсталирај.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Инсталација није завршена.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Ова датотека није слика за опоравак Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Ова слика је за другу плочу. На овој Choosatron дугмад и штампач не би радили док се не инсталира исправна слика.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Ова слика је „$NAME$“, а не Choosatron фирмвер.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Инсталирај и ресетуј подешавања",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Инсталирај",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ написано и верификовано",
@@ -215,6 +325,11 @@
     "message": "Choosatron Флешер",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Прво повежите Choosatron: страница преузима фирмвер за плочу коју пронађе.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Преузимање је оштећено: не одговара верзији. Поново учитајте страницу и покушајте поново.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Још увек није објављен фирмвер за ову плочу. И даље можете инсталирати слику за опоравак са овог рачунара.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Још увек није објављен фирмвер. И даље можете да инсталирате слику за опоравак са овог рачунара.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

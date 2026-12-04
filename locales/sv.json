@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Den här Choosatrons egen firmware säger att den har det andra kortet. Installera för ett annat kort bara om kortet har bytts ut.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Vilken Choosatron är detta?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Med firmware för det andra kortet fungerar inte knapparna och skrivaren förrän rätt firmware är installerad.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "En ny Choosatron (kort från 2026)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "En äldre Choosatron med adapterkortet, eller ett XIAO-kort",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabil",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Anslut igen",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Anslut",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Frånkopplad. Tryck på Anslut en gång till för att installera igen.",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Koppla bort och starta om Choosatron",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Kunde inte ansluta.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Ansluten. Det här är en ny Choosatron med kortet från 2026.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Ansluten. Detta är en äldre Choosatron med adapterkortet, eller en med ett XIAO-kort.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron kopplades bort. Anslut den igen för att installera.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Tryck på $1$. Webbläsaren frågar vilken enhet som ska användas: välj den som heter $2$ (på Windows, en $3$ med ett COM-nummer).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Läser vilket kort denna Choosatron har…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Frånkopplad. Choosatron startar om.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Letar efter kortet i äldre firmware: $DONE$ av $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Anslut Choosatron",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Ansluten. Denna Choosatron har ingen firmware som sidan kan läsa, så den kan inte avgöra vilket kort den har.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Detaljer",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ är installerat på en raderad Choosatron, som startar om som ny. Den skriver ut sin installationslapp och visas som ett eget öppet Wi-Fi-nätverk, med namnet Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Ingenting går förlorat genom att försöka igen: anslut kabeln igen, tryck på Anslut igen och sedan på Installera.",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Installationen slutfördes inte.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Den här filen är inte en Choosatron-återställningsavbildning.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Den här avbildningen är för det andra kortet. På den här Choosatron skulle knapparna och skrivaren inte fungera förrän rätt avbildning är installerad.",
+    "review": "checked",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Den här bilden är \"$NAME$\", inte Choosatron-firmware.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Installera och återställ inställningar",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Installera",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ skriven och verifierad",
@@ -215,6 +325,11 @@
     "message": "Choosatron Blottare",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Anslut Choosatron först: sidan laddar ner firmware för det kort den hittar.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Nedladdningen är skadad: den matchar inte versionen. Ladda om sidan och försök igen.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Ingen firmware har publicerats för det här kortet ännu. Du kan fortfarande installera en återställningsavbildning från den här datorn.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Ingen firmware har publicerats ännu. Du kan fortfarande installera en återställningsavbildning från den här datorn.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

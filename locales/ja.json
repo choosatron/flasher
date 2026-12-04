@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "このChoosatronのファームウェアには、別のボードが搭載されていると記載されています。ボードが変更された場合にのみ、別のボード用のファームウェアをインストールしてください。",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "これはどのChoosatronですか？",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "もう一方のボード用のファームウェアでは、正しいファームウェアをインストールするまでボタンとプリンターが動作しません。",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "新しいChoosatron（2026年ボード）",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "アダプターボード付きの旧型Choosatron、またはXIAOボード",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "ベータ",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "安定版",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "再接続",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "接続",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "接続が切断されました。再度インストールするには、「接続」ボタンをもう一度押してください。",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "接続を解除してChoosatronを再起動",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "接続できませんでした。",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "接続しました。2026年ボードを搭載した新しいChoosatronです。",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "接続しました。アダプターボードを搭載した旧型のChoosatron、またはXIAOボードを搭載したChoosatronです。",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatronの接続が切断されました。再度接続してインストールしてください。",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "$1$を押してください。ブラウザが使用するデバイスを選択するように求めますので、$2$という名前のデバイスを選択してください（Windowsの場合は、COM番号付きの$3$）。",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "このChoosatronのボードを読み取っています…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "接続が切断されました。Choosatronが再起動中です。",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "古いファームウェアからボードを検索中: $DONE$ / $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Choosatronを接続する",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "接続されました。このChoosatronにはページが読み取れるファームウェアがないため、どのボードが搭載されているかを判別できません。",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "詳細",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$は消去されたChoosatronにインストールされ、新規として再起動されます。セットアップシートが印刷され、Choosatron-という名前の独自のオープンWi-Fiネットワークとして起動します。",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "もう一度試しても何も失われることはありません。ケーブルを再接続し、もう一度「接続」を押してから、「インストール」を押してください。",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "インストールが完了しませんでした。",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "このファイルはChoosatronリカバリイメージではありません。",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "このイメージはもう一方のボード用です。このChoosatronでは、正しいイメージをインストールするまでボタンとプリンターが動作しません。",
+    "review": "checked",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "このイメージは「$NAME$」であり、Choosatronファームウェアではありません。",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "インストールと設定のリセット",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "インストール",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ が書かれ、検証されました",
@@ -215,6 +325,11 @@
     "message": "Choosatron フラッシャー",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "まずChoosatronを接続してください。ページは検出されたボードのファームウェアをダウンロードします。",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "ダウンロードファイルが破損しています。リリース版と一致しません。ページを再読み込みして、もう一度お試しください。",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "このボード用のファームウェアはまだ公開されていません。ただし、このコンピュータからリカバリイメージをインストールすることは可能です。",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "ファームウェアはまだ公開されていません。このコンピュータからリカバリイメージをインストールすることは可能です。",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$、$DATE$",

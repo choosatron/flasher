@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Šio „Choosatron“ programinės įrangos duomenys rodo, kad jame yra kita plokštė. Kitą plokštę montuokite tik tuo atveju, jei pastaroji buvo pakeista.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Kuris čia Choosatron?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Įdiegus kitos plokštės programinę-aparatinę įrangą, mygtukai ir spausdintuvas neveiks, kol nebus įdiegta tinkama programinė-aparatinė įranga.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Nauja Choosatron (2026 m. lenta)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Senesnis Choosatron su adapterio plokšte arba „XIAO“ plokštė",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta versija",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabilus",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Prisijunkite dar kartą",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Prisijungti",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Atjungtas. Norėdami įdiegti iš naujo, dar kartą paspauskite „Prisijungti“.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Atjunkite ir paleiskite Choosatron iš naujo",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Nepavyko prisijungti.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Prijungta. Tai naujas Choosatron su 2026 plokšte.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Prijungta. Tai senesnis Choosatron su adapterio plokšte arba su XIAO plokšte.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron buvo atjungtas. Prijunkite jį dar kartą, kad įdiegtumėte.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Paspauskite $1$. Naršyklė paklaus, kurį įrenginį naudoti: pasirinkite įrenginį pavadinimu $2$ (sistemoje „Windows“ – $3$ su COM numeriu).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Skaitant, kurią lentą turi šis Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Atjungtas. Choosatron paleidžiamas iš naujo.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Ieškoma plokštės senesnėje programinėje įrangoje: $DONE$ iš $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Prijunkite Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Prijungta. Šis Choosatron neturi programinės įrangos, kurią puslapis galėtų nuskaityti, todėl jis negali pasakyti, kurią plokštę turi.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Išsami informacija",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ versija įdiegta ištrintame Choosatron serveryje, kuris paleidžiamas iš naujo. Jis atspausdina sąrankos lapelį ir pasirodo kaip atskiras atviras „Wi-Fi“ tinklas, pavadintas Choosatron-“.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Nieko neprarasite bandydami dar kartą: prijunkite laidą, dar kartą paspauskite „Prijungti“, tada „Įdiegti“.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Diegimas nebuvo baigtas.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Šis failas nėra Choosatron atkūrimo atvaizdas.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Šis paveikslėlis skirtas kitai plokštei. Šioje Choosatron mygtukai ir spausdintuvas neveiks, kol nebus įdiegtas tinkamas paveikslėlis.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Šis atvaizdas yra „$NAME$“, o ne Choosatron programinė įranga.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Įdiekite ir iš naujo nustatykite nustatymus",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Įdiegti",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ parašyta ir patikrinta",
@@ -215,6 +325,11 @@
     "message": "Choosatron mirksintis",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Pirmiausia prijunkite Choosatron: puslapis atsisiunčia rastos plokštės programinę įrangą.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Atsisiuntimas sugadintas: jis neatitinka leidimo. Įkelkite puslapį iš naujo ir bandykite dar kartą.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Šiai plokštei dar nepaskelbta jokia programinė įranga. Vis tiek galite įdiegti atkūrimo atvaizdą iš šio kompiuterio.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Dar nepaskelbta jokia programinė įranga. Vis dar galite įdiegti atkūrimo atvaizdą iš šio kompiuterio.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

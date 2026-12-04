@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "El propio firmware de este Choosatron indica que tiene la otra placa. Instale el firmware de otra placa solo si se cambió la placa.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "¿Qué Choosatron es este?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Con el firmware para la otra placa, los botones y la impresora no funcionan hasta que se instala el firmware correcto.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Un Choosatron nuevo (placa de 2026)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Un Choosatron antiguo con la placa adaptadora, o una placa XIAO",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Estable",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Conectar de nuevo",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Conectar",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Desconectado. Para instalar de nuevo, pulse Conectar otra vez.",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Desconectar y reiniciar el Choosatron",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "No se pudo conectar.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Conectado. Es un Choosatron nuevo, con la placa de 2026.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Conectado. Se trata de un Choosatron antiguo con la placa adaptadora, o uno con una placa XIAO.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "El Choosatron se desconectó. Vuelva a conectarlo para instalarlo.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Pulse $1$. El navegador le preguntará qué dispositivo desea utilizar: seleccione el que se llama $2$ (en Windows, un $3$ con un número COM).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Leyendo qué placa tiene este Choosatron…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Desconectado. El Choosatron se está reiniciando.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Buscando la placa en un firmware antiguo: $DONE$ de $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Conecta el Choosatron",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Conectado. Este Choosatron no tiene firmware que la página pueda leer, por lo que no puede saber qué placa tiene.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Detalles",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ se instala en un Choosatron borrado, que se reinicia como nuevo. Imprime su comprobante de configuración y aparece como su propia red Wi-Fi abierta, llamada Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "No se pierde nada por intentarlo de nuevo: vuelva a conectar el cable, pulse Conectar de nuevo y, a continuación, Instalar.",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "La instalación no finalizó.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Este archivo no es una imagen de recuperación Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Esta imagen es para la otra placa. En este Choosatron, los botones y la impresora no funcionarían hasta instalar la imagen correcta.",
+    "review": "checked",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Esta imagen es \"$NAME$\", no el firmware Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Instalar y restablecer la configuración",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Instalar",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ escrito y verificado",
@@ -215,6 +325,11 @@
     "message": "Intermitente Choosatron",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Primero conecta el Choosatron: la página descargará el firmware de la placa que encuentre.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "La descarga está dañada: no coincide con la versión. Recarga la página e inténtalo de nuevo.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Aún no se ha publicado ningún firmware para esta placa. Sin embargo, puedes instalar una imagen de recuperación desde este ordenador.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Aún no se ha publicado ningún firmware. Sin embargo, puedes instalar una imagen de recuperación desde este equipo.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",
@@ -320,7 +440,7 @@
     "source": "09cefd84e046"
   },
   "stories.catalog_tab": {
-    "message": "Catalogar",
+    "message": "Catálogo",
     "source": "3877d14889a9"
   },
   "stories.connect": {

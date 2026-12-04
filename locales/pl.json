@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Oprogramowanie tego Choosatrona wskazuje, że ma on drugą płytę. Instaluj oprogramowanie dla innej płyty tylko wtedy, gdy jego płyta została wymieniona.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Który to Choosatron?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Z oprogramowaniem dla drugiej płyty przyciski i drukarka nie działają, dopóki nie zostanie zainstalowane właściwe oprogramowanie.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Nowy Choosatron (płyta z 2026 r.)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Starszy model Choosatron z płytą adaptera lub płyta XIAO",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabilny",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Połącz ponownie",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Połącz",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Rozłączono. Aby zainstalować ponownie, naciśnij ponownie przycisk Połącz.",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Odłącz i uruchom ponownie Choosatron",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Nie udało się nawiązać połączenia.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Połączono. To nowy Choosatron z płytą z 2026 r.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Połączono. To starszy model Choosatron z płytą adaptera lub model z płytą XIAO.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron został odłączony. Podłącz go ponownie, aby zainstalować.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Naciśnij $1$. Przeglądarka zapyta, którego urządzenia użyć: wybierz urządzenie o nazwie $2$ (w systemie Windows $3$ z numerem COM).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Odczytywanie, jaką płytę ma ten Choosatron…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Rozłączono. Choosatron uruchamia się ponownie.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Szukanie płyty w starszym oprogramowaniu: $DONE$ z $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Połącz Choosatron",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Połączono. Ten Choosatron nie ma oprogramowania układowego, które strona mogłaby odczytać, więc nie jest w stanie stwierdzić, jaką ma płytę.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Bliższe dane",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ jest zainstalowany na wyczyszczonym komputerze Choosatron, który uruchamia się ponownie jako nowy. Drukuje swój paragon i pojawia się jako własna otwarta sieć Wi-Fi o nazwie Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Nic nie stracisz próbując ponownie: podłącz kabel ponownie, naciśnij przycisk Połącz, a następnie Zainstaluj.",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Instalacja nie została ukończona.",
@@ -71,6 +171,11 @@
     "message": "Ten plik nie jest obrazem odzyskiwania Choosatron.",
     "source": "17548d9b45be"
   },
+  "image.other_board": {
+    "message": "Ten obraz jest przeznaczony dla drugiej płyty. Na tym Choosatronie przyciski i drukarka nie będą działać, dopóki nie zostanie zainstalowany właściwy obraz.",
+    "review": "checked",
+    "source": "46df8e40e7da"
+  },
   "image.other_project": {
     "message": "Na tym obrazku jest „$NAME$”, a nie oprogramowanie układowe Choosatron.",
     "source": "a75b73d91c65"
@@ -96,8 +201,9 @@
     "source": "dd167905de0d"
   },
   "install.button": {
-    "message": "Zainstalować",
-    "source": "569ca49f4aaf"
+    "message": "Zainstaluj",
+    "source": "569ca49f4aaf",
+    "review": "checked"
   },
   "install.connecting": {
     "message": "Łączenie z Choosatron…",
@@ -118,6 +224,11 @@
   "install.settings": {
     "message": "Zainstaluj i zresetuj ustawienia",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Instalacja",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ napisane i zweryfikowane",
@@ -215,6 +326,11 @@
     "message": "Choosatron Flasher",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Najpierw podłącz Choosatron: strona pobierze oprogramowanie układowe dla znalezionej płytki.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Pobrany plik jest uszkodzony: nie pasuje do wydania. Odśwież stronę i spróbuj jeszcze raz.",
     "source": "473c77bc9311"
@@ -242,6 +358,11 @@
   "releases.none": {
     "message": "Oprogramowanie układowe dla tej płyty głównej nie zostało jeszcze opublikowane. Nadal możesz zainstalować obraz odzyskiwania z tego komputera.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Oprogramowanie sprzętowe nie zostało jeszcze opublikowane. Nadal możesz zainstalować obraz odzyskiwania z tego komputera.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

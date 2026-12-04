@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Ennek az Choosatron-nek a saját firmware-je szerint a másik panel van rajta. Csak akkor telepíts másik panelhez, ha az eredeti panelt kicserélték.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Melyik Choosatron ez?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "A másik panel firmware-jével a gombok és a nyomtató nem működnek, amíg a megfelelő firmware nincs telepítve.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Egy új Choosatron (2026-os tábla)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Egy régebbi Choosatron adapterkártyával, vagy egy XIAO kártya",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Béta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabil",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Csatlakozás újra",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Csatlakozás",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Le van választva. Az újbóli telepítéshez kattintson ismét a Csatlakozás gombra.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Húzza ki és indítsa újra a Choosatron eszközt",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Nem sikerült csatlakozni.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Csatlakoztatva. Ez egy új Choosatron, 2026-os kártyával.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Csatlakoztatva. Ez egy régebbi Choosatron adapterkártyával, vagy egy XIAO kártyával.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "A Choosatron lecsatlakozott. Csatlakoztassa újra a telepítéshez.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Nyomd meg az $1$ gombot. A böngésző megkérdezi, hogy melyik eszközt használd: válaszd ki az $2$ nevűt (Windows rendszeren egy $3$-et COM számmal).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Olvasd el, melyik táblája van ennek az Choosatron-nek…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Lecsatlakoztatva. Az Choosatron újraindul.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Régebbi firmware-ben keresem a kártyát: $DONE$ / $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Csatlakoztassa a Choosatron-et",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Csatlakoztatva. Ennek az Choosatron-nek nincs firmware-je, amit az oldal be tudna olvasni, így nem tudja megmondani, melyik panel van rajta.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Részletek",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "Az $VERSION$ egy törölt Choosatron hálózatra van telepítve, amely újként indul újra. Kinyomtatja a beállítási szelvényt, és saját, nyílt Wi-Fi hálózatként jelenik meg, Choosatron- néven.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Semmi sem vész el, ha újra próbálkozol: csatlakoztasd újra a kábelt, nyomd meg újra a Csatlakozás gombot, majd a Telepítés gombot.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "A telepítés nem fejeződött be.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Ez a fájl nem egy Choosatron helyreállító képfájl.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Ez a kép a másik táblához tartozik. Ezen az Choosatron-en a gombok és a nyomtató nem működnek, amíg a megfelelő kép nincs telepítve.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Ez a képfájl az „$NAME$”, nem az Choosatron firmware.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Beállítások telepítése és visszaállítása",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Telepítés",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ írásos és ellenőrzött",
@@ -215,6 +325,11 @@
     "message": "Choosatron Villantás",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Először csatlakoztasd az Choosatron-et: az oldal letölti a megtalált kártya firmware-jét.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "A letöltés sérült: nem egyezik a kiadással. Töltse be újra az oldalt, és próbálja újra.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Ehhez a kártyához még nem jelent meg firmware. Továbbra is telepíthet helyreállító lemezképet erről a számítógépről.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Még nem jelent meg firmware. Továbbra is telepíthet helyreállító lemezképet erről a számítógépről.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

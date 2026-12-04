@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Šī Choosatron programmaparatūra norāda, ka tai ir otra plate. Instalējiet citai platei tikai tad, ja tās plate ir nomainīta.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Kurš ir šis Choosatron?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Ar otras plates programmaparatūru pogas un printeris nedarbojas, kamēr nav instalēta pareizā programmaparatūra.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Jauns Choosatron (2026. gada dēlis)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Vecāks Choosatron modelis ar adaptera plati vai XIAO plate",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta versija",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabils",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Izveidojiet savienojumu vēlreiz",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Savienojuma izveide",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Atvienots. Lai atkārtoti instalētu, vēlreiz nospiediet “Savienot”.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Atvienojiet un restartējiet Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Nevarēja izveidot savienojumu.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Savienots. Šis ir jauns Choosatron ar 2026. gada plati.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Savienots. Šis ir vecāks Choosatron modelis ar adaptera plati vai modelis ar XIAO plati.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron tika atvienots. Pievienojiet to vēlreiz, lai instalētu.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Nospiediet $1$. Pārlūkprogramma jautā, kuru ierīci izmantot: izvēlieties ierīci ar nosaukumu $2$ (operētājsistēmā Windows — $3$ ar COM numuru).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Lasot, kurš dēlis ir šim Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Atvienots. Choosatron tiek restartēts.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Meklēju plati vecākā programmaparatūrā: $DONE$ no $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Pievienojiet Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Savienots. Šim Choosatron nav programmaparatūras, ko lapa varētu nolasīt, tāpēc tā nevar noteikt, kura plate tam ir.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Sīkāka informācija",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ ir instalēts izdzēstā Choosatron ierīcē, kas tiek restartēta kā jauna. Tā izdrukā iestatīšanas kvīti un tiek parādīta kā savs atklātais Wi-Fi tīkls ar nosaukumu Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Mēģinot vēlreiz, nekas netiek zaudēts: pievienojiet kabeli vēlreiz, vēlreiz nospiediet Savienot un pēc tam Instalēt.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Instalēšana netika pabeigta.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Šis fails nav Choosatron atkopšanas attēls.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Šis attēls ir paredzēts otrai platei. Šajā Choosatron pogas un printeris nedarbosies, kamēr nebūs instalēts pareizais attēls.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Šis attēls ir \"$NAME$\", nevis Choosatron programmaparatūra.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Instalējiet un atiestatiet iestatījumus",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Instalēt",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ uzrakstīts un pārbaudīts",
@@ -215,6 +325,11 @@
     "message": "Choosatron Mirkšķis",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Vispirms pievienojiet Choosatron: lapa lejupielādē atrastās plates programmaparatūru.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Lejupielāde ir bojāta: tā neatbilst laidienam. Ielādējiet lapu atkārtoti un mēģiniet vēlreiz.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Šai platei vēl nav publicēta programmaparatūra. Jūs joprojām varat instalēt atkopšanas attēlu no šī datora.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Vēl nav publicēta programmaparatūra. Jūs joprojām varat instalēt atkopšanas attēlu no šī datora.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

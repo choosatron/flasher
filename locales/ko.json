@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "이 Choosatron의 자체 펌웨어는 다른 보드를 사용한다고 표시되어 있습니다. 보드가 교체된 경우에만 다른 보드용 펌웨어를 설치하십시오.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "이건 어떤 Choosatron인가요?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "다른 보드용 펌웨어를 사용하면 올바른 펌웨어를 설치하기 전까지 버튼과 프린터가 작동하지 않습니다.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "새로운 Choosatron(2026 보드)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "어댑터 보드를 단 구형 Choosatron 또는 XIAO 보드",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "베타",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "안정판",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "다시 연결",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "연결",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "연결이 끊어졌습니다. 다시 설치하려면 '연결'을 다시 누르세요.",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "연결을 끊고 Choosatron 다시 시작",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "연결할 수 없습니다.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "연결되었습니다. 이것은 2026 보드가 장착된 새로운 Choosatron입니다.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "연결되었습니다. 이것은 어댑터 보드가 있는 구형 Choosatron이거나 XIAO 보드가 있는 모델입니다.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron의 연결이 끊어졌습니다. 설치하려면 다시 연결하십시오.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "$1$을(를) 누르세요. 브라우저가 사용할 장치를 물으면 $2$(이)라는 장치를 선택하세요(Windows에서는 COM 번호가 붙은 $3$).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "이 Choosatron의 보드를 읽는 중…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "연결이 끊어졌습니다. Choosatron이 다시 시작되고 있습니다.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "이전 펌웨어에서 보드를 찾는 중: $DONE$ / $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Choosatron 연결",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "연결되었습니다. 이 Choosatron에는 페이지에서 읽을 수 있는 펌웨어가 없으므로 어떤 보드를 사용하고 있는지 알 수 없습니다.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "세부",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$는 데이터가 삭제된 Choosatron에 설치되어 새 장치로 재부팅됩니다. 설치 확인서를 출력하고 Choosatron-라는 이름의 개방형 Wi-Fi 네트워크로 나타납니다.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "다시 시도해 보는 데 아무런 손실이 없습니다. 케이블을 다시 연결하고 '연결'을 다시 누른 다음 '설치'를 누르세요.",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "설치가 완료되지 않았습니다.",
@@ -71,6 +171,11 @@
     "message": "이 파일은 Choosatron 복구 이미지가 아닙니다.",
     "source": "17548d9b45be"
   },
+  "image.other_board": {
+    "message": "이 이미지는 다른 보드용입니다. 이 Choosatron에서는 올바른 이미지를 설치할 때까지 버튼과 프린터가 작동하지 않습니다.",
+    "review": "checked",
+    "source": "46df8e40e7da"
+  },
   "image.other_project": {
     "message": "이 이미지는 \"$NAME$\"이며, Choosatron 펌웨어가 아닙니다.",
     "source": "a75b73d91c65"
@@ -96,8 +201,9 @@
     "source": "dd167905de0d"
   },
   "install.button": {
-    "message": "설치하다",
-    "source": "569ca49f4aaf"
+    "message": "설치",
+    "source": "569ca49f4aaf",
+    "review": "checked"
   },
   "install.connecting": {
     "message": "Choosatron에 연결 중…",
@@ -118,6 +224,11 @@
   "install.settings": {
     "message": "설치 및 설정 초기화",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "설치",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$가 작성 및 검증되었습니다.",
@@ -215,6 +326,11 @@
     "message": "Choosatron 플래셔",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Choosatron을 먼저 연결하세요. 페이지가 찾은 보드에 맞는 펌웨어를 내려받습니다.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "다운로드 파일이 손상되었습니다. 릴리스 버전과 일치하지 않습니다. 페이지를 새로고침하고 다시 시도하세요.",
     "source": "473c77bc9311"
@@ -242,6 +358,11 @@
   "releases.none": {
     "message": "이 보드용 펌웨어는 아직 출시되지 않았습니다. 하지만 이 컴퓨터에서 복구 이미지를 설치할 수 있습니다.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "아직 펌웨어가 출시되지 않았습니다. 하지만 이 컴퓨터에서 복구 이미지를 설치할 수 있습니다.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",
@@ -320,7 +441,7 @@
     "source": "09cefd84e046"
   },
   "stories.catalog_tab": {
-    "message": "목록",
+    "message": "카탈로그",
     "source": "3877d14889a9"
   },
   "stories.connect": {

@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "В собственной прошивке этого Choosatron указано, что он использует другую плату. Устанавливайте прошивку для другой платы только в том случае, если ваша плата была заменена.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Какой это Choosatron?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "При использовании прошивки для другой платы кнопки и принтер не будут работать, пока не будет установлена правильная прошивка.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Новый Choosatron (плата 2026 года)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Старый Choosatron с платой-адаптером или плата XIAO",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Бета",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Стабильный",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Подключить снова",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Подключить",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Отключено. Чтобы установить ещё раз, снова нажмите «Подключить».",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Отключить и перезапустить Choosatron",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Не удалось подключиться.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Подключено. Это новый Choosatron с платой 2026 года.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Подключено. Это старый Choosatron с платой-адаптером или Choosatron с платой XIAO.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Choosatron был отключён. Подключите его снова, чтобы установить.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Нажмите $1$. Браузер спросит, какое устройство использовать: выберите устройство с именем $2$ (в Windows это $3$ с номером COM-порта).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Определяем, какая плата у этого Choosatron…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Отключено. Choosatron перезагружается.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Ищу плату в более старой прошивке: $DONE$ из $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Подключите Choosatron",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Подключено. На этом Choosatron нет прошивки, которую страница может прочитать, поэтому она не может определить, какая у него плата.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Подробности",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ установлен на стертом Choosatron, который перезагружается как новый. Он распечатывает свой установочный файл и запускается как собственная открытая сеть Wi-Fi с именем Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "При повторной попытке ничего не потеряется: снова подключите кабель, нажмите «Подключить», затем «Установить».",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Установка не завершилась.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Этот файл не является образом восстановления Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Этот образ предназначен для другой платы. На этом Choosatron кнопки и принтер не будут работать, пока не будет установлен правильный образ.",
+    "review": "checked",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Это образ \"$NAME$\", а не прошивка Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Установка и сброс настроек",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Установить",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ написано и проверено",
@@ -215,6 +325,11 @@
     "message": "Choosatron Flasher",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Сначала подключите Choosatron: страница загрузит прошивку для найденной платы.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Загруженный файл поврежден: он не соответствует релизу. Перезагрузите страницу и попробуйте снова.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Для этой платы пока не выпущена прошивка. Вы всё ещё можете установить образ восстановления с этого компьютера.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Прошивка пока не опубликована. Вы всё ещё можете установить образ восстановления с этого компьютера.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

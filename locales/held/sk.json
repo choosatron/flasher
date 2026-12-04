@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Vlastný firmvér tohto Choosatron uvádza, že má inú dosku. Inštalujte pre inú dosku iba v prípade, že bola jej doska zmenená.",
+    "review": "machine",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Ktorý Choosatron je toto?",
+    "review": "machine",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "S firmvérom pre druhú dosku tlačidlá a tlačiareň nefungujú, kým sa nenainštaluje správny firmvér.",
+    "review": "machine",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Nová Choosatron (doska 2026)",
+    "review": "machine",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Starší Choosatron s adaptérovou doskou alebo doska XIAO",
+    "review": "machine",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta verzia",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabilný",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Znova sa pripojte",
+    "review": "machine",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Pripojiť",
+    "review": "machine",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Odpojené. Pre opätovnú inštaláciu stlačte znova tlačidlo Pripojiť.",
+    "review": "machine",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Odpojte a reštartujte Choosatron",
+    "review": "machine",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Nepodarilo sa pripojiť.",
+    "review": "machine",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Pripojené. Toto je nový Choosatron s doskou z roku 2026.",
+    "review": "machine",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Pripojené. Toto je starší model Choosatron s adaptérovou doskou alebo model s doskou XIAO.",
+    "review": "machine",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Zariadenie Choosatron bolo odpojené. Znova ho pripojte a vykonajte inštaláciu.",
+    "review": "machine",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Stlačte $1$. Prehliadač sa opýta, ktoré zariadenie má použiť: vyberte zariadenie s názvom $2$ (vo Windowse $3$ s číslom COM).",
+    "review": "machine",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Čítam, ktorú dosku má tento Choosatron…",
+    "review": "machine",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Odpojené. Choosatron sa reštartuje.",
+    "review": "machine",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Hľadám dosku so starším firmvérom: $DONE$ z $TOTAL$",
+    "review": "machine",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Pripojte Choosatron",
+    "review": "machine",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Pripojené. Tento Choosatron nemá žiadny firmvér, ktorý by stránka dokázala prečítať, takže nedokáže určiť, ktorú dosku má.",
+    "review": "machine",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Detaily",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ je nainštalovaná na vymazanom zariadení Choosatron, ktoré sa reštartuje ako nové. Vytlačí si inštalačný list a zobrazí sa ako vlastná otvorená sieť Wi-Fi s názvom Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Opätovným pokusom sa nič nestratí: znova pripojte kábel, znova stlačte Pripojiť a potom Nainštalovať.",
+    "review": "machine",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "Inštalácia sa nedokončila.",
@@ -70,6 +170,11 @@
   "image.not_recovery": {
     "message": "Tento súbor nie je obraz na obnovenie systému Choosatron.",
     "source": "17548d9b45be"
+  },
+  "image.other_board": {
+    "message": "Tento obrázok je pre druhú dosku. Na tejto doske Choosatron tlačidlá a tlačiareň nefungovali, kým nebol nainštalovaný správny obrázok.",
+    "review": "machine",
+    "source": "46df8e40e7da"
   },
   "image.other_project": {
     "message": "Tento obraz je „$NAME$“, nie firmvér Choosatron.",
@@ -118,6 +223,11 @@
   "install.settings": {
     "message": "Inštalácia a obnovenie nastavení",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Inštalovať",
+    "review": "machine",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "Napísané a overené $TOTAL$",
@@ -215,6 +325,11 @@
     "message": "Choosatron Exhibicionista",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Najprv pripojte Choosatron: stránka stiahne firmvér pre nájdenú dosku.",
+    "review": "machine",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Stiahnutý súbor je poškodený: nezodpovedá vydaniu. Znova načítajte stránku a skúste to znova.",
     "source": "473c77bc9311"
@@ -242,6 +357,11 @@
   "releases.none": {
     "message": "Pre túto dosku zatiaľ nebol publikovaný žiadny firmvér. Z tohto počítača si stále môžete nainštalovať obraz pre obnovenie.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Zatiaľ nebol publikovaný žiadny firmvér. Stále môžete nainštalovať obraz na obnovenie z tohto počítača.",
+    "review": "machine",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",

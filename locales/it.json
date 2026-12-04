@@ -1,4 +1,29 @@
 {
+  "board.differs": {
+    "message": "Il firmware di questo Choosatron indica che ha l'altra scheda. Installa il firmware per un'altra scheda solo se la sua scheda è stata sostituita.",
+    "review": "checked",
+    "source": "764fd35ed873"
+  },
+  "board.question": {
+    "message": "Quale Choosatron è questo?",
+    "review": "checked",
+    "source": "4e6b5a189083"
+  },
+  "board.wrong": {
+    "message": "Con il firmware per l'altra scheda, i pulsanti e la stampante non funzionano finché non viene installato il firmware corretto.",
+    "review": "checked",
+    "source": "c607568b2841"
+  },
+  "board.wroom": {
+    "message": "Un nuovo Choosatron (scheda 2026)",
+    "review": "checked",
+    "source": "ef632d58b9e6"
+  },
+  "board.xiao": {
+    "message": "Un Choosatron più vecchio con la scheda adattatrice, oppure una scheda XIAO",
+    "review": "checked",
+    "source": "06b11cc30f70"
+  },
   "channel.beta": {
     "message": "Beta",
     "source": "703390318bd5"
@@ -6,6 +31,76 @@
   "channel.stable": {
     "message": "Stabile",
     "source": "90ee305714d7"
+  },
+  "connect.again": {
+    "message": "Connetti di nuovo",
+    "review": "checked",
+    "source": "7da41f1987b1"
+  },
+  "connect.button": {
+    "message": "Connetti",
+    "review": "checked",
+    "source": "1a2303ede074"
+  },
+  "connect.closed": {
+    "message": "Disconnesso. Per installare nuovamente, premere di nuovo Connetti.",
+    "review": "checked",
+    "source": "04f8af5b9895"
+  },
+  "connect.disconnect": {
+    "message": "Scollega e riavvia il Choosatron",
+    "review": "checked",
+    "source": "9f3173face7f"
+  },
+  "connect.failed": {
+    "message": "Impossibile stabilire la connessione.",
+    "review": "checked",
+    "source": "63306d9489b8"
+  },
+  "connect.found_wroom": {
+    "message": "Connesso. Questo è un nuovo Choosatron, con la scheda 2026.",
+    "review": "checked",
+    "source": "e8ffd219342b"
+  },
+  "connect.found_xiao": {
+    "message": "Connesso. Si tratta di un vecchio Choosatron con la scheda adattatrice, oppure di uno con una scheda XIAO.",
+    "review": "checked",
+    "source": "52a536c9ad75"
+  },
+  "connect.lost": {
+    "message": "Il Choosatron è stato scollegato. Ricollegalo per installare.",
+    "review": "checked",
+    "source": "db8612ecad5c"
+  },
+  "connect.pick": {
+    "message": "Premi $1$. Il browser ti chiederà quale dispositivo utilizzare: scegli quello denominato $2$ (su Windows, un $3$ con un numero COM).",
+    "review": "checked",
+    "source": "5373458aee9c"
+  },
+  "connect.reading": {
+    "message": "Lettura della scheda di questo Choosatron…",
+    "review": "checked",
+    "source": "d272526778d9"
+  },
+  "connect.restarted": {
+    "message": "Disconnesso. Il Choosatron si sta riavviando.",
+    "review": "checked",
+    "source": "8980dfec0af6"
+  },
+  "connect.scanning": {
+    "message": "Ricerca della scheda nel firmware più vecchio: $DONE$ di $TOTAL$",
+    "review": "checked",
+    "source": "cf3714a8f34d"
+  },
+  "connect.title": {
+    "message": "Collega il Choosatron",
+    "review": "checked",
+    "source": "7b3149f0dfcd"
+  },
+  "connect.unknown": {
+    "message": "Connesso. Questo Choosatron non ha firmware che la pagina possa leggere, quindi non può identificare quale scheda ha.",
+    "review": "checked",
+    "source": "9a2364aa8047"
   },
   "details": {
     "message": "Dettagli",
@@ -26,6 +121,11 @@
   "done.wipe": {
     "message": "$VERSION$ è installato su un Choosatron formattato, che viene riavviato come nuovo. Stampa la sua ricevuta di configurazione e si avvia come una propria rete Wi-Fi aperta, denominata Choosatron-.",
     "source": "7b060514a69d"
+  },
+  "failed.again": {
+    "message": "Non si perde nulla a riprovare: ricollega il cavo, premi di nuovo Connetti, quindi Installa.",
+    "review": "checked",
+    "source": "92515245c9da"
   },
   "failed.title": {
     "message": "L'installazione non è stata completata.",
@@ -71,6 +171,11 @@
     "message": "Questo file non è un'immagine di ripristino Choosatron.",
     "source": "17548d9b45be"
   },
+  "image.other_board": {
+    "message": "Questa immagine è per l'altra scheda. Su questo Choosatron i pulsanti e la stampante non funzionerebbero finché non viene installata l'immagine corretta.",
+    "review": "checked",
+    "source": "46df8e40e7da"
+  },
   "image.other_project": {
     "message": "Questa immagine è \"$NAME$\", non il firmware Choosatron.",
     "source": "a75b73d91c65"
@@ -96,8 +201,9 @@
     "source": "dd167905de0d"
   },
   "install.button": {
-    "message": "Installare",
-    "source": "569ca49f4aaf"
+    "message": "Installa",
+    "source": "569ca49f4aaf",
+    "review": "checked"
   },
   "install.connecting": {
     "message": "Collegamento a Choosatron…",
@@ -118,6 +224,11 @@
   "install.settings": {
     "message": "Installa e ripristina le impostazioni",
     "source": "0e6e357f613c"
+  },
+  "install.title": {
+    "message": "Installa",
+    "review": "checked",
+    "source": "569ca49f4aaf"
   },
   "install.verified": {
     "message": "$TOTAL$ scritto e verificato",
@@ -215,6 +326,11 @@
     "message": "Flasher Choosatron",
     "source": "d7db3c63e833"
   },
+  "releases.connect_first": {
+    "message": "Collega prima il Choosatron: la pagina scaricherà il firmware per la scheda che rileva.",
+    "review": "checked",
+    "source": "21ef3bb65da7"
+  },
   "releases.damaged": {
     "message": "Il file scaricato è danneggiato: non corrisponde alla versione. Ricarica la pagina e riprova.",
     "source": "473c77bc9311"
@@ -242,6 +358,11 @@
   "releases.none": {
     "message": "Non è ancora stato pubblicato alcun firmware per questa scheda madre. È comunque possibile installare un'immagine di ripristino da questo computer.",
     "source": "351bada9b36f"
+  },
+  "releases.none_any": {
+    "message": "Non è ancora stato pubblicato alcun firmware. Puoi comunque installare un'immagine di ripristino da questo computer.",
+    "review": "checked",
+    "source": "8c21671b5fdb"
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",
@@ -320,7 +441,7 @@
     "source": "09cefd84e046"
   },
   "stories.catalog_tab": {
-    "message": "Catalogare",
+    "message": "Catalogo",
     "source": "3877d14889a9"
   },
   "stories.connect": {
