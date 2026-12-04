@@ -38,7 +38,34 @@
 <p class="intro" data-i18n-parts="intro.stories">To add stories to a Choosatron that cannot get on Wi-Fi, use <a href="stories.html" data-i18n="intro.stories_link">Install stories over USB</a>.</p>
 
 <div class="card">
-   <h2><span class="step">1</span> <span data-i18n="step1.title">Choose the firmware</span></h2>
+   <h2><span class="step">1</span> <span data-i18n="connect.title">Connect the Choosatron</span></h2>
+   <ol class="steps">
+      <li data-i18n="step3.cable">Connect the Choosatron to this computer with a USB-C cable. Some cables only charge; if nothing is found, try another.</li>
+      <li data-i18n-parts="connect.pick">Press <strong data-i18n="connect.button">Connect</strong>. The browser asks which device to use: pick the one named <em translate="no">USB JTAG/serial debug unit</em> (on Windows, a <em data-i18n="step3.windows_device">USB Serial Device</em> with a COM number).</li>
+   </ol>
+   <button type="button" id="connect">Connect</button>
+   <div id="scan" class="progress" hidden>
+      <div class="bar"><div class="fill" id="scan-fill"></div></div>
+      <div class="progress-text" id="scan-text"></div>
+   </div>
+   <div id="conn-status" class="status" hidden></div>
+   <div id="board-row" hidden>
+      <p id="board-question" data-i18n="board.question">Which Choosatron is this?</p>
+      <label class="choice">
+         <input type="radio" name="board" value="wroom-v0.1">
+         <span><strong data-i18n="board.wroom">A new Choosatron (2026 board)</strong></span>
+      </label>
+      <label class="choice">
+         <input type="radio" name="board" value="xiao-v0.1">
+         <span><strong data-i18n="board.xiao">An older Choosatron with the adapter board, or a XIAO board</strong></span>
+      </label>
+      <p class="dim small" data-i18n="board.wrong">With firmware for the other board, the buttons and printer do not work until the right firmware is installed.</p>
+      <p class="warn-text" id="board-differs" hidden data-i18n="board.differs">This Choosatron’s own firmware says it has the other board. Install for a different board only if its board was changed.</p>
+   </div>
+</div>
+
+<div class="card">
+   <h2><span class="step">2</span> <span data-i18n="step1.title">Choose the firmware</span></h2>
    <div id="fw-latest" class="latest"></div>
    <label for="fw-pick" data-i18n="step1.version">Version</label>
    <select id="fw-pick" disabled></select>
@@ -50,7 +77,7 @@
 </div>
 
 <div class="card">
-   <h2><span class="step">2</span> <span data-i18n="step2.title">Choose what to do</span></h2>
+   <h2><span class="step">3</span> <span data-i18n="step2.title">Choose what to do</span></h2>
    <label class="choice">
       <input type="radio" name="mode" value="reinstall" checked>
       <span><strong data-i18n="mode.reinstall">Reinstall</strong> <span class="tag" data-i18n="mode.recommended">recommended</span><br>
@@ -73,12 +100,8 @@
 </div>
 
 <div class="card">
-   <h2><span class="step">3</span> <span data-i18n="step3.title">Connect and install</span></h2>
-   <ol class="steps">
-      <li data-i18n="step3.cable">Connect the Choosatron to this computer with a USB-C cable. Some cables only charge; if nothing is found, try another.</li>
-      <li data-i18n-parts="step3.pick">Press <strong data-i18n="install.button">Install</strong>. The browser asks which device to use: pick the one named <em translate="no">USB JTAG/serial debug unit</em> (on Windows, a <em data-i18n="step3.windows_device">USB Serial Device</em> with a COM number).</li>
-      <li data-i18n="step3.wait">Leave the cable connected until this page says it is done.</li>
-   </ol>
+   <h2><span class="step">4</span> <span data-i18n="install.title">Install</span></h2>
+   <p data-i18n="step3.wait">Leave the cable connected until this page says it is done.</p>
    <button type="button" id="install" disabled>Install</button>
    <div id="progress" class="progress" hidden>
       <div class="bar"><div class="fill" id="progress-fill"></div></div>
@@ -97,7 +120,7 @@
    <ol class="steps">
       <li data-i18n="help.cable">Try another USB cable, and another USB port on the computer.</li>
       <li data-i18n-parts="help.buttons">Put it into recovery mode by hand. Open the case and find the two small buttons on the board, <strong translate="no">BOOT</strong> and <strong translate="no">RESET</strong>. Hold <strong translate="no">BOOT</strong>, press and release <strong translate="no">RESET</strong>, then let go of <strong translate="no">BOOT</strong>.</li>
-      <li data-i18n-parts="help.again">Press <strong data-i18n="install.button">Install</strong> again.</li>
+      <li data-i18n-parts="help.again">Press <strong data-i18n="connect.button">Connect</strong> again.</li>
    </ol>
    <p class="dim" data-i18n-parts="help.reset">After an install from recovery mode, press <strong translate="no">RESET</strong> once if the Choosatron does not restart by itself.</p>
 </div>

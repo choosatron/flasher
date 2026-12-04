@@ -27,10 +27,6 @@
     "message": "$VERSION$, silinmiş ve yeni olarak yeniden başlatılan Choosatron üzerine kurulmuştur. Kurulum fişini yazdırır ve Choosatron- adında kendi açık Wi-Fi ağı olarak çalışmaya başlar.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Tekrar denemekten hiçbir şey kaybetmezsiniz: kabloyu yeniden bağlayın ve düğmeye tekrar basın.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Kurulum tamamlanmadı.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Bu dosya kurtarma görüntüsü olarak kullanılamayacak kadar küçük.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Bu imaj $BUILT$ için oluşturulmuştur, $WANTED$ için değil. Yanlış kartta, doğru imaj yüklenene kadar düğmeler ve yazıcı çalışmaz.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Şunun için üretildi:",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Choosatron cihazını USB-C kablosuyla bu bilgisayara bağlayın. Bazı kablolar yalnızca şarj eder; eğer bir sorun tespit edilirse, başka bir kablo deneyin.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "$1$'e basın. Tarayıcı hangi aygıtı kullanacağınızı soracaktır: $2$ olarak adlandırılanı seçin (Windows'ta, COM numarasıyla birlikte $3$).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Bağla ve kur",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Bu sayfada işlemin tamamlandığı belirtilene kadar kabloyu bağlı bırakın.",

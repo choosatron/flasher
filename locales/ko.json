@@ -27,10 +27,6 @@
     "message": "$VERSION$는 데이터가 삭제된 Choosatron에 설치되어 새 장치로 재부팅됩니다. 설치 확인서를 출력하고 Choosatron-라는 이름의 개방형 Wi-Fi 네트워크로 나타납니다.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "다시 시도해 보는 데에는 아무런 문제가 없습니다. 케이블을 다시 연결하고 버튼을 다시 누르세요.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "설치가 완료되지 않았습니다.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "이 파일은 복구 이미지로 사용하기에는 너무 작습니다.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "이 이미지는 $BUILT$용으로 제작되었으며, $WANTED$용이 아닙니다. 잘못된 보드에 설치하면 올바른 이미지를 설치하기 전까지 버튼과 프린터가 작동하지 않습니다.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "제작 목적",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Choosatron를 USB-C 케이블로 이 컴퓨터에 연결하십시오. 일부 케이블은 충전 전용입니다. 아무것도 인식되지 않으면 다른 케이블을 사용해 보십시오.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "$1$ 키를 누르세요. 브라우저에서 사용할 장치를 선택하라는 메시지가 나타나면 $2$(Windows에서는 COM 번호가 포함된 $3$)로 표시된 장치를 선택하세요.",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "연결 및 설치",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "이 페이지에 완료되었다는 메시지가 나타날 때까지 케이블을 연결된 상태로 두십시오.",

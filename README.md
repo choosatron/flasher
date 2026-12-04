@@ -29,6 +29,25 @@ flash region compared before and after. On Windows, Chrome and Edge both flashed
 It only lists Espressif USB devices, refuses anything that is not an ESP32-S3 with 16 MB
 of flash, and reads every part back to compare it after writing.
 
+## Which board
+
+Each release has an image per board, because the pin map is chosen when the firmware is
+built: `wroom-v0.1` for new Choosatrons, `xiao-v0.1` for v2.7 units retrofitted with the
+XIAO adapter and for the XIAO prototype boards. The page connects before it offers an
+image and reads the board from the firmware already on the unit:
+
+1. otadata (`0xE000`) says which app slot boots; with no valid entry, `ota_0`.
+2. It reads the first 512 bytes of each slot (`0x10000`, `0x3D0000`). Firmware carries a
+   board stamp 0x120 bytes into the app (magic `CDAM`, format, board name;
+   `choosatron-esp32-s3` `main/image_desc.h`), so this takes a second. The booted slot
+   wins if the two disagree.
+3. Firmware from before the stamp is searched for its board name, in the app's first
+   segment (up to ~1.5 MB, with a progress bar).
+4. A blank or unreadable unit: the page asks, in plain words, which of the two it is.
+
+The page says which board it found, and the choice can be changed; changing it to the
+other board warns. A file from the computer is checked the same way (stamp, then name).
+
 ## Stories over USB
 
 `stories.html` installs stories from the story catalog (`../story-catalog/`, same
@@ -73,8 +92,8 @@ next to a firmware tree as `firmware/`, and open `/flasher/`. Query parameters f
 testing only:
 
 - `?firmware=<url>`: where `releases.json` lives (default `../firmware/`)
-- `?board=<name>`: which board's images to offer (default `wroom-v0.1`; `xiao-v0.1` for
-  dev units)
+- `?board=<name>`: offer this board's images (`wroom-v0.1` or `xiao-v0.1`) whatever the
+  unit says; the page still reads the unit and warns if they differ
 - `?lang=<tag>`: start in this language
 - `?after=no_reset`: leave the chip in its flasher when done, so the flash can be read
   back before the firmware boots and writes to it

@@ -18,11 +18,16 @@
 //
 // Measured from this page on hardware in cdam-fniz.2; the README has the table.
 //
+// Each board has its own image, since the pin map is chosen when the firmware
+// is built. The page connects first and reads which board the Choosatron has
+// from the firmware already on it (detectBoard), then offers that board's
+// images; it asks only when the unit holds no firmware it can read.
+//
 // Words go through t() (i18n.js); tools/extract_strings.py collects them.
 //
 // Query parameters, for testing only:
 //   ?firmware=<url>   where releases.json lives (default ../firmware/)
-//   ?board=<name>     which board's images to offer (default wroom-v0.1)
+//   ?board=<name>     which board's images to offer, whatever the unit says
 //   ?after=no_reset   leave the chip in the flasher when done, so the flash can
 //                     be read back before the firmware boots and writes to it
 //   ?lang=<tag>       start in this language
@@ -32,9 +37,9 @@ import { t, use, match, current, LANGUAGES } from './i18n.js';
 
 const params = new URLSearchParams( location.search );
 const FIRMWARE_BASE = new URL( params.get( 'firmware' ) || '../firmware/', location.href ).href;
-const BOARD = params.get( 'board' ) || 'wroom-v0.1';
-const AFTER = params.get( 'after' ) === 'no_reset' ? 'no_reset' : 'hard_reset';
 const KNOWN_BOARDS = [ 'wroom-v0.1', 'xiao-v0.1' ];
+const QUERY_BOARD = KNOWN_BOARDS.includes( params.get( 'board' ) ) ? params.get( 'board' ) : null;
+const AFTER = params.get( 'after' ) === 'no_reset' ? 'no_reset' : 'hard_reset';
 const ESPRESSIF_VID = 0x303a; // the S3's built-in USB-Serial-JTAG
 const LANG_KEY = 'choosatron-flasher-lang';
 
@@ -42,16 +47,31 @@ const LANG_KEY = 'choosatron-flasher-lang';
 const PART_TABLE = 0x8000;
 const NVS_START = 0x9000;
 const NVS_END = 0xe000;
-const APP = 0x10000;
+const OTADATA = 0xe000;
+const APP = 0x10000;            // ota_0; a recovery image puts its app here
+const SLOTS = [ APP, 0x3d0000 ]; // ota_0, ota_1
+const SLOT_SIZE = 0x3c0000;
 const FS_START = 0x790000;
-const APP_DESC = APP + 0x20; // image header (24) + first segment header (8)
+
+// Offsets inside an app image.
+const APP_DESC = 0x20;           // image header (24) + first segment header (8)
 const APP_DESC_MAGIC = 0xabcd5432;
+const SEG0_LEN = 0x1c;           // the first segment's length, in its header
+// The board stamp right after the app description (choosatron-esp32-s3
+// main/image_desc.h, cdam-lu2y): "CDAM", format, 3 reserved, board name (24).
+const STAMP = 0x120;
+const STAMP_MAGIC = 0x4d414443;
 
 const $ = ( id ) => document.getElementById( id );
 
-let releases = [];   // usable releases for BOARD, newest first
+let releases = [];   // releases with a recovery image for any board, newest first
 let releasesError = null;
 let image = null;    // { bytes, version, board, sha256 } once chosen and checked
+let session = null;  // { port, transport, loader } while connected
+let board = null;    // the board whose images are offered: found, or chosen
+let detected = null; // { board, how } from the unit's firmware, or null
+let connected = false; // a connect has finished on this page at least once
+let connecting = false;
 let installing = false;
 let loadSeq = 0;     // guards against an older download finishing after a newer pick
 
@@ -77,11 +97,11 @@ function status( kind, html ) {
    el.hidden = false;
 }
 
+// The log is kept: it holds what the connection found, for whoever helps.
 function clearRun() {
    if (installing) return;
    $( 'status' ).hidden = true;
    progress( null );
-   $( 'log' ).textContent = '';
 }
 
 function progress( fraction, text ) {
@@ -128,23 +148,44 @@ function inspect( bytes ) {
       throw new Error( t( 'image.too_big',
          'This image reaches into the story storage, so it is not a Choosatron recovery image.' ) );
    }
-   const dv = new DataView( bytes.buffer, bytes.byteOffset );
-   let version = null;
-   let project = null;
-   if (dv.getUint32( APP_DESC, true ) === APP_DESC_MAGIC) {
-      const text = ( off, len ) => new TextDecoder().decode( bytes.subarray( APP_DESC + off, APP_DESC + off + len ) ).split( '\0' )[0];
-      version = text( 16, 32 );
-      project = text( 48, 32 );
-   }
-   if (project && project !== 'choosatron') {
+   const app = appHead( bytes.subarray( APP, APP + 0x200 ) ) || {};
+   if (app.project && app.project !== 'choosatron') {
       throw new Error( t( 'image.other_project', 'This image is "$NAME$", not Choosatron firmware.',
-                          { name: project } ) );
+                          { name: app.project } ) );
    }
-   // The firmware names its pin map with one string per board; a build holds
-   // only its own.
-   const enc = new TextEncoder();
-   const found = KNOWN_BOARDS.filter( ( b ) => indexOfBytes( bytes, enc.encode( b ) ) >= 0 );
-   return { version, board: found.length === 1 ? found[0] : null };
+   let found = app.stamped ? app.board : null;
+   if (!app.stamped) {
+      // Built before the stamp: the firmware names its pin map with one string
+      // per board, and a build holds only its own.
+      const enc = new TextEncoder();
+      const names = KNOWN_BOARDS.filter( ( b ) => indexOfBytes( bytes, enc.encode( b ) ) >= 0 );
+      found = names.length === 1 ? names[0] : null;
+   }
+   return { version: app.version || null, board: KNOWN_BOARDS.includes( found ) ? found : null };
+}
+
+// What the first bytes of an app image say: null if they are not one.
+// `board` is the stamp's name ("devkit" included); `stamped` is false for
+// firmware built before the stamp existed.
+function appHead( head ) {
+   if (head.length < STAMP + 32 || head[0] !== 0xe9) return null;
+   const dv = new DataView( head.buffer, head.byteOffset, head.byteLength );
+   if (dv.getUint32( APP_DESC, true ) !== APP_DESC_MAGIC) return null;
+   const text = ( off, len ) => new TextDecoder().decode( head.subarray( off, off + len ) ).split( '\0' )[0];
+   const stamped = dv.getUint32( STAMP, true ) === STAMP_MAGIC && head[STAMP + 4] >= 1;
+   return {
+      version: text( APP_DESC + 16, 32 ),
+      project: text( APP_DESC + 48, 32 ),
+      seg0: dv.getUint32( SEG0_LEN, true ),
+      stamped,
+      board: stamped ? text( STAMP + 8, 24 ) : null,
+   };
+}
+
+function boardLabel( b ) {
+   return b === 'wroom-v0.1' ? t( 'board.wroom', 'A new Choosatron (2026 board)' )
+        : b === 'xiao-v0.1' ? t( 'board.xiao', 'An older Choosatron with the adapter board, or a XIAO board' )
+        : b;
 }
 
 function showImage( img ) {
@@ -152,14 +193,13 @@ function showImage( img ) {
    const unknown = t( 'unknown', 'unknown' );
    let rows = `<dt>${esc( t( 'info.version', 'Version' ) )}</dt><dd>${esc( img.version || unknown )}</dd>` +
               `<dt>${esc( t( 'info.size', 'Size' ) )}</dt><dd>${esc( mb( img.bytes.length ) )}</dd>` +
-              `<dt>${esc( t( 'info.board', 'Built for' ) )}</dt><dd>${esc( img.board || unknown )}</dd>`;
+              `<dt>${esc( t( 'info.board', 'Built for' ) )}</dt><dd>${esc( img.board ? boardLabel( img.board ) : unknown )}</dd>`;
    if (img.sha256) rows += `<dt>SHA-256</dt><dd>${esc( img.sha256 )} &#10003;</dd>`;
    let note = '';
-   if (img.board && img.board !== BOARD) {
-      note = `<p class="warn-text">${esc( t( 'image.wrong_board',
-         'This image was built for $BUILT$, not $WANTED$. On the wrong board the buttons and ' +
-         'printer do not work until the right image is installed.',
-         { built: img.board, wanted: BOARD } ) )}</p>`;
+   if (img.board && board && img.board !== board) {
+      note = `<p class="warn-text">${esc( t( 'image.other_board',
+         'This image is for the other board. On this Choosatron the buttons and printer would ' +
+         'not work until the right image is installed.' ) )}</p>`;
    } else if (!img.board) {
       note = `<p class="warn-text">${esc( t( 'image.board_unknown',
          'Could not tell which board this image was built for.' ) )}</p>`;
@@ -195,7 +235,13 @@ async function loadReleases() {
       const channels = ( manifest && manifest.channels ) || {};
       list = Object.keys( channels ).map( ( ch ) => ( { ...channels[ch], channel: ch } ) );
    }
-   return list.filter( ( r ) => r.boards && r.boards[BOARD] && r.boards[BOARD].factory_url );
+   return list.filter( ( r ) => r.boards && KNOWN_BOARDS.some( ( b ) => r.boards[b] && r.boards[b].factory_url ) );
+}
+
+// The releases that carry a recovery image for the board, or for any board
+// while the board is not known yet.
+function usable() {
+   return releases.filter( ( r ) => !board || ( r.boards[board] && r.boards[board].factory_url ) );
 }
 
 function channelName( ch ) {
@@ -204,7 +250,8 @@ function channelName( ch ) {
 }
 
 function recommendedRelease() {
-   return releases.find( ( r ) => r.channel === 'stable' ) || releases[0];
+   const list = usable();
+   return list.find( ( r ) => r.channel === 'stable' ) || list[0];
 }
 
 function renderLatest() {
@@ -214,11 +261,15 @@ function renderLatest() {
       latest.innerHTML = `<p class="bad-text">${esc( t( 'releases.unreadable',
          'Could not read the list of releases: $ERROR$', { error: releasesError } ) )}</p>`;
    } else if (!rec) {
-      latest.innerHTML = `<p class="dim">${esc( t( 'releases.none',
-         'No firmware has been published for this board yet. You can still install a recovery image from this computer.' ) )}</p>`;
+      latest.innerHTML = `<p class="dim">${esc( board
+         ? t( 'releases.none',
+              'No firmware has been published for this board yet. You can still install a recovery image from this computer.' )
+         : t( 'releases.none_any',
+              'No firmware has been published yet. You can still install a recovery image from this computer.' ) )}</p>`;
    } else {
-      const beta = releases.find( ( r ) => r.channel === 'beta' );
-      const newerBeta = beta && releases.indexOf( beta ) < releases.indexOf( rec );
+      const list = usable();
+      const beta = list.find( ( r ) => r.channel === 'beta' );
+      const newerBeta = beta && list.indexOf( beta ) < list.indexOf( rec );
       latest.innerHTML =
          `<div class="dim small">${esc( t( 'releases.recommended', 'Recommended' ) )}</div>` +
          `<div class="ver" translate="no">${esc( rec.version )}<span class="chan ${rec.channel === 'beta' ? 'beta' : ''}">${esc( channelName( rec.channel ) )}</span></div>` +
@@ -231,14 +282,16 @@ function renderOptions() {
    const pick = $( 'fw-pick' );
    const keep = pick.value;
    const rec = recommendedRelease();
-   pick.innerHTML = releases.map( ( r, i ) => {
+   pick.innerHTML = usable().map( ( r ) => {
+      const i = releases.indexOf( r );
       const v = { version: r.version, channel: channelName( r.channel ), date: r.released || '—' };
       const label = r === rec
          ? t( 'releases.option_recommended', '$VERSION$ — $CHANNEL$, $DATE$ (recommended)', v )
          : t( 'releases.option', '$VERSION$ — $CHANNEL$, $DATE$', v );
       return `<option value="${i}">${esc( label )}</option>`;
    } ).join( '' ) + `<option value="file">${esc( t( 'releases.option_file', 'A file on this computer…' ) )}</option>`;
-   pick.value = keep || ( rec ? String( releases.indexOf( rec ) ) : 'file' );
+   pick.value = keep;
+   if (pick.value !== keep || !keep) pick.value = rec ? String( releases.indexOf( rec ) ) : 'file';
    pick.disabled = installing;
 }
 
@@ -253,9 +306,15 @@ async function onPick() {
       if ($( 'fw-file' ).files[0]) onFile();
       return;
    }
-   const r = releases[+value];
-   const b = r.boards[BOARD];
    const info = $( 'fw-info' );
+   if (!board) {
+      info.innerHTML = `<p class="dim">${esc( t( 'releases.connect_first',
+         'Connect the Choosatron first: the page downloads the firmware for the board it finds.' ) )}</p>`;
+      info.hidden = false;
+      return;
+   }
+   const r = releases[+value];
+   const b = r.boards[board];
    info.innerHTML = `<p class="dim">${esc( t( 'releases.downloading', 'Downloading $VERSION$ ($SIZE$)…',
                                                { version: r.version, size: mb( b.factory_size || 0 ) } ) )}</p>`;
    info.hidden = false;
@@ -307,17 +366,23 @@ function mode() { return document.querySelector( 'input[name=mode]:checked' ).va
 
 function updateInstall() {
    const m = mode();
+   const busy = installing || connecting;
    $( 'wipe-confirm-row' ).hidden = m !== 'wipe';
    const btn = $( 'install' );
    btn.classList.toggle( 'danger', m === 'wipe' );
    btn.textContent = m === 'wipe' ? t( 'install.wipe', 'Erase everything and install' )
                    : m === 'settings' ? t( 'install.settings', 'Install and reset settings' )
                    : t( 'install.button', 'Install' );
-   btn.disabled = installing || !image || ( m === 'wipe' && !$( 'wipe-confirm' ).checked );
-   for (const el of document.querySelectorAll( '#fw-file, input[name=mode], #wipe-confirm, #lang' )) {
-      el.disabled = installing;
+   btn.disabled = busy || !session || !board || !image || ( m === 'wipe' && !$( 'wipe-confirm' ).checked );
+   for (const el of document.querySelectorAll( '#fw-file, input[name=mode], input[name=board], #wipe-confirm, #lang' )) {
+      el.disabled = busy;
    }
-   $( 'fw-pick' ).disabled = installing || !$( 'fw-pick' ).options.length;
+   $( 'fw-pick' ).disabled = busy || !$( 'fw-pick' ).options.length;
+   const conn = $( 'connect' );
+   conn.disabled = busy;
+   conn.textContent = session ? t( 'connect.disconnect', 'Disconnect and restart it' )
+                              : connected ? t( 'connect.again', 'Connect again' )
+                              : t( 'connect.button', 'Connect' );
 }
 
 function partsFor( m, bytes ) {
@@ -329,7 +394,7 @@ function partsFor( m, bytes ) {
    return [ { data: bytes.slice(), address: 0 } ];
 }
 
-/* ---------------- installing ---------------- */
+/* ---------------- connecting, and which board it has ---------------- */
 
 const terminal = {
    clean() {},
@@ -339,29 +404,188 @@ const terminal = {
 
 const strong = ( s ) => `<strong>${esc( s )}</strong>`;
 
-async function install() {
-   const m = mode();
-   const img = image;
-   if (!img) return;
+// html is a function, so a change of language can write it again.
+let lastConn = null;
+function connStatus( kind, html ) {
+   lastConn = kind === null ? null : [ kind, html ];
+   const el = $( 'conn-status' );
+   el.hidden = kind === null;
+   if (kind === null) return;
+   el.className = 'status ' + kind;
+   el.innerHTML = html();
+}
 
+// esptool-js reads the data but leaves the stub's MD5 of it, which follows as
+// its own packet, in the buffer: take it and check it, as esptool.py does.
+async function readFlash( loader, addr, size ) {
+   const data = await loader.readFlash( addr, size );
+   const digest = await loader.transport.read( 3000 );
+   const hex = [ ...digest ].map( ( b ) => b.toString( 16 ).padStart( 2, '0' ) ).join( '' );
+   const md5 = SparkMD5.ArrayBuffer.hash( data.buffer.slice( data.byteOffset, data.byteOffset + data.byteLength ) );
+   if (digest.length !== 16 || hex !== md5) {
+      throw new Error( `Reading 0x${addr.toString( 16 )}: the data does not match its checksum.` );
+   }
+   return data;
+}
+
+function scanProgress( fraction, text ) {
+   $( 'scan' ).hidden = fraction === null;
+   if (fraction === null) return;
+   $( 'scan-fill' ).style.width = Math.round( fraction * 100 ) + '%';
+   $( 'scan-text' ).textContent = text || '';
+}
+
+// esp_rom_crc32_le( UINT32_MAX, ... ), which is what signs an otadata entry.
+function otaCrc( bytes ) {
+   let c = 0;
+   for (const b of bytes) {
+      c ^= b;
+      for (let k = 0; k < 8; k++) c = c & 1 ? ( c >>> 1 ) ^ 0xedb88320 : c >>> 1;
+   }
+   return ~c >>> 0;
+}
+
+// Which slot the bootloader starts: the valid otadata entry with the highest
+// sequence number names it; with none, ota_0. Entries are esp_ota_select_entry_t:
+// seq (4), label (20), state (4), crc (4), one per 4 KB sector.
+function bootSlot( otadata ) {
+   const dv = new DataView( otadata.buffer, otadata.byteOffset, otadata.byteLength );
+   let best = 0;
+   for (const off of [ 0, 0x1000 ]) {
+      const seq = dv.getUint32( off, true );
+      const state = dv.getUint32( off + 24, true );
+      if (seq === 0xffffffff || seq === 0) continue;
+      if (dv.getUint32( off + 28, true ) !== otaCrc( otadata.subarray( off, off + 4 ) )) continue;
+      if (state === 3 || state === 4) continue; // ESP_OTA_IMG_INVALID, _ABORTED
+      best = Math.max( best, seq );
+   }
+   return best ? ( best - 1 ) % SLOTS.length : 0;
+}
+
+// Reads which board the unit has from the firmware on it, in a second for
+// firmware that carries the board stamp. Firmware from before the stamp is
+// searched for its board name instead, which reads up to the first part of the
+// app (~1.5 MB); a unit with no Choosatron firmware gives null.
+async function detectBoard( loader ) {
+   const boot = bootSlot( await readFlash( loader, OTADATA, 0x2000 ) );
+   const order = [ boot, 1 - boot ];
+   const heads = [];
+   for (const i of order) {
+      const head = appHead( await readFlash( loader, SLOTS[i], 0x200 ) );
+      log( `Slot ota_${i}${i === boot ? ' (boots)' : ''}: ` + ( !head ? 'no app'
+         : `${head.project} ${head.version}, ${head.stamped ? 'board ' + head.board : 'no board stamp'}` ) );
+      heads.push( [ i, head ] );
+   }
+   const apps = heads.filter( ( [ , h ] ) => h && h.project === 'choosatron' );
+   const stamped = apps.filter( ( [ , h ] ) => KNOWN_BOARDS.includes( h.board ) );
+   if (stamped.length) {
+      if (stamped.length === 2 && stamped[0][1].board !== stamped[1][1].board) {
+         log( 'The two slots are for different boards; going by the one that boots.' );
+      }
+      return { board: stamped[0][1].board, how: 'stamp' };
+   }
+   for (const [ i, h ] of apps) {
+      if (h.stamped) continue; // a devkit build says so, and names no board here
+      const found = await scanSlot( loader, SLOTS[i], Math.min( h.seg0 + 0x20, SLOT_SIZE ) );
+      if (found) return { board: found, how: 'scan' };
+   }
+   return null;
+}
+
+async function scanSlot( loader, start, length ) {
+   const CHUNK = 0x10000;
+   const enc = new TextEncoder();
+   const names = [ ...KNOWN_BOARDS, 'devkit' ].map( ( b ) => [ b, enc.encode( b ) ] );
+   let tail = new Uint8Array( 0 );
+   try {
+      for (let done = 0; done < length; done += CHUNK) {
+         scanProgress( done / length, t( 'connect.scanning', 'Looking for the board in older firmware: $DONE$ of $TOTAL$',
+                                         { done: mb( done ), total: mb( length ) } ) );
+         const chunk = await readFlash( loader, start + done, Math.min( CHUNK, length - done ) );
+         const hay = new Uint8Array( tail.length + chunk.length );
+         hay.set( tail );
+         hay.set( chunk, tail.length );
+         for (const [ name, bytes ] of names) {
+            if (indexOfBytes( hay, bytes ) >= 0) {
+               log( `Found "${name}" in the app at 0x${start.toString( 16 )}.` );
+               return KNOWN_BOARDS.includes( name ) ? name : null;
+            }
+         }
+         tail = hay.slice( -16 );
+      }
+      log( `No board name in the first 0x${length.toString( 16 )} bytes at 0x${start.toString( 16 )}.` );
+      return null;
+   } finally {
+      scanProgress( null );
+   }
+}
+
+function renderBoard() {
+   $( 'board-row' ).hidden = !connected;
+   $( 'board-question' ).hidden = !!detected;
+   $( 'board-differs' ).hidden = !detected || !board || board === detected.board;
+   for (const r of document.querySelectorAll( 'input[name=board]' )) r.checked = r.value === board;
+}
+
+function describeBoard() {
+   if (!detected) {
+      return esc( t( 'connect.unknown',
+         'Connected. This Choosatron has no firmware the page can read, so it cannot tell which board it has.' ) );
+   }
+   return esc( detected.board === 'wroom-v0.1'
+      ? t( 'connect.found_wroom', 'Connected. This is a new Choosatron, with the 2026 board.' )
+      : t( 'connect.found_xiao', 'Connected. This is an older Choosatron with the adapter board, or one with a XIAO board.' ) );
+}
+
+function setBoard( b ) {
+   const changed = b !== board;
+   board = b;
+   renderBoard();
+   if (!changed) return;
+   renderLatest();
+   renderOptions();
+   onPick();
+}
+
+async function closeSession( restart ) {
+   const s = session;
+   session = null;
+   if (!s) return;
+   if (restart) {
+      try { await s.loader.after( 'hard_reset' ); } catch (e) { /* unplugged */ }
+   }
+   try { await s.transport.disconnect(); } catch (e) { /* already gone */ }
+}
+
+async function onConnect() {
+   if (session) {
+      // Leave it running its firmware, not waiting in the flasher.
+      connecting = true;
+      updateInstall();
+      await closeSession( true );
+      connecting = false;
+      connStatus( 'ok', () => esc( t( 'connect.restarted', 'Disconnected. The Choosatron is restarting.' ) ) );
+      updateInstall();
+      return;
+   }
    let port;
    try {
       port = await navigator.serial.requestPort( { filters: [ { usbVendorId: ESPRESSIF_VID } ] } );
    } catch (e) {
       // NotFoundError is the person closing the chooser, or there being nothing to choose.
-      status( 'bad', e.name === 'NotFoundError'
-         ? esc( t( 'install.none_chosen', 'No Choosatron was chosen.' ) + ' ' + notFoundHelp() )
-         : esc( e.message ) );
+      connStatus( 'bad', e.name === 'NotFoundError'
+         ? () => esc( t( 'install.none_chosen', 'No Choosatron was chosen.' ) + ' ' + notFoundHelp() )
+         : () => esc( e.message ) );
       return;
    }
 
-   installing = true;
-   updateInstall();
+   connecting = true;
+   clearRun();
    $( 'log' ).textContent = '';
-   progress( 0, '' );
+   updateInstall();
    const transport = new Transport( port, false );
    try {
-      status( 'busy', esc( t( 'install.connecting', 'Connecting to the Choosatron…' ) ) );
+      connStatus( 'busy', () => esc( t( 'install.connecting', 'Connecting to the Choosatron…' ) ) );
       const loader = new ESPLoader( { transport, baudrate: 921600, romBaudrate: 921600, terminal } );
       await loader.main( 'default_reset' );
 
@@ -376,7 +600,39 @@ async function install() {
          throw new Error( t( 'install.wrong_flash',
             'This board has $SIZE$ of flash; a Choosatron has 16MB. Nothing was written.', { size } ) );
       }
+      session = { port, transport, loader };
 
+      connStatus( 'busy', () => esc( t( 'connect.reading', 'Reading which board this Choosatron has…' ) ) );
+      detected = await detectBoard( loader );
+      log( detected ? `Board: ${detected.board} (from the ${detected.how === 'stamp' ? 'board stamp' : 'firmware search'})`
+                    : 'Board: not found in the firmware on the unit.' );
+      connected = true;
+      connStatus( detected ? 'ok' : 'busy', describeBoard );
+      setBoard( QUERY_BOARD || ( detected && detected.board ) || board );
+   } catch (e) {
+      log( String( e && e.stack || e ) );
+      await closeSession( false );
+      try { await transport.disconnect(); } catch (err) { /* already gone */ }
+      connStatus( 'bad', () => strong( t( 'connect.failed', 'Could not connect.' ) ) + ' ' + esc( e.message || e ) +
+                               '<br>' + esc( notFoundHelp() ) );
+   } finally {
+      connecting = false;
+      updateInstall();
+   }
+}
+
+/* ---------------- installing ---------------- */
+
+async function install() {
+   const m = mode();
+   const img = image;
+   if (!img || !session) return;
+   const { loader } = session;
+
+   installing = true;
+   updateInstall();
+   progress( 0, '' );
+   try {
       const parts = partsFor( m, img.bytes );
       const total = parts.reduce( ( n, p ) => n + p.data.length, 0 );
       const before = parts.map( ( _, i ) => parts.slice( 0, i ).reduce( ( n, p ) => n + p.data.length, 0 ) );
@@ -415,10 +671,13 @@ async function install() {
       log( String( e && e.stack || e ) );
       status( 'bad', strong( t( 'failed.title', 'The install did not finish.' ) ) + ' ' +
          esc( e.message || e ) + '<br>' +
-         esc( t( 'failed.retry', 'Nothing is lost by trying again: reconnect the cable and press the button again.' ) +
+         esc( t( 'failed.again', 'Nothing is lost by trying again: reconnect the cable, press Connect again, then Install.' ) +
               ' ' + notFoundHelp() ) );
    } finally {
-      try { await transport.disconnect(); } catch (e) { /* already gone */ }
+      // The unit restarts (or is left in the flasher), so a further install
+      // starts from a new connection.
+      await closeSession( false );
+      connStatus( 'busy', () => esc( t( 'connect.closed', 'Disconnected. To install again, press Connect again.' ) ) );
       installing = false;
       updateInstall();
    }
@@ -440,6 +699,7 @@ async function setLanguage( tag, remember ) {
    renderLatest();
    if ($( 'fw-pick' ).options.length) renderOptions();
    if (image) showImage( image );
+   if (lastConn) connStatus( ...lastConn );
    updateInstall();
 }
 
@@ -470,6 +730,16 @@ async function start() {
    }
    $( 'wipe-confirm' ).addEventListener( 'change', fresh( updateInstall ) );
    $( 'install' ).addEventListener( 'click', install );
+   $( 'connect' ).addEventListener( 'click', onConnect );
+   for (const r of document.querySelectorAll( 'input[name=board]' )) {
+      r.addEventListener( 'change', fresh( () => setBoard( r.value ) ) );
+   }
+   navigator.serial.addEventListener( 'disconnect', async ( e ) => {
+      if (!session || e.target !== session.port || installing) return;
+      await closeSession( false );
+      connStatus( 'bad', () => esc( t( 'connect.lost', 'The Choosatron was disconnected. Connect it again to install.' ) ) );
+      updateInstall();
+   } );
    window.addEventListener( 'beforeunload', ( e ) => { if (installing) e.preventDefault(); } );
 
    $( 'fw-latest' ).textContent = t( 'releases.loading', 'Loading the list of releases…' );
@@ -479,6 +749,7 @@ async function start() {
       releases = [];
       releasesError = e.message;
    }
+   board = QUERY_BOARD;
    renderLatest();
    renderOptions();
    onPick();

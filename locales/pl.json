@@ -27,10 +27,6 @@
     "message": "$VERSION$ jest zainstalowany na wyczyszczonym komputerze Choosatron, który uruchamia się ponownie jako nowy. Drukuje swój paragon i pojawia się jako własna otwarta sieć Wi-Fi o nazwie Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Nic nie stracisz próbując ponownie: podłącz kabel i naciśnij przycisk jeszcze raz.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Instalacja nie została ukończona.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Ten plik jest za mały, aby mógł być obrazem odzyskiwania.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Ten obraz został stworzony dla $BUILT$, a nie $WANTED$. Na niewłaściwej płycie przyciski i drukarka nie działają, dopóki nie zostanie zainstalowany właściwy obraz.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Zbudowany dla",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Podłącz Choosatron do tego komputera kablem USB-C. Niektóre kable służą tylko do ładowania; jeśli nic nie zostanie znalezione, wypróbuj inny.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Naciśnij $1$. Przeglądarka zapyta, którego urządzenia użyć: wybierz urządzenie o nazwie $2$ (w systemie Windows $3$ z numerem COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Podłącz i zainstaluj",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Pozostaw kabel podłączony, dopóki na tej stronie nie pojawi się komunikat informujący o zakończeniu operacji.",

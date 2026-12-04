@@ -27,10 +27,6 @@
     "message": "$VERSION$ est installé sur un Choosatron effacé, qui redémarre comme un nouvel appareil. Il imprime son ticket d'installation et apparaît comme son propre réseau Wi-Fi ouvert, nommé Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Vous ne perdez rien à réessayer : rebranchez le câble et appuyez à nouveau sur le bouton.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "L'installation n'a pas abouti.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Ce fichier est trop petit pour être une image de récupération.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Cette image a été conçue pour $BUILT$, et non pour $WANTED$. Sur une carte mère incorrecte, les boutons et l'imprimante ne fonctionnent pas tant que l'image appropriée n'est pas installée.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Conçu pour",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Connectez le Choosatron à cet ordinateur à l'aide d'un câble USB-C. Certains câbles servent uniquement à la charge ; si aucun câble n'est détecté, essayez-en un autre.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Appuyez sur $1$. Le navigateur vous demande quel périphérique utiliser : choisissez celui nommé $2$ (sous Windows, un $3$ avec un numéro COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Connectez-vous et installez",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Laissez le câble branché jusqu'à ce que cette page indique que c'est terminé.",

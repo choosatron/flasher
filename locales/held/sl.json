@@ -27,10 +27,6 @@
     "message": "$VERSION$ je nameščena na izbrisanem Choosatron, ki se znova zažene kot nov. Natisne namestitveni listek in se prikaže kot lastno odprto omrežje Wi-Fi z imenom Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Z ponovnim poskusom ne izgubite ničesar: ponovno priključite kabel in ponovno pritisnite gumb.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Namestitev se ni končala.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Ta datoteka je premajhna za obnovitev sistema.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Ta slika je bila zgrajena za $BUILT$, ne za $WANTED$. Na napačni plošči gumbi in tiskalnik ne delujejo, dokler ni nameščena prava slika.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Zgrajeno za",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Priključite Choosatron na ta računalnik s kablom USB-C. Nekateri kabli samo polnijo; če ne najdete ničesar, poskusite z drugim.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Pritisnite $1$. Brskalnik vpraša, katero napravo naj uporabi: izberite tisto z imenom $2$ (v sistemu Windows $3$ s številko COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Povežite in namestite",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Kabel pustite priključen, dokler ta stran ne pokaže, da je končano.",

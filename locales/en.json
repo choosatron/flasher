@@ -1,9 +1,68 @@
 {
+  "board.differs": {
+    "message": "This Choosatron’s own firmware says it has the other board. Install for a different board only if its board was changed."
+  },
+  "board.question": {
+    "message": "Which Choosatron is this?"
+  },
+  "board.wrong": {
+    "message": "With firmware for the other board, the buttons and printer do not work until the right firmware is installed."
+  },
+  "board.wroom": {
+    "message": "A new Choosatron (2026 board)"
+  },
+  "board.xiao": {
+    "message": "An older Choosatron with the adapter board, or a XIAO board"
+  },
   "channel.beta": {
     "message": "Beta"
   },
   "channel.stable": {
     "message": "Stable"
+  },
+  "connect.again": {
+    "message": "Connect again"
+  },
+  "connect.button": {
+    "message": "Connect"
+  },
+  "connect.closed": {
+    "message": "Disconnected. To install again, press Connect again."
+  },
+  "connect.disconnect": {
+    "message": "Disconnect and restart it"
+  },
+  "connect.failed": {
+    "message": "Could not connect."
+  },
+  "connect.found_wroom": {
+    "message": "Connected. This is a new Choosatron, with the 2026 board."
+  },
+  "connect.found_xiao": {
+    "message": "Connected. This is an older Choosatron with the adapter board, or one with a XIAO board."
+  },
+  "connect.lost": {
+    "message": "The Choosatron was disconnected. Connect it again to install."
+  },
+  "connect.pick": {
+    "message": "Press $1$. The browser asks which device to use: pick the one named $2$ (on Windows, a $3$ with a COM number).",
+    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
+  },
+  "connect.reading": {
+    "message": "Reading which board this Choosatron has…"
+  },
+  "connect.restarted": {
+    "message": "Disconnected. The Choosatron is restarting."
+  },
+  "connect.scanning": {
+    "message": "Looking for the board in older firmware: $DONE$ of $TOTAL$",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "connect.title": {
+    "message": "Connect the Choosatron"
+  },
+  "connect.unknown": {
+    "message": "Connected. This Choosatron has no firmware the page can read, so it cannot tell which board it has."
   },
   "details": {
     "message": "Details"
@@ -23,8 +82,8 @@
     "message": "$VERSION$ is installed on an erased Choosatron, which is restarting as new. It prints its setup slip and comes up as its own open Wi-Fi network, named Choosatron-.",
     "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
   },
-  "failed.retry": {
-    "message": "Nothing is lost by trying again: reconnect the cable and press the button again."
+  "failed.again": {
+    "message": "Nothing is lost by trying again: reconnect the cable, press Connect again, then Install."
   },
   "failed.title": {
     "message": "The install did not finish."
@@ -64,6 +123,9 @@
   "image.not_recovery": {
     "message": "This file is not a Choosatron recovery image."
   },
+  "image.other_board": {
+    "message": "This image is for the other board. On this Choosatron the buttons and printer would not work until the right image is installed."
+  },
   "image.other_project": {
     "message": "This image is \"$NAME$\", not Choosatron firmware.",
     "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
@@ -73,10 +135,6 @@
   },
   "image.too_small": {
     "message": "This file is too small to be a recovery image."
-  },
-  "image.wrong_board": {
-    "message": "This image was built for $BUILT$, not $WANTED$. On the wrong board the buttons and printer do not work until the right image is installed.",
-    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
   },
   "info.board": {
     "message": "Built for"
@@ -105,6 +163,9 @@
   },
   "install.settings": {
     "message": "Install and reset settings"
+  },
+  "install.title": {
+    "message": "Install"
   },
   "install.verified": {
     "message": "$TOTAL$ written and verified",
@@ -185,6 +246,9 @@
   "page_title": {
     "message": "Choosatron Flasher"
   },
+  "releases.connect_first": {
+    "message": "Connect the Choosatron first: the page downloads the firmware for the board it finds."
+  },
   "releases.damaged": {
     "message": "The download is damaged: it does not match the release. Reload the page and try again."
   },
@@ -207,6 +271,9 @@
   },
   "releases.none": {
     "message": "No firmware has been published for this board yet. You can still install a recovery image from this computer."
+  },
+  "releases.none_any": {
+    "message": "No firmware has been published yet. You can still install a recovery image from this computer."
   },
   "releases.option": {
     "message": "$VERSION$ — $CHANNEL$, $DATE$",
@@ -252,13 +319,6 @@
   },
   "step3.cable": {
     "message": "Connect the Choosatron to this computer with a USB-C cable. Some cables only charge; if nothing is found, try another."
-  },
-  "step3.pick": {
-    "message": "Press $1$. The browser asks which device to use: pick the one named $2$ (on Windows, a $3$ with a COM number).",
-    "description": "A sentence that contains markup. $1$, $2$ and so on are the page's own elements (bold text, links, names) - move them where the sentence needs them, but do not translate or drop the markers."
-  },
-  "step3.title": {
-    "message": "Connect and install"
   },
   "step3.wait": {
     "message": "Leave the cable connected until this page says it is done."

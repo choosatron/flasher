@@ -27,10 +27,6 @@
     "message": "$VERSION$ được cài đặt trên một hệ điều hành Choosatron đã bị xóa, hệ điều hành này đang khởi động lại như mới. Nó in phiếu cài đặt và tự động tạo thành mạng Wi-Fi mở riêng, có tên là Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Thử lại cũng không mất gì: hãy kết nối lại cáp và nhấn nút một lần nữa.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Quá trình cài đặt chưa hoàn tất.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Tệp này quá nhỏ để được dùng làm ảnh phục hồi.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Ảnh này được tạo cho $BUILT$, không phải $WANTED$. Trên bo mạch sai, các nút bấm và máy in sẽ không hoạt động cho đến khi cài đặt đúng ảnh.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Được xây dựng cho",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Kết nối Choosatron với máy tính này bằng cáp USB-C. Một số cáp chỉ có chức năng sạc; nếu không tìm thấy cáp nào, hãy thử cáp khác.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Nhấn $1$. Trình duyệt sẽ hỏi bạn muốn sử dụng thiết bị nào: hãy chọn thiết bị có tên $2$ (trên Windows, đó là $3$ kèm số COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Kết nối và cài đặt",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Hãy để cáp được kết nối cho đến khi trang này thông báo quá trình hoàn tất.",

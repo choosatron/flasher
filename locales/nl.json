@@ -27,10 +27,6 @@
     "message": "$VERSION$ wordt geïnstalleerd op een gewiste Choosatron, die opnieuw opstart als een nieuw apparaat. Het print zijn installatiebon en verschijnt als een eigen open Wi-Fi-netwerk, genaamd Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Je verliest niets door het opnieuw te proberen: sluit de kabel weer aan en druk nogmaals op de knop.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "De installatie is niet voltooid.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Dit bestand is te klein om een herstelimage te zijn.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Deze image is gemaakt voor $BUILT$, niet voor $WANTED$. Op het verkeerde moederbord werken de knoppen en de printer niet totdat de juiste image is geïnstalleerd.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Gebouwd voor",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Sluit de Choosatron met een USB-C-kabel aan op deze computer. Sommige kabels laden alleen op; als er niets wordt gedetecteerd, probeer dan een andere kabel.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Druk op $1$. De browser vraagt welk apparaat u wilt gebruiken: kies het apparaat met de naam $2$ (op Windows is dit een $3$ met een COM-nummer).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Verbinden en installeren",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Laat de kabel aangesloten totdat deze pagina aangeeft dat het proces is voltooid.",

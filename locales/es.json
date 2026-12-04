@@ -27,10 +27,6 @@
     "message": "$VERSION$ se instala en un Choosatron borrado, que se reinicia como nuevo. Imprime su comprobante de configuración y aparece como su propia red Wi-Fi abierta, llamada Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "No se pierde nada por intentarlo de nuevo: vuelva a conectar el cable y pulse el botón otra vez.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "La instalación no finalizó.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Este archivo es demasiado pequeño para ser una imagen de recuperación.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Esta imagen fue creada para $BUILT$, no para $WANTED$. En la placa incorrecta, los botones y la impresora no funcionan hasta que se instale la imagen correcta.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Construido para",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Conecta el Choosatron a este ordenador con un cable USB-C. Algunos cables solo cargan; si no encuentra ninguno, prueba con otro.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Pulse $1$. El navegador le preguntará qué dispositivo desea utilizar: seleccione el que se llama $2$ (en Windows, un $3$ con un número COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Conectar e instalar",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Deje el cable conectado hasta que esta página indique que ha terminado.",

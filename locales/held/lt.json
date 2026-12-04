@@ -27,10 +27,6 @@
     "message": "$VERSION$ versija įdiegta ištrintame Choosatron serveryje, kuris paleidžiamas iš naujo. Jis atspausdina sąrankos lapelį ir pasirodo kaip atskiras atviras „Wi-Fi“ tinklas, pavadintas Choosatron-“.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Nieko neprarasite bandydami dar kartą: prijunkite laidą ir dar kartą paspauskite mygtuką.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Diegimas nebuvo baigtas.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Šis failas per mažas, kad būtų atkūrimo atvaizdas.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Šis atvaizdas buvo sukurtas $BUILT$, o ne $WANTED$. Ne toje plokštėje mygtukai ir spausdintuvas neveikia, kol neįdiegtas tinkamas atvaizdas.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Sukurta",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Prijunkite Choosatron prie šio kompiuterio USB-C laidu. Kai kurie laidai skirti tik įkrovimui; jei nieko nerandate, pabandykite kitą.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Paspauskite $1$. Naršyklė paklaus, kurį įrenginį naudoti: pasirinkite įrenginį pavadinimu $2$ (sistemoje „Windows“ – $3$ su COM numeriu).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Prijunkite ir įdiekite",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Palikite laidą prijungtą, kol šiame puslapyje bus nurodyta, kad tai atlikta.",

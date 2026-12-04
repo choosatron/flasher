@@ -27,10 +27,6 @@
     "message": "$VERSION$ è installato su un Choosatron formattato, che viene riavviato come nuovo. Stampa la sua ricevuta di configurazione e si avvia come una propria rete Wi-Fi aperta, denominata Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Non si perde nulla a riprovare: ricollega il cavo e premi di nuovo il pulsante.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "L'installazione non è stata completata.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Questo file è troppo piccolo per essere un'immagine di ripristino.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Questa immagine è stata creata per la scheda madre $BUILT$, non per la $WANTED$. Sulla scheda madre sbagliata, i pulsanti e la stampante non funzionano finché non viene installata l'immagine corretta.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Costruito per",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Collega l'Choosatron a questo computer con un cavo USB-C. Alcuni cavi servono solo per la ricarica; se non viene rilevato nulla, prova con un altro.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Premi $1$. Il browser ti chiederà quale dispositivo utilizzare: scegli quello denominato $2$ (su Windows, un $3$ con un numero COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Connetti e installa",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Lascia il cavo collegato finché questa pagina non segnala che l'operazione è completata.",

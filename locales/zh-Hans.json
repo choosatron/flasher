@@ -27,10 +27,6 @@
     "message": "$VERSION$安装在已擦除的Choosatron上，该 Choosatron 正在重新启动。它打印出设置单，并作为自己的开放 Wi-Fi 网络出现，名为Choosatron-。",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "再试一次也无妨：重新连接电缆，再按一次按钮。",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "安装未完成。",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "这个文件太小，不能作为恢复镜像。",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "此镜像文件是为 $BUILT$ 主板制作的，而非 $WANTED$ 主板。如果安装在错误的主板上，按钮和打印机将无法工作，直到安装正确的镜像文件为止。",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "专为",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "使用 USB-C 数据线将 Choosatron 连接到电脑。部分数据线仅支持充电；如果电脑无法识别设备，请尝试使用其他数据线。",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "按下 $1$。浏览器会询问要使用哪个设备：选择名为 $2$ 的设备（在 Windows 系统上，名称为 $3$，带有 COM 编号）。",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "连接并安装",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "保持连接线连接，直到此页面显示完成为止。",

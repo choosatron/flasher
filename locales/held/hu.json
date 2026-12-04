@@ -27,10 +27,6 @@
     "message": "Az $VERSION$ egy törölt Choosatron hálózatra van telepítve, amely újként indul újra. Kinyomtatja a beállítási szelvényt, és saját, nyílt Wi-Fi hálózatként jelenik meg, Choosatron- néven.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Semmi sem vész el, ha újra próbálkozol: csatlakoztasd újra a kábelt, és nyomd meg újra a gombot.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "A telepítés nem fejeződött be.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Ez a fájl túl kicsi ahhoz, hogy helyreállító képfájlként használható legyen.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Ez a kép a $BUILT$-hez készült, nem a $WANTED$-hez. A rossz kártyán a gombok és a nyomtató nem működnek, amíg a megfelelő kép nincs telepítve.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Építve",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Csatlakoztasd az Choosatron készüléket a számítógéphez egy USB-C kábellel. Egyes kábelek csak töltésre alkalmasak; ha nem talál semmit, próbálj ki egy másikat.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Nyomd meg az $1$ gombot. A böngésző megkérdezi, hogy melyik eszközt használd: válaszd ki az $2$ nevűt (Windows rendszeren egy $3$-et COM számmal).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Csatlakoztatás és telepítés",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Hagyja a kábelt csatlakoztatva, amíg ez az oldal nem jelzi, hogy kész.",

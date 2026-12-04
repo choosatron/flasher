@@ -27,10 +27,6 @@
     "message": "$VERSION$ wird auf einem gelöschten Choosatron installiert, das als neues System neu startet. Es druckt seinen Installationsbeleg und erscheint als eigenes offenes WLAN-Netzwerk mit dem Namen Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Nichts geht verloren, wenn man es noch einmal versucht: Schließen Sie das Kabel wieder an und drücken Sie den Knopf erneut.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Die Installation wurde nicht abgeschlossen.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Diese Datei ist zu klein, um als Wiederherstellungsabbild zu dienen.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Dieses Image wurde für $BUILT$ und nicht für $WANTED$ erstellt. Auf der falschen Platine funktionieren die Tasten und der Drucker erst nach Installation des richtigen Images.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Gebaut für",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Verbinden Sie den Choosatron mit diesem Computer über ein USB-C-Kabel. Manche Kabel laden nur; falls kein Gerät erkannt wird, versuchen Sie es mit einem anderen.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Drücken Sie $1$. Der Browser fragt, welches Gerät verwendet werden soll: Wählen Sie das mit der Bezeichnung $2$ (unter Windows ein $3$ mit einer COM-Nummer).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Verbinden und installieren",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Lassen Sie das Kabel angeschlossen, bis auf dieser Seite angezeigt wird, dass der Vorgang abgeschlossen ist.",

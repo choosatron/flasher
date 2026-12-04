@@ -27,10 +27,6 @@
     "message": "$VERSION$ je instalirana na izbrisanom Choosatron, koji se ponovo pokreće kao novi. Ispisuje svoju postavku i pojavljuje se kao vlastita otvorena Wi-Fi mreža, pod nazivom Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Ništa se ne gubi ponovnim pokušajem: ponovo spojite kabel i ponovo pritisnite dugme.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Instalacija nije završena.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Ova datoteka je premala da bi bila slika za oporavak.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Ova slika je napravljena za $BUILT$, a ne $WANTED$. Na pogrešnoj ploči dugmad i štampač ne rade dok se ne instalira ispravna slika.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Napravljeno za",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Povežite Choosatron sa ovim računarom pomoću USB-C kabla. Neki kablovi samo pune; ako se ništa ne pronađe, pokušajte s drugim.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Pritisnite $1$. Preglednik pita koji uređaj da koristi: odaberite onaj pod nazivom $2$ (na Windowsu, $3$ sa COM brojem).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Povežite i instalirajte",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Ostavite kabel spojen dok ova stranica ne pokaže da je završen.",

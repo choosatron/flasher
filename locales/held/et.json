@@ -27,10 +27,6 @@
     "message": "$VERSION$ on installitud kustutatud Choosatron-ile, mis taaskäivitub uue seadmena. See prindib oma seadistuslipi ja kuvatakse omaette avatud WiFi-võrguna nimega Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Uuesti proovides ei lähe midagi kaotsi: ühenda kaabel uuesti ja vajuta uuesti nuppu.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Installimine ei lõppenud.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "See fail on taastekujutiseks kasutamiseks liiga väike.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "See kujutis loodi $BUILT$-i, mitte $WANTED$-i jaoks. Valel plaadil ei tööta nupud ja printer enne, kui õige kujutis on installitud.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Ehitatud",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Ühenda Choosatron selle arvutiga USB-C-kaabli abil. Mõned kaablid ainult laadivad; kui midagi ei leita, proovi teist.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Vajuta $1$. Brauser küsib, millist seadet kasutada: vali see nimega $2$ (Windowsis $3$ koos COM-numbriga).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Ühenda ja installi",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Jätke kaabel ühendatuks, kuni see leht ütleb, et see on valmis.",

@@ -27,10 +27,6 @@
     "message": "$VERSION$ är installerat på en raderad Choosatron, som startar om som ny. Den skriver ut sin installationslapp och visas som ett eget öppet Wi-Fi-nätverk, med namnet Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Ingenting går förlorat genom att försöka igen: anslut kabeln igen och tryck på knappen igen.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Installationen slutfördes inte.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Den här filen är för liten för att vara en återställningsavbildning.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Den här avbildningen byggdes för $BUILT$, inte $WANTED$. På fel moderkort fungerar inte knapparna och skrivaren förrän rätt avbildning är installerad.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Byggd för",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Anslut Choosatron till den här datorn med en USB-C-kabel. Vissa kablar laddar bara; om ingenting hittas, prova en annan.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Tryck på $1$. Webbläsaren frågar vilken enhet som ska användas: välj den som heter $2$ (på Windows, en $3$ med ett COM-nummer).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Anslut och installera",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Låt kabeln vara ansluten tills den här sidan säger att det är klart.",

@@ -27,10 +27,6 @@
     "message": "$VERSION$ je nainstalována na smazaném zařízení Choosatron, které se restartuje jako nové. Vytiskne si instalační list a zobrazí se jako vlastní otevřená Wi-Fi síť s názvem Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Dalším pokusem se nic neztratí: znovu připojte kabel a stiskněte tlačítko.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Instalace nebyla dokončena.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Tento soubor je příliš malý na to, aby se dal použít jako obraz pro obnovení.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Tento obraz byl sestaven pro $BUILT$, ne pro $WANTED$. Na nesprávné desce tlačítka a tiskárna nefungují, dokud není nainstalován správný obraz.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Postaveno pro",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Připojte Choosatron k tomuto počítači pomocí kabelu USB-C. Některé kabely pouze nabíjejí; pokud nic nenajdete, zkuste jiný.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Stiskněte $1$. Prohlížeč se zeptá, které zařízení má použít: vyberte zařízení s názvem $2$ (ve Windows $3$ s číslem COM).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Připojení a instalace",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Nechte kabel připojený, dokud se na této stránce neobjeví zpráva, že je hotovo.",

@@ -27,10 +27,6 @@
     "message": "$VERSION$ ir instalēts izdzēstā Choosatron ierīcē, kas tiek restartēta kā jauna. Tā izdrukā iestatīšanas kvīti un tiek parādīta kā savs atklātais Wi-Fi tīkls ar nosaukumu Choosatron-.",
     "source": "7b060514a69d"
   },
-  "failed.retry": {
-    "message": "Mēģinot vēlreiz, nekas netiek zaudēts: pievienojiet kabeli atpakaļ un vēlreiz nospiediet pogu.",
-    "source": "eab2f68df87a"
-  },
   "failed.title": {
     "message": "Instalēšana netika pabeigta.",
     "source": "5f28a2941f48"
@@ -86,10 +82,6 @@
   "image.too_small": {
     "message": "Šis fails ir pārāk mazs, lai to varētu izmantot kā atkopšanas attēlu.",
     "source": "c434b7539934"
-  },
-  "image.wrong_board": {
-    "message": "Šis attēls tika izveidots priekš $BUILT$, nevis $WANTED$. Nepareizajā platē pogas un printeris nedarbojas, kamēr nav instalēts pareizais attēls.",
-    "source": "fc2c789e0752"
   },
   "info.board": {
     "message": "Radīts priekš",
@@ -302,14 +294,6 @@
   "step3.cable": {
     "message": "Pievienojiet Choosatron šim datoram, izmantojot USB-C kabeli. Daži kabeļi paredzēti tikai uzlādei; ja nekas netiek atrasts, izmēģiniet citu.",
     "source": "32d3f40b35e2"
-  },
-  "step3.pick": {
-    "message": "Nospiediet $1$. Pārlūkprogramma jautā, kuru ierīci izmantot: izvēlieties ierīci ar nosaukumu $2$ (operētājsistēmā Windows — $3$ ar COM numuru).",
-    "source": "5373458aee9c"
-  },
-  "step3.title": {
-    "message": "Savienošana un instalēšana",
-    "source": "3f51c155178e"
   },
   "step3.wait": {
     "message": "Atstājiet kabeli pievienotu, līdz šajā lapā tiek parādīts, ka tas ir pabeigts.",
