@@ -415,14 +415,28 @@ function connStatus( kind, html ) {
    el.innerHTML = html();
 }
 
-// esptool-js reads the data but leaves the stub's MD5 of it, which follows as
-// its own packet, in the buffer: take it and check it, as esptool.py does.
+// Reads flash in small blocks, each acknowledged before the next is sent. Not
+// loader.readFlash(): it asks for 4 KB blocks, and Chrome on a Mac drops a byte or
+// two from bursts of 512 and up from the ESP32-S3's USB port (seen mostly in
+// erased flash), which leaves the read waiting for them. 256 arrive whole. The
+// stub's MD5 of the data follows as its own packet.
+const READ_BLOCK = 256;
+const READ_TIMEOUT = 3000; // ms, for one block
+
 async function readFlash( loader, addr, size ) {
-   const data = await loader.readFlash( addr, size );
-   const digest = await loader.transport.read( 3000 );
+   const words = ( ...values ) => new Uint8Array( Uint32Array.from( values ).buffer ); // little-endian
+   await loader.checkCommand( 'read flash', loader.ESP_READ_FLASH, words( addr, size, READ_BLOCK, 1 ) );
+   const data = new Uint8Array( size );
+   for (let done = 0; done < size;) {
+      const block = await loader.transport.read( READ_TIMEOUT );
+      if (done + block.length > size) throw new Error( `Reading 0x${addr.toString( 16 )}: too much data.` );
+      data.set( block, done );
+      done += block.length;
+      await loader.transport.write( words( done ) );
+   }
+   const digest = await loader.transport.read( READ_TIMEOUT );
    const hex = [ ...digest ].map( ( b ) => b.toString( 16 ).padStart( 2, '0' ) ).join( '' );
-   const md5 = SparkMD5.ArrayBuffer.hash( data.buffer.slice( data.byteOffset, data.byteOffset + data.byteLength ) );
-   if (digest.length !== 16 || hex !== md5) {
+   if (digest.length !== 16 || hex !== SparkMD5.ArrayBuffer.hash( data.buffer )) {
       throw new Error( `Reading 0x${addr.toString( 16 )}: the data does not match its checksum.` );
    }
    return data;
@@ -583,11 +597,15 @@ async function onConnect() {
    clearRun();
    $( 'log' ).textContent = '';
    updateInstall();
-   const transport = new Transport( port, false );
+   let transport, loader;
+   const open = async () => {
+      transport = new Transport( port, false );
+      loader = new ESPLoader( { transport, baudrate: 921600, romBaudrate: 921600, terminal } );
+      await loader.main( 'default_reset' );
+   };
    try {
       connStatus( 'busy', () => esc( t( 'install.connecting', 'Connecting to the Choosatron…' ) ) );
-      const loader = new ESPLoader( { transport, baudrate: 921600, romBaudrate: 921600, terminal } );
-      await loader.main( 'default_reset' );
+      await open();
 
       const chip = loader.chip && loader.chip.CHIP_NAME;
       if (!/ESP32-S3/.test( chip || '' )) {
@@ -603,7 +621,17 @@ async function onConnect() {
       session = { port, transport, loader };
 
       connStatus( 'busy', () => esc( t( 'connect.reading', 'Reading which board this Choosatron has…' ) ) );
-      detected = await detectBoard( loader );
+      try {
+         detected = await detectBoard( loader );
+      } catch (e) {
+         // The stub is stuck in the read: start it again, and ask which board it is.
+         log( 'Could not read the board: ' + ( e.message || e ) );
+         detected = null;
+         session = null;
+         try { await transport.disconnect(); } catch (err) { /* already gone */ }
+         await open();
+         session = { port, transport, loader };
+      }
       log( detected ? `Board: ${detected.board} (from the ${detected.how === 'stamp' ? 'board stamp' : 'firmware search'})`
                     : 'Board: not found in the firmware on the unit.' );
       connected = true;
