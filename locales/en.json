@@ -498,5 +498,25 @@
   },
   "unknown": {
     "message": "unknown"
+  },
+  "watch.button": {
+    "message": "Watch for recovery mode"
+  },
+  "watch.checking": {
+    "message": "The Choosatron restarted. Checking…"
+  },
+  "watch.not_allowed": {
+    "message": "The browser does not let this page see the Choosatron yet. Use the buttons, then press Connect: if the Choosatron is now in the list, pick it."
+  },
+  "watch.off": {
+    "message": "It restarted, but not in recovery mode. Keep holding $BOOT$ until you have let go of $RESET$. Try again: this page is still watching.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
+  },
+  "watch.on": {
+    "message": "Recovery mode is on."
+  },
+  "watch.waiting": {
+    "message": "Watching for recovery mode: hold $BOOT$, press and release $RESET$, then let go of $BOOT$. This page says here whether it worked. On the adapter board the buttons are marked B and R.",
+    "description": "Words between dollar signs, like $VERSION$, are filled in by the page; keep them as they are."
   }
 }

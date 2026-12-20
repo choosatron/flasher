@@ -49,6 +49,7 @@
       <div class="progress-text" id="scan-text"></div>
    </div>
    <div id="conn-status" class="status" hidden></div>
+   <div id="watch-status" class="status" role="status" hidden></div>
    <div id="board-row" hidden>
       <p id="board-question" data-i18n="board.question">Which Choosatron is this?</p>
       <label class="choice">
@@ -119,7 +120,8 @@
    <p data-i18n="help.always">A Choosatron can always be reached this way, however broken its firmware is. If the browser lists no device, or the install cannot connect:</p>
    <ol class="steps">
       <li data-i18n="help.cable">Try another USB cable, and another USB port on the computer.</li>
-      <li data-i18n-parts="help.buttons">Put it into recovery mode by hand. Open the case and find the two small buttons on the board, <strong translate="no">BOOT</strong> and <strong translate="no">RESET</strong>. Hold <strong translate="no">BOOT</strong>, press and release <strong translate="no">RESET</strong>, then let go of <strong translate="no">BOOT</strong>.</li>
+      <li><span data-i18n-parts="help.buttons">Put it into recovery mode by hand. Open the case and find the two small buttons on the board, <strong translate="no">BOOT</strong> and <strong translate="no">RESET</strong>. Hold <strong translate="no">BOOT</strong>, press and release <strong translate="no">RESET</strong>, then let go of <strong translate="no">BOOT</strong>.</span>
+         <button type="button" id="watch" data-i18n="watch.button">Watch for recovery mode</button></li>
       <li data-i18n-parts="help.again">Press <strong data-i18n="connect.button">Connect</strong> again.</li>
    </ol>
    <p class="dim" data-i18n-parts="help.reset">After an install from recovery mode, press <strong translate="no">RESET</strong> once if the Choosatron does not restart by itself.</p>

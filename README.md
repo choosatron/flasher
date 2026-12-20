@@ -48,6 +48,19 @@ image and reads the board from the firmware already on the unit:
 The page says which board it found, and the choice can be changed; changing it to the
 other board warns. A file from the computer is checked the same way (stamp, then name).
 
+## Recovery mode by hand
+
+The BOOT and RESET buttons give no sign that they worked, so the page does. After a
+failed Connect, or from **Watch for recovery mode** in the help, it waits for the unit's
+USB port to leave and come back (the browser's `connect` event), then sends a sync with
+no reset before it: only a unit in recovery mode answers. If it does, the page says so
+and connects; if not, it says the unit restarted normally and keeps watching. The browser
+only reports a unit this page was allowed to use before; for any other, the sign is that
+it appears in the list when Connect is pressed.
+
+The page restarts the unit with the RTC watchdog, not the RTS line: after the buttons
+were used, an RTS reset leaves it in recovery mode.
+
 ## Stories over USB
 
 `stories.html` installs stories from the story catalog (`../story-catalog/`, same

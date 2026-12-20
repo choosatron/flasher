@@ -70,6 +70,7 @@ select option { background: var(--bg); }
 .confirm[hidden] { display: none; }
 .steps { padding-left: 1.3em; margin: 0 0 1em; }
 .steps li { margin: 0.35em 0; }
+#watch { margin: 0.6em 0; padding: 0.55em 1em; font-size: 1em; }
 button {
     background: linear-gradient(90deg, #2563eb 0%, var(--accent-2) 100%); color: #fff; border: none;
     border-radius: 8px; padding: 0.8em 1.4em; font-size: 1.05em; font-family: inherit; font-weight: 700;

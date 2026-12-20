@@ -39,7 +39,7 @@ const params = new URLSearchParams( location.search );
 const FIRMWARE_BASE = new URL( params.get( 'firmware' ) || '../firmware/', location.href ).href;
 const KNOWN_BOARDS = [ 'wroom-v0.1', 'xiao-v0.1' ];
 const QUERY_BOARD = KNOWN_BOARDS.includes( params.get( 'board' ) ) ? params.get( 'board' ) : null;
-const AFTER = params.get( 'after' ) === 'no_reset' ? 'no_reset' : 'hard_reset';
+const RESTART = params.get( 'after' ) !== 'no_reset';
 const ESPRESSIF_VID = 0x303a; // the S3's built-in USB-Serial-JTAG
 const LANG_KEY = 'choosatron-flasher-lang';
 
@@ -81,6 +81,8 @@ function esc( s ) {
    return String( s ?? '' ).replace( /[&<>"']/g, ( c ) =>
       ( { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' } )[c] );
 }
+
+const sleep = ( ms ) => new Promise( ( done ) => setTimeout( done, ms ) );
 
 function mb( n ) { return t( 'size_mb', '$SIZE$ MB', { size: ( n / 1048576 ).toFixed( 1 ) } ); }
 
@@ -380,6 +382,7 @@ function updateInstall() {
    $( 'fw-pick' ).disabled = busy || !$( 'fw-pick' ).options.length;
    const conn = $( 'connect' );
    conn.disabled = busy;
+   $( 'watch' ).disabled = busy || !!session;
    conn.textContent = session ? t( 'connect.disconnect', 'Disconnect and restart the Choosatron' )
                               : connected ? t( 'connect.again', 'Connect again' )
                               : t( 'connect.button', 'Connect' );
@@ -404,16 +407,27 @@ const terminal = {
 
 const strong = ( s ) => `<strong>${esc( s )}</strong>`;
 
-// html is a function, so a change of language can write it again.
-let lastConn = null;
-function connStatus( kind, html ) {
-   lastConn = kind === null ? null : [ kind, html ];
-   const el = $( 'conn-status' );
+// A line that only reports a success goes by itself, as on the Choosatron's own
+// page (js/api.js Status). One that shows standing state, says what to do next, or
+// reports a failure or a finished install stays until the next action replaces it.
+const DONE_MS = 4000;
+
+// Writes one of the lines in step 1. html is a function, so a change of language
+// can write it again. kind null hides the line; fades is for a passing success.
+const lines = {}; // id -> { kind, html, fades, timer } while shown
+function line( id, kind, html, fades ) {
+   const el = $( id );
+   if (lines[id]) clearTimeout( lines[id].timer );
+   delete lines[id];
    el.hidden = kind === null;
    if (kind === null) return;
    el.className = 'status ' + kind;
    el.innerHTML = html();
+   lines[id] = { kind, html, fades, timer: fades ? setTimeout( () => line( id, null ), DONE_MS ) : 0 };
 }
+
+const connStatus = ( kind, html, fades ) => line( 'conn-status', kind, html, fades );
+const watchStatus = ( kind, html, fades ) => line( 'watch-status', kind, html, fades );
 
 // Reads flash in small blocks, each acknowledged before the next is sent. Not
 // loader.readFlash(): it asks for 4 KB blocks, and Chrome on a Mac drops a byte or
@@ -561,12 +575,26 @@ function setBoard( b ) {
    onPick();
 }
 
+// Restarts the unit into its firmware, with the RTC watchdog, as esptool.py does.
+// Resetting over the USB port's RTS line keeps the BOOT button's last reading, so
+// a unit put in recovery mode by hand would only come back to recovery mode.
+async function restartUnit( loader ) {
+   const RTC = 0x60008000; // ESP32-S3 RTC_CNTL
+   await loader.writeReg( RTC + 0x12c, 0, 1 );       // OPTION1: do not force download mode
+   await loader.writeReg( RTC + 0xb0, 0x50d83aa1 );  // WDTWPROTECT: unlock
+   await loader.writeReg( RTC + 0x9c, 2000 );        // WDTCONFIG1: a few ms
+   try {
+      await loader.writeReg( RTC + 0x98, 0xd0000102 ); // WDTCONFIG0: on, reset the system
+   } catch (e) { /* it can restart before it answers */ }
+   await sleep( 500 );
+}
+
 async function closeSession( restart ) {
    const s = session;
    session = null;
    if (!s) return;
    if (restart) {
-      try { await s.loader.after( 'hard_reset' ); } catch (e) { /* unplugged */ }
+      try { await restartUnit( s.loader ); } catch (e) { /* unplugged */ }
    }
    try { await s.transport.disconnect(); } catch (e) { /* already gone */ }
 }
@@ -576,9 +604,10 @@ async function onConnect() {
       // Leave it running its firmware, not waiting in the flasher.
       connecting = true;
       updateInstall();
+      stopWatch();
       await closeSession( true );
       connecting = false;
-      connStatus( 'ok', () => esc( t( 'connect.restarted', 'Disconnected. The Choosatron is restarting.' ) ) );
+      connStatus( 'ok', () => esc( t( 'connect.restarted', 'Disconnected. The Choosatron is restarting.' ) ), true );
       updateInstall();
       return;
    }
@@ -592,20 +621,25 @@ async function onConnect() {
          : () => esc( e.message ) );
       return;
    }
+   await connectTo( port, 'default_reset' );
+}
 
+// reset: 'default_reset' puts the unit in recovery mode over USB; 'no_reset' is for
+// one that is in it already.
+async function connectTo( port, reset ) {
    connecting = true;
    clearRun();
    $( 'log' ).textContent = '';
    updateInstall();
    let transport, loader;
-   const open = async () => {
+   const open = async ( how ) => {
       transport = new Transport( port, false );
       loader = new ESPLoader( { transport, baudrate: 921600, romBaudrate: 921600, terminal } );
-      await loader.main( 'default_reset' );
+      await loader.main( how );
    };
    try {
       connStatus( 'busy', () => esc( t( 'install.connecting', 'Connecting to the Choosatron…' ) ) );
-      await open();
+      await open( reset );
 
       const chip = loader.chip && loader.chip.CHIP_NAME;
       if (!/ESP32-S3/.test( chip || '' )) {
@@ -629,12 +663,13 @@ async function onConnect() {
          detected = null;
          session = null;
          try { await transport.disconnect(); } catch (err) { /* already gone */ }
-         await open();
+         await open( 'default_reset' );
          session = { port, transport, loader };
       }
       log( detected ? `Board: ${detected.board} (from the ${detected.how === 'stamp' ? 'board stamp' : 'firmware search'})`
                     : 'Board: not found in the firmware on the unit.' );
       connected = true;
+      if (reset !== 'no_reset') stopWatch();
       connStatus( detected ? 'ok' : 'busy', describeBoard );
       setBoard( QUERY_BOARD || ( detected && detected.board ) || board );
    } catch (e) {
@@ -643,10 +678,88 @@ async function onConnect() {
       try { await transport.disconnect(); } catch (err) { /* already gone */ }
       connStatus( 'bad', () => strong( t( 'connect.failed', 'Could not connect.' ) ) + ' ' + esc( e.message || e ) +
                                '<br>' + esc( notFoundHelp() ) );
+      watching = true;
+      watchStatus( 'busy', watchPrompt );
    } finally {
       connecting = false;
       updateInstall();
    }
+}
+
+/* ---------------- recovery mode by hand ---------------- */
+
+// The buttons give no sign that they worked, so the page gives one. A RESET makes the
+// unit's USB port leave and come back, which the browser reports for a unit this page
+// was allowed to use before; only one in recovery mode then answers a sync that was
+// not preceded by a reset.
+let watching = false;
+let probing = false;
+
+function stopWatch() {
+   watching = false;
+   watchStatus( null );
+}
+
+const watchPrompt = () => esc( t( 'watch.waiting',
+   'Watching for recovery mode: hold $BOOT$, press and release $RESET$, then let go of $BOOT$. ' +
+   'This page says here whether it worked. On the adapter board the buttons are marked B and R.',
+   { boot: 'BOOT', reset: 'RESET' } ) );
+
+async function onWatch() {
+   const ports = await navigator.serial.getPorts();
+   const allowed = ports.some( ( p ) => p.getInfo().usbVendorId === ESPRESSIF_VID );
+   watching = allowed;
+   watchStatus( 'busy', allowed ? watchPrompt : () => esc( t( 'watch.not_allowed',
+      'The browser does not let this page see the Choosatron yet. Use the buttons, then press Connect: ' +
+      'if the Choosatron is now in the list, pick it.' ) ) );
+   $( 'watch-status' ).scrollIntoView( { block: 'center' } );
+}
+
+// true in recovery mode, false when its firmware is running.
+async function inRecoveryMode( port ) {
+   for (let attempt = 1; ; attempt++) {
+      const transport = new Transport( port, false );
+      const loader = new ESPLoader( { transport, baudrate: 921600, romBaudrate: 921600, terminal } );
+      try {
+         await loader.connect( 'no_reset', 2, false );
+         return true;
+      } catch (e) {
+         if (/Failed to connect/.test( e.message )) return false;
+         if (attempt === 3) throw e; // the port would not open
+      } finally {
+         try { await transport.disconnect(); } catch (e) { /* not open */ }
+      }
+      await sleep( 500 );
+   }
+}
+
+async function onPortBack( port ) {
+   if (!watching || probing || connecting || installing || session) return;
+   if (port.getInfo().usbVendorId !== ESPRESSIF_VID) return;
+   probing = connecting = true;
+   updateInstall();
+   watchStatus( 'busy', () => esc( t( 'watch.checking', 'The Choosatron restarted. Checking…' ) ) );
+   let recovery = false;
+   try {
+      await sleep( 700 ); // its port has just come back
+      recovery = await inRecoveryMode( port );
+      if (recovery) {
+         watching = false;
+         watchStatus( 'ok', () => strong( t( 'watch.on', 'Recovery mode is on.' ) ), true );
+      } else {
+         watchStatus( 'bad', () => esc( t( 'watch.off',
+            'It restarted, but not in recovery mode. Keep holding $BOOT$ until you have let go of $RESET$. Try again: this page is still watching.',
+            { boot: 'BOOT', reset: 'RESET' } ) ) );
+      }
+   } catch (e) {
+      // Unplugged, or reset again while it was being checked.
+      log( 'Could not check for recovery mode: ' + ( e.message || e ) );
+      watchStatus( 'busy', watchPrompt );
+   } finally {
+      probing = connecting = false;
+      updateInstall();
+   }
+   if (recovery) await connectTo( port, 'no_reset' );
 }
 
 /* ---------------- installing ---------------- */
@@ -683,8 +796,8 @@ async function install() {
             data.buffer.slice( data.byteOffset, data.byteOffset + data.byteLength ) ),
       } );
       progress( 1, t( 'install.verified', '$TOTAL$ written and verified', { total: mb( total ) } ) );
-      await loader.after( AFTER );
-      if (AFTER === 'no_reset') log( 'Left in the flasher (?after=no_reset): press RESET to start it.' );
+      if (RESTART) await restartUnit( loader );
+      else log( 'Left in the flasher (?after=no_reset): press RESET to start it.' );
 
       const v = { version: img.version || '' };
       status( 'ok', strong( t( 'done.title', 'Done.' ) ) + ' ' + esc( m === 'reinstall'
@@ -705,7 +818,7 @@ async function install() {
       // The unit restarts (or is left in the flasher), so a further install
       // starts from a new connection.
       await closeSession( false );
-      connStatus( 'busy', () => esc( t( 'connect.closed', 'Disconnected. To install again, press Connect again.' ) ) );
+      connStatus( 'busy', () => esc( t( 'connect.closed', 'Disconnected. To install again, press Connect again.' ) ), true );
       installing = false;
       updateInstall();
    }
@@ -727,7 +840,7 @@ async function setLanguage( tag, remember ) {
    renderLatest();
    if ($( 'fw-pick' ).options.length) renderOptions();
    if (image) showImage( image );
-   if (lastConn) connStatus( ...lastConn );
+   for (const [ id, l ] of Object.entries( lines )) line( id, l.kind, l.html, l.fades );
    updateInstall();
 }
 
@@ -759,6 +872,8 @@ async function start() {
    $( 'wipe-confirm' ).addEventListener( 'change', fresh( updateInstall ) );
    $( 'install' ).addEventListener( 'click', install );
    $( 'connect' ).addEventListener( 'click', onConnect );
+   $( 'watch' ).addEventListener( 'click', onWatch );
+   navigator.serial.addEventListener( 'connect', ( e ) => onPortBack( e.target ) );
    for (const r of document.querySelectorAll( 'input[name=board]' )) {
       r.addEventListener( 'change', fresh( () => setBoard( r.value ) ) );
    }
