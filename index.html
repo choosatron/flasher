@@ -44,6 +44,7 @@
       <li data-i18n-parts="connect.pick">Press <strong data-i18n="connect.button">Connect</strong>. The browser asks which device to use: pick the one named <em translate="no">USB JTAG/serial debug unit</em> (on Windows, a <em data-i18n="step3.windows_device">USB Serial Device</em> with a COM number).</li>
    </ol>
    <button type="button" id="connect">Connect</button>
+   <p class="help-link"><a href="#help" data-i18n="help.title">If the Choosatron is not found</a></p>
    <div id="scan" class="progress" hidden>
       <div class="bar"><div class="fill" id="scan-fill"></div></div>
       <div class="progress-text" id="scan-text"></div>
@@ -115,7 +116,7 @@
    </details>
 </div>
 
-<div class="card">
+<div class="card" id="help">
    <h2 data-i18n="help.title">If the Choosatron is not found</h2>
    <p data-i18n="help.always">A Choosatron can always be reached this way, however broken its firmware is. If the browser lists no device, or the install cannot connect:</p>
    <ol class="steps">

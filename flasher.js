@@ -126,8 +126,9 @@ function indexOfBytes( hay, needle ) {
    return -1;
 }
 
-const notFoundHelp = () => t( 'see_not_found',
-   'If it cannot connect, see "If the Choosatron is not found" below.' );
+// Markup: a link to the help at the end of the page.
+const notFoundHelp = () => '<a href="#help">' + esc( t( 'see_not_found',
+   'If it cannot connect, see "If the Choosatron is not found" below.' ) ) + '</a>';
 
 /* ---------------- what is in an image ---------------- */
 
@@ -617,7 +618,7 @@ async function onConnect() {
    } catch (e) {
       // NotFoundError is the person closing the chooser, or there being nothing to choose.
       connStatus( 'bad', e.name === 'NotFoundError'
-         ? () => esc( t( 'install.none_chosen', 'No Choosatron was chosen.' ) + ' ' + notFoundHelp() )
+         ? () => esc( t( 'install.none_chosen', 'No Choosatron was chosen.' ) ) + ' ' + notFoundHelp()
          : () => esc( e.message ) );
       return;
    }
@@ -677,7 +678,7 @@ async function connectTo( port, reset ) {
       await closeSession( false );
       try { await transport.disconnect(); } catch (err) { /* already gone */ }
       connStatus( 'bad', () => strong( t( 'connect.failed', 'Could not connect.' ) ) + ' ' + esc( e.message || e ) +
-                               '<br>' + esc( notFoundHelp() ) );
+                               '<br>' + notFoundHelp() );
       watching = true;
       watchStatus( 'busy', watchPrompt );
    } finally {
@@ -812,8 +813,8 @@ async function install() {
       log( String( e && e.stack || e ) );
       status( 'bad', strong( t( 'failed.title', 'The install did not finish.' ) ) + ' ' +
          esc( e.message || e ) + '<br>' +
-         esc( t( 'failed.again', 'Nothing is lost by trying again: reconnect the cable, press Connect again, then Install.' ) +
-              ' ' + notFoundHelp() ) );
+         esc( t( 'failed.again', 'Nothing is lost by trying again: reconnect the cable, press Connect again, then Install.' ) ) +
+         ' ' + notFoundHelp() );
    } finally {
       // The unit restarts (or is left in the flasher), so a further install
       // starts from a new connection.
